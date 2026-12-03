@@ -123,7 +123,11 @@ El ERP de Guadalupe crece **en este mismo repo** sobre el mismo backend y base (
   ("Perfiles y permisos"). Permisos resueltos por request (bean `permisos`, caché 60 s), `@PreAuthorize
   ("@permisos.tiene('...')")` y datos sensibles omitidos en el DTO (`compra/VisibilidadCompra`). Perfiles semilla
   (propuesta, P11) los crea `InicializadorPerfiles`. La app de compras aún asume acceso completo: no asignar perfiles
-  restringidos a sus usuarios. Siguiente: E2 (catálogos de planta).
+  restringidos a sus usuarios.
+- **E2 implementada en local** (2026-12-03): catálogos de planta (paquete `planta.catalogo`, migración V10, rutas
+  `/api/v1/planta/<catálogo>`; misma base genérica que los catálogos de la app) y semilla del cuestionario en
+  `R__instalacion.sql`. Consultar: cualquiera; editar: permiso `planta.catalogo.editar` (`SecurityConfig`). Calibres
+  con rangos en mm por dimensión opcional (MEDIO/ENTERO es dato, pendiente P1/P2). Siguiente: E3 (recepción y curado).
 - **El ERP no se despliega** (decisión 2026-12-03): todo se trabaja y prueba **en local** hasta tener un MVP más
   completo. No publicar erp-web ni tocar los droplets (pruebas ni producción) por el ERP sin que el usuario lo pida.
 - Preguntas al cliente de la Fase 2: `docs/erp/preguntas-cliente-fase2.md`.

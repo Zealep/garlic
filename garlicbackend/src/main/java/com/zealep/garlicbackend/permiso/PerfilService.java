@@ -193,7 +193,7 @@ public class PerfilService {
         GERENCIA("Gerencia comercial", "Ve y registra todo. Aprueba compras, pagos y ventas.", Permiso.TODOS),
         ADMINISTRACION("Administración", "Registra gastos, pagos, insumos y planilla.", Permiso.TODOS),
         OPERACIONES("Operaciones", "Recepción, proceso, tareo, pallets e insumos. No ve precios, pagos ni costos.",
-                Set.of()),
+                Set.of(Permiso.PLANTA_CATALOGO)),
         EVALUADOR("Evaluador de campo", "Lotes, evaluaciones y compra en campo. No ve pagos.",
                 Set.of(Permiso.PRECIO_VER, Permiso.COSTO_VER, Permiso.COMPRA_REG));
 

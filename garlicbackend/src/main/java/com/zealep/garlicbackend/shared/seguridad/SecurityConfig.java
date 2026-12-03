@@ -1,6 +1,8 @@
 package com.zealep.garlicbackend.shared.seguridad;
 
 import com.nimbusds.jose.jwk.source.ImmutableSecret;
+import com.zealep.garlicbackend.permiso.Permiso;
+import com.zealep.garlicbackend.permiso.Permisos;
 import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
@@ -18,6 +20,8 @@ import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpMethod;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
+import org.springframework.security.authorization.AuthorizationDecision;
+import org.springframework.security.authorization.AuthorizationManager;
 import org.springframework.security.config.Customizer;
 import org.springframework.security.config.annotation.method.configuration.EnableMethodSecurity;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
@@ -35,6 +39,7 @@ import org.springframework.security.oauth2.server.resource.authentication.JwtAut
 import org.springframework.security.web.AuthenticationEntryPoint;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.access.AccessDeniedHandler;
+import org.springframework.security.web.access.intercept.RequestAuthorizationContext;
 
 /**
  * Login propio: la app envia DNI + clave a {@code /api/v1/auth/login} y recibe un access token (JWT HS256
@@ -51,8 +56,18 @@ public class SecurityConfig {
     private static final Logger logger = LoggerFactory.getLogger(SecurityConfig.class);
     static final String ROL_ADMIN = "ADMIN";
 
+    /** Rutas de los catalogos de planta (ERP E2). */
+    static final String[] CATALOGOS_PLANTA = {
+        "/api/v1/planta/plantas/**", "/api/v1/planta/categorias/**", "/api/v1/planta/presentaciones/**",
+        "/api/v1/planta/calibres/**", "/api/v1/planta/empaques/**", "/api/v1/planta/tipos-merma/**",
+        "/api/v1/planta/destinos-merma/**", "/api/v1/planta/insumos/**", "/api/v1/planta/trabajadores/**"
+    };
+
     @Bean
-    SecurityFilterChain seguridad(HttpSecurity http) throws Exception {
+    SecurityFilterChain seguridad(HttpSecurity http, Permisos permisos) throws Exception {
+        // Catalogos de planta (ERP E2): consultar cualquiera; escribir exige el permiso del perfil
+        AuthorizationManager<RequestAuthorizationContext> editaCatalogosPlanta =
+                (autenticacion, contexto) -> new AuthorizationDecision(permisos.tiene(Permiso.PLANTA_CATALOGO));
         http.csrf(c -> c.disable())
                 .cors(Customizer.withDefaults())
                 .httpBasic(b -> b.disable())
@@ -63,6 +78,8 @@ public class SecurityConfig {
                         .requestMatchers("/api/v1/auth/login", "/api/v1/auth/refresh", "/api/v1/auth/logout").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/v1/usuarios/**").authenticated()
                         .requestMatchers("/api/v1/usuarios/**").hasRole(ROL_ADMIN)
+                        .requestMatchers(HttpMethod.GET, CATALOGOS_PLANTA).authenticated()
+                        .requestMatchers(CATALOGOS_PLANTA).access(editaCatalogosPlanta)
                         .requestMatchers("/api/**").authenticated()
                         // /instalacion/empresa, /actuator/health, swagger (solo dev) y /error
                         .anyRequest().permitAll())

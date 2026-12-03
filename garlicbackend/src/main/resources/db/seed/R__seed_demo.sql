@@ -155,6 +155,77 @@ BEGIN
            (SELECT id FROM tipo_compra WHERE empresa_id = v_emp AND codigo = 'PRIMERA_5_ARRIBA'),
            DATE '2025-10-08', DATE '2025-10-10'
     ON CONFLICT DO NOTHING;
+
+    -- ERP E2: catalogos de planta (lo que indico el cliente en el cuestionario; se ajustan desde el ERP)
+    INSERT INTO planta (empresa_id, codigo, nombre, propia, orden) VALUES
+        (v_emp, 'PROPIA', 'PLANTA PROPIA', true, 1)
+    ON CONFLICT DO NOTHING;
+
+    INSERT INTO categoria_producto (empresa_id, cultivo_id, codigo, nombre, exportable, orden) VALUES
+        (v_emp, v_cul, 'CAT_1',      'CAT 1',      true,  1),
+        (v_emp, v_cul, 'CAT_B',      'CAT B',      true,  2),
+        (v_emp, v_cul, 'INDUSTRIAL', 'INDUSTRIAL', false, 3)
+    ON CONFLICT DO NOTHING;
+
+    INSERT INTO presentacion (empresa_id, cultivo_id, codigo, nombre, bulbos_por_unidad, peso_unidad_kg, orden) VALUES
+        (v_emp, v_cul, 'SUELTO_CAJA',  'SUELTO EN CAJA',             NULL, NULL,  1),
+        (v_emp, v_cul, 'MALLITA_3',    'MALLITA TUBULAR 3 BULBOS',   3,    NULL,  2),
+        (v_emp, v_cul, 'MALLITA_4',    'MALLITA TUBULAR 4 BULBOS',   4,    NULL,  3),
+        (v_emp, v_cul, 'MALLITA_5',    'MALLITA TUBULAR 5 BULBOS',   5,    NULL,  4),
+        (v_emp, v_cul, 'BOLSA_5LB',    'BOLSA DE MALLA 5 LB',        NULL, 2.268, 5),
+        (v_emp, v_cul, 'SUELTO_SACO',  'SUELTO EN SACO DE MALLA',    NULL, NULL,  6)
+    ON CONFLICT DO NOTHING;
+
+    INSERT INTO calibre_planta (empresa_id, cultivo_id, codigo, nombre, todos, orden) VALUES
+        (v_emp, v_cul, 'C5', 'C5', false, 1),
+        (v_emp, v_cul, 'C6', 'C6', false, 2),
+        (v_emp, v_cul, 'C7', 'C7', false, 3),
+        (v_emp, v_cul, 'CB', 'CB (todos los calibres)', true, 4)
+    ON CONFLICT DO NOTHING;
+
+    -- Rangos solo si el calibre aun no tiene (no pisa lo editado). MEDIO / ENTERO: pendiente de aclarar (P1, P2)
+    INSERT INTO calibre_planta_rango (calibre_planta_id, orden, dimension, min_mm, max_mm)
+    SELECT c.id, r.orden, r.dimension, r.min_mm, r.max_mm
+    FROM calibre_planta c
+    JOIN (VALUES ('C5', 0, 'MEDIO', 45, 55), ('C5', 1, 'ENTERO', 50, 59),
+                 ('C6', 0, 'MEDIO', 55, 65), ('C6', 1, 'ENTERO', 60, 69),
+                 ('C7', 0, 'MEDIO', 65, NULL), ('C7', 1, 'ENTERO', 70, NULL))
+         AS r(codigo, orden, dimension, min_mm, max_mm) ON r.codigo = c.codigo
+    WHERE c.empresa_id = v_emp AND c.cultivo_id = v_cul
+      AND NOT EXISTS (SELECT 1 FROM calibre_planta_rango x WHERE x.calibre_planta_id = c.id);
+
+    INSERT INTO empaque_producto (empresa_id, codigo, nombre, peso_kg, unidades_por_pallet, lleva_etiqueta, orden) VALUES
+        (v_emp, 'CAJA_10',   'CAJA 10 KG',          10.00, 130, true,  1),
+        (v_emp, 'CAJA_13_6', 'CAJA 13.60 KG',       13.60, 90,  true,  2),
+        (v_emp, 'SACO_20',   'SACO DE MALLA 20 KG', 20.00, 60,  false, 3),
+        (v_emp, 'SACO_25',   'SACO DE MALLA 25 KG', 25.00, 48,  false, 4)
+    ON CONFLICT DO NOTHING;
+
+    INSERT INTO tipo_merma (empresa_id, cultivo_id, codigo, nombre, se_pesa, reprocesable, orden) VALUES
+        (v_emp, v_cul, 'SECADO',   'PÉRDIDA DE PESO POR SECADO',    true,  false, 1),
+        (v_emp, v_cul, 'DESCARTE', 'DESCARTE (ABIERTO O DAÑADO)',   true,  true,  2),
+        (v_emp, v_cul, 'PAJA',     'PAJA',                          true,  false, 3),
+        (v_emp, v_cul, 'MERMA',    'MERMA DE PESO',                 false, false, 4)
+    ON CONFLICT DO NOTHING;
+
+    INSERT INTO destino_merma (empresa_id, codigo, nombre, tipo, orden) VALUES
+        (v_emp, 'MERCADO_LOCAL',   'MERCADO LOCAL',   'VENTA',     1),
+        (v_emp, 'OTRO_EXPORTADOR', 'OTRO EXPORTADOR', 'VENTA',     2),
+        (v_emp, 'REPROCESO',       'REPROCESO',       'REPROCESO', 3),
+        (v_emp, 'DESECHO',         'DESECHO',         'DESECHO',   4)
+    ON CONFLICT DO NOTHING;
+
+    INSERT INTO insumo (empresa_id, codigo, nombre, unidad, orden) VALUES
+        (v_emp, 'CAJA_10',     'CAJA 10 KG',         'UND',    1),
+        (v_emp, 'CAJA_13_6',   'CAJA 13.60 KG',      'UND',    2),
+        (v_emp, 'MALLA',       'MALLA',              'UND',    3),
+        (v_emp, 'ETIQUETA',    'ETIQUETA',           'UND',    4),
+        (v_emp, 'PALLET',      'PALLET DE MADERA',   'UND',    5),
+        (v_emp, 'ESQUINERO',   'ESQUINERO',          'UND',    6),
+        (v_emp, 'ZUNCHO',      'ZUNCHO',             'ROLLO',  7),
+        (v_emp, 'GRAPA',       'GRAPA',              'CAJA',   8),
+        (v_emp, 'TOCA',        'TOCA',               'UND',    9)
+    ON CONFLICT DO NOTHING;
 END;
 $$;
 

@@ -12,7 +12,7 @@
   "paths" : {
     "/api/v1/agricultores" : {
       "get" : {
-        "operationId" : "listar_18",
+        "operationId" : "listar_27",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -75,7 +75,7 @@
         "tags" : [ "Agricultores" ]
       },
       "post" : {
-        "operationId" : "crear_18",
+        "operationId" : "crear_27",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -104,7 +104,7 @@
     },
     "/api/v1/agricultores/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_15",
+        "operationId" : "desactivar_24",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -123,7 +123,7 @@
         "tags" : [ "Agricultores" ]
       },
       "get" : {
-        "operationId" : "obtener_18",
+        "operationId" : "obtener_27",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -148,7 +148,7 @@
         "tags" : [ "Agricultores" ]
       },
       "put" : {
-        "operationId" : "actualizar_18",
+        "operationId" : "actualizar_27",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -186,7 +186,7 @@
     },
     "/api/v1/agricultores/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_15",
+        "operationId" : "activar_24",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -341,7 +341,7 @@
     },
     "/api/v1/catalogos/calibres" : {
       "get" : {
-        "operationId" : "listar_17",
+        "operationId" : "listar_26",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -412,7 +412,7 @@
         "tags" : [ "Catalogo - Calibre" ]
       },
       "post" : {
-        "operationId" : "crear_17",
+        "operationId" : "crear_26",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -441,7 +441,7 @@
     },
     "/api/v1/catalogos/calibres/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_14",
+        "operationId" : "desactivar_23",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -460,7 +460,7 @@
         "tags" : [ "Catalogo - Calibre" ]
       },
       "get" : {
-        "operationId" : "obtener_17",
+        "operationId" : "obtener_26",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -486,7 +486,7 @@
         "tags" : [ "Catalogo - Calibre" ]
       },
       "put" : {
-        "operationId" : "actualizar_17",
+        "operationId" : "actualizar_26",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -524,7 +524,7 @@
     },
     "/api/v1/catalogos/calibres/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_14",
+        "operationId" : "activar_23",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -552,7 +552,7 @@
     },
     "/api/v1/catalogos/campanias" : {
       "get" : {
-        "operationId" : "listar_16",
+        "operationId" : "listar_25",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -623,7 +623,7 @@
         "tags" : [ "Catalogo - Campania" ]
       },
       "post" : {
-        "operationId" : "crear_16",
+        "operationId" : "crear_25",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -652,7 +652,7 @@
     },
     "/api/v1/catalogos/campanias/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_13",
+        "operationId" : "desactivar_22",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -671,7 +671,7 @@
         "tags" : [ "Catalogo - Campania" ]
       },
       "get" : {
-        "operationId" : "obtener_16",
+        "operationId" : "obtener_25",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -697,7 +697,7 @@
         "tags" : [ "Catalogo - Campania" ]
       },
       "put" : {
-        "operationId" : "actualizar_16",
+        "operationId" : "actualizar_25",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -735,7 +735,7 @@
     },
     "/api/v1/catalogos/campanias/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_13",
+        "operationId" : "activar_22",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -763,7 +763,7 @@
     },
     "/api/v1/catalogos/clases-calidad" : {
       "get" : {
-        "operationId" : "listar_15",
+        "operationId" : "listar_24",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -834,7 +834,7 @@
         "tags" : [ "Catalogo - Clase de calidad" ]
       },
       "post" : {
-        "operationId" : "crear_15",
+        "operationId" : "crear_24",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -863,7 +863,7 @@
     },
     "/api/v1/catalogos/clases-calidad/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_12",
+        "operationId" : "desactivar_21",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -882,7 +882,7 @@
         "tags" : [ "Catalogo - Clase de calidad" ]
       },
       "get" : {
-        "operationId" : "obtener_15",
+        "operationId" : "obtener_24",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -908,7 +908,7 @@
         "tags" : [ "Catalogo - Clase de calidad" ]
       },
       "put" : {
-        "operationId" : "actualizar_15",
+        "operationId" : "actualizar_24",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -946,7 +946,7 @@
     },
     "/api/v1/catalogos/clases-calidad/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_12",
+        "operationId" : "activar_21",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -974,7 +974,7 @@
     },
     "/api/v1/catalogos/condiciones-pago" : {
       "get" : {
-        "operationId" : "listar_14",
+        "operationId" : "listar_23",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -1045,7 +1045,7 @@
         "tags" : [ "Catalogo - Condicion de pago" ]
       },
       "post" : {
-        "operationId" : "crear_14",
+        "operationId" : "crear_23",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -1074,7 +1074,7 @@
     },
     "/api/v1/catalogos/condiciones-pago/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_11",
+        "operationId" : "desactivar_20",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1093,7 +1093,7 @@
         "tags" : [ "Catalogo - Condicion de pago" ]
       },
       "get" : {
-        "operationId" : "obtener_14",
+        "operationId" : "obtener_23",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1119,7 +1119,7 @@
         "tags" : [ "Catalogo - Condicion de pago" ]
       },
       "put" : {
-        "operationId" : "actualizar_14",
+        "operationId" : "actualizar_23",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1157,7 +1157,7 @@
     },
     "/api/v1/catalogos/condiciones-pago/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_11",
+        "operationId" : "activar_20",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1185,7 +1185,7 @@
     },
     "/api/v1/catalogos/cultivos" : {
       "get" : {
-        "operationId" : "listar_20",
+        "operationId" : "listar_29",
         "responses" : {
           "200" : {
             "content" : {
@@ -1206,7 +1206,7 @@
     },
     "/api/v1/catalogos/cultivos/{id}" : {
       "get" : {
-        "operationId" : "obtener_20",
+        "operationId" : "obtener_29",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1233,7 +1233,7 @@
     },
     "/api/v1/catalogos/enfermedades" : {
       "get" : {
-        "operationId" : "listar_13",
+        "operationId" : "listar_22",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -1304,7 +1304,7 @@
         "tags" : [ "Catalogo - Enfermedad" ]
       },
       "post" : {
-        "operationId" : "crear_13",
+        "operationId" : "crear_22",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -1333,7 +1333,7 @@
     },
     "/api/v1/catalogos/enfermedades/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_10",
+        "operationId" : "desactivar_19",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1352,7 +1352,7 @@
         "tags" : [ "Catalogo - Enfermedad" ]
       },
       "get" : {
-        "operationId" : "obtener_13",
+        "operationId" : "obtener_22",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1378,7 +1378,7 @@
         "tags" : [ "Catalogo - Enfermedad" ]
       },
       "put" : {
-        "operationId" : "actualizar_13",
+        "operationId" : "actualizar_22",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1416,7 +1416,7 @@
     },
     "/api/v1/catalogos/enfermedades/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_10",
+        "operationId" : "activar_19",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1444,7 +1444,7 @@
     },
     "/api/v1/catalogos/localidades" : {
       "get" : {
-        "operationId" : "listar_12",
+        "operationId" : "listar_21",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -1515,7 +1515,7 @@
         "tags" : [ "Catalogo - Localidad" ]
       },
       "post" : {
-        "operationId" : "crear_12",
+        "operationId" : "crear_21",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -1544,7 +1544,7 @@
     },
     "/api/v1/catalogos/localidades/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_9",
+        "operationId" : "desactivar_18",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1563,7 +1563,7 @@
         "tags" : [ "Catalogo - Localidad" ]
       },
       "get" : {
-        "operationId" : "obtener_12",
+        "operationId" : "obtener_21",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1589,7 +1589,7 @@
         "tags" : [ "Catalogo - Localidad" ]
       },
       "put" : {
-        "operationId" : "actualizar_12",
+        "operationId" : "actualizar_21",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1627,7 +1627,7 @@
     },
     "/api/v1/catalogos/localidades/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_9",
+        "operationId" : "activar_18",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1655,7 +1655,7 @@
     },
     "/api/v1/catalogos/tipos-compra" : {
       "get" : {
-        "operationId" : "listar_11",
+        "operationId" : "listar_20",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -1726,7 +1726,7 @@
         "tags" : [ "Catalogo - Tipo de compra" ]
       },
       "post" : {
-        "operationId" : "crear_11",
+        "operationId" : "crear_20",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -1755,7 +1755,7 @@
     },
     "/api/v1/catalogos/tipos-compra/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_8",
+        "operationId" : "desactivar_17",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1774,7 +1774,7 @@
         "tags" : [ "Catalogo - Tipo de compra" ]
       },
       "get" : {
-        "operationId" : "obtener_11",
+        "operationId" : "obtener_20",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1800,7 +1800,7 @@
         "tags" : [ "Catalogo - Tipo de compra" ]
       },
       "put" : {
-        "operationId" : "actualizar_11",
+        "operationId" : "actualizar_20",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1838,7 +1838,7 @@
     },
     "/api/v1/catalogos/tipos-compra/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_8",
+        "operationId" : "activar_17",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1866,7 +1866,7 @@
     },
     "/api/v1/catalogos/tipos-dano" : {
       "get" : {
-        "operationId" : "listar_10",
+        "operationId" : "listar_19",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -1937,7 +1937,7 @@
         "tags" : [ "Catalogo - Tipo de dano" ]
       },
       "post" : {
-        "operationId" : "crear_10",
+        "operationId" : "crear_19",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -1966,7 +1966,7 @@
     },
     "/api/v1/catalogos/tipos-dano/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_7",
+        "operationId" : "desactivar_16",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1985,7 +1985,7 @@
         "tags" : [ "Catalogo - Tipo de dano" ]
       },
       "get" : {
-        "operationId" : "obtener_10",
+        "operationId" : "obtener_19",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2011,7 +2011,7 @@
         "tags" : [ "Catalogo - Tipo de dano" ]
       },
       "put" : {
-        "operationId" : "actualizar_10",
+        "operationId" : "actualizar_19",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2049,7 +2049,7 @@
     },
     "/api/v1/catalogos/tipos-dano/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_7",
+        "operationId" : "activar_16",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2077,7 +2077,7 @@
     },
     "/api/v1/catalogos/tipos-empaque" : {
       "get" : {
-        "operationId" : "listar_9",
+        "operationId" : "listar_18",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -2148,7 +2148,7 @@
         "tags" : [ "Catalogo - Tipo de empaque" ]
       },
       "post" : {
-        "operationId" : "crear_9",
+        "operationId" : "crear_18",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -2177,7 +2177,7 @@
     },
     "/api/v1/catalogos/tipos-empaque/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_6",
+        "operationId" : "desactivar_15",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2196,7 +2196,7 @@
         "tags" : [ "Catalogo - Tipo de empaque" ]
       },
       "get" : {
-        "operationId" : "obtener_9",
+        "operationId" : "obtener_18",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2222,7 +2222,7 @@
         "tags" : [ "Catalogo - Tipo de empaque" ]
       },
       "put" : {
-        "operationId" : "actualizar_9",
+        "operationId" : "actualizar_18",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2260,7 +2260,7 @@
     },
     "/api/v1/catalogos/tipos-empaque/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_6",
+        "operationId" : "activar_15",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2288,7 +2288,7 @@
     },
     "/api/v1/catalogos/tipos-empaste" : {
       "get" : {
-        "operationId" : "listar_8",
+        "operationId" : "listar_17",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -2359,7 +2359,7 @@
         "tags" : [ "Catalogo - Tipo de empaste" ]
       },
       "post" : {
-        "operationId" : "crear_8",
+        "operationId" : "crear_17",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -2388,7 +2388,7 @@
     },
     "/api/v1/catalogos/tipos-empaste/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_5",
+        "operationId" : "desactivar_14",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2407,7 +2407,7 @@
         "tags" : [ "Catalogo - Tipo de empaste" ]
       },
       "get" : {
-        "operationId" : "obtener_8",
+        "operationId" : "obtener_17",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2433,7 +2433,7 @@
         "tags" : [ "Catalogo - Tipo de empaste" ]
       },
       "put" : {
-        "operationId" : "actualizar_8",
+        "operationId" : "actualizar_17",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2471,7 +2471,7 @@
     },
     "/api/v1/catalogos/tipos-empaste/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_5",
+        "operationId" : "activar_14",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2499,7 +2499,7 @@
     },
     "/api/v1/catalogos/tipos-gasto" : {
       "get" : {
-        "operationId" : "listar_7",
+        "operationId" : "listar_16",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -2570,7 +2570,7 @@
         "tags" : [ "Catalogo - Tipo de gasto" ]
       },
       "post" : {
-        "operationId" : "crear_7",
+        "operationId" : "crear_16",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -2599,7 +2599,7 @@
     },
     "/api/v1/catalogos/tipos-gasto/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_4",
+        "operationId" : "desactivar_13",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2618,7 +2618,7 @@
         "tags" : [ "Catalogo - Tipo de gasto" ]
       },
       "get" : {
-        "operationId" : "obtener_7",
+        "operationId" : "obtener_16",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2644,7 +2644,7 @@
         "tags" : [ "Catalogo - Tipo de gasto" ]
       },
       "put" : {
-        "operationId" : "actualizar_7",
+        "operationId" : "actualizar_16",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2682,7 +2682,7 @@
     },
     "/api/v1/catalogos/tipos-gasto/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_4",
+        "operationId" : "activar_13",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2710,7 +2710,7 @@
     },
     "/api/v1/catalogos/tipos-humedad" : {
       "get" : {
-        "operationId" : "listar_6",
+        "operationId" : "listar_15",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -2781,7 +2781,7 @@
         "tags" : [ "Catalogo - Tipo de humedad" ]
       },
       "post" : {
-        "operationId" : "crear_6",
+        "operationId" : "crear_15",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -2810,7 +2810,7 @@
     },
     "/api/v1/catalogos/tipos-humedad/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_3",
+        "operationId" : "desactivar_12",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2829,7 +2829,7 @@
         "tags" : [ "Catalogo - Tipo de humedad" ]
       },
       "get" : {
-        "operationId" : "obtener_6",
+        "operationId" : "obtener_15",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2855,7 +2855,7 @@
         "tags" : [ "Catalogo - Tipo de humedad" ]
       },
       "put" : {
-        "operationId" : "actualizar_6",
+        "operationId" : "actualizar_15",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2893,7 +2893,7 @@
     },
     "/api/v1/catalogos/tipos-humedad/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_3",
+        "operationId" : "activar_12",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2921,7 +2921,7 @@
     },
     "/api/v1/catalogos/variedades" : {
       "get" : {
-        "operationId" : "listar_5",
+        "operationId" : "listar_14",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -2992,7 +2992,7 @@
         "tags" : [ "Catalogo - Variedad" ]
       },
       "post" : {
-        "operationId" : "crear_5",
+        "operationId" : "crear_14",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -3021,7 +3021,7 @@
     },
     "/api/v1/catalogos/variedades/{id}" : {
       "delete" : {
-        "operationId" : "desactivar_2",
+        "operationId" : "desactivar_11",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3040,7 +3040,7 @@
         "tags" : [ "Catalogo - Variedad" ]
       },
       "get" : {
-        "operationId" : "obtener_5",
+        "operationId" : "obtener_14",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3066,7 +3066,7 @@
         "tags" : [ "Catalogo - Variedad" ]
       },
       "put" : {
-        "operationId" : "actualizar_5",
+        "operationId" : "actualizar_14",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3104,7 +3104,7 @@
     },
     "/api/v1/catalogos/variedades/{id}/activar" : {
       "patch" : {
-        "operationId" : "activar_2",
+        "operationId" : "activar_11",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3203,7 +3203,7 @@
     },
     "/api/v1/evaluaciones" : {
       "get" : {
-        "operationId" : "listar_19",
+        "operationId" : "listar_28",
         "parameters" : [ {
           "in" : "query",
           "name" : "estado",
@@ -3314,7 +3314,7 @@
     },
     "/api/v1/evaluaciones/{evaluacionId}/evidencias" : {
       "get" : {
-        "operationId" : "listar_4",
+        "operationId" : "listar_13",
         "parameters" : [ {
           "in" : "path",
           "name" : "evaluacionId",
@@ -3455,7 +3455,7 @@
         "tags" : [ "Evaluacion de lotes" ]
       },
       "get" : {
-        "operationId" : "obtener_4",
+        "operationId" : "obtener_13",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3481,7 +3481,7 @@
         "tags" : [ "Evaluacion de lotes" ]
       },
       "put" : {
-        "operationId" : "actualizar_4",
+        "operationId" : "actualizar_13",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3634,7 +3634,7 @@
     },
     "/api/v1/lotes" : {
       "get" : {
-        "operationId" : "listar_3",
+        "operationId" : "listar_12",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -3722,7 +3722,7 @@
         "tags" : [ "Lotes" ]
       },
       "post" : {
-        "operationId" : "crear_3",
+        "operationId" : "crear_12",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -3751,7 +3751,7 @@
     },
     "/api/v1/lotes/{id}" : {
       "get" : {
-        "operationId" : "obtener_3",
+        "operationId" : "obtener_12",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3776,7 +3776,7 @@
         "tags" : [ "Lotes" ]
       },
       "put" : {
-        "operationId" : "actualizar_3",
+        "operationId" : "actualizar_12",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3914,7 +3914,7 @@
     },
     "/api/v1/lotes/{loteId}/compra" : {
       "get" : {
-        "operationId" : "obtener_19",
+        "operationId" : "obtener_28",
         "parameters" : [ {
           "in" : "path",
           "name" : "loteId",
@@ -4047,7 +4047,7 @@
         "tags" : [ "Evaluacion de lotes" ]
       },
       "post" : {
-        "operationId" : "crear_4",
+        "operationId" : "crear_13",
         "parameters" : [ {
           "in" : "path",
           "name" : "loteId",
@@ -4371,7 +4371,7 @@
     },
     "/api/v1/personas" : {
       "get" : {
-        "operationId" : "listar_2",
+        "operationId" : "listar_11",
         "parameters" : [ {
           "in" : "query",
           "name" : "q",
@@ -4427,7 +4427,7 @@
         "tags" : [ "Personas" ]
       },
       "post" : {
-        "operationId" : "crear_2",
+        "operationId" : "crear_11",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -4509,7 +4509,7 @@
         "tags" : [ "Personas" ]
       },
       "get" : {
-        "operationId" : "obtener_2",
+        "operationId" : "obtener_11",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -4534,7 +4534,7 @@
         "tags" : [ "Personas" ]
       },
       "put" : {
-        "operationId" : "actualizar_2",
+        "operationId" : "actualizar_11",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -4567,6 +4567,1895 @@
           }
         },
         "tags" : [ "Personas" ]
+      }
+    },
+    "/api/v1/planta/calibres" : {
+      "get" : {
+        "operationId" : "listar_10",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "q",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "activo",
+          "required" : false,
+          "schema" : {
+            "type" : "boolean"
+          }
+        }, {
+          "in" : "query",
+          "name" : "cultivoId",
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        }, {
+          "description" : "Zero-based page index (0..N)",
+          "in" : "query",
+          "name" : "page",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 0,
+            "minimum" : 0
+          }
+        }, {
+          "description" : "The size of the page to be returned",
+          "in" : "query",
+          "name" : "size",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 20,
+            "minimum" : 1
+          }
+        }, {
+          "description" : "Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported.",
+          "in" : "query",
+          "name" : "sort",
+          "required" : false,
+          "schema" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PageResponseCalibrePlantaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Listar (paginado y filtrado)",
+        "tags" : [ "Planta - Calibres" ]
+      },
+      "post" : {
+        "operationId" : "crear_10",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/CalibrePlantaRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CalibrePlantaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Crear",
+        "tags" : [ "Planta - Calibres" ]
+      }
+    },
+    "/api/v1/planta/calibres/{id}" : {
+      "delete" : {
+        "operationId" : "desactivar_10",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK"
+          }
+        },
+        "summary" : "Desactivar (baja logica)",
+        "tags" : [ "Planta - Calibres" ]
+      },
+      "get" : {
+        "operationId" : "obtener_10",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CalibrePlantaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Obtener por id",
+        "tags" : [ "Planta - Calibres" ]
+      },
+      "put" : {
+        "operationId" : "actualizar_10",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/CalibrePlantaRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CalibrePlantaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Actualizar",
+        "tags" : [ "Planta - Calibres" ]
+      }
+    },
+    "/api/v1/planta/calibres/{id}/activar" : {
+      "patch" : {
+        "operationId" : "activar_10",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CalibrePlantaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Reactivar",
+        "tags" : [ "Planta - Calibres" ]
+      }
+    },
+    "/api/v1/planta/categorias" : {
+      "get" : {
+        "operationId" : "listar_9",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "q",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "activo",
+          "required" : false,
+          "schema" : {
+            "type" : "boolean"
+          }
+        }, {
+          "in" : "query",
+          "name" : "cultivoId",
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        }, {
+          "description" : "Zero-based page index (0..N)",
+          "in" : "query",
+          "name" : "page",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 0,
+            "minimum" : 0
+          }
+        }, {
+          "description" : "The size of the page to be returned",
+          "in" : "query",
+          "name" : "size",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 20,
+            "minimum" : 1
+          }
+        }, {
+          "description" : "Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported.",
+          "in" : "query",
+          "name" : "sort",
+          "required" : false,
+          "schema" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PageResponseCategoriaProductoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Listar (paginado y filtrado)",
+        "tags" : [ "Planta - Categorias" ]
+      },
+      "post" : {
+        "operationId" : "crear_9",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/CategoriaProductoRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CategoriaProductoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Crear",
+        "tags" : [ "Planta - Categorias" ]
+      }
+    },
+    "/api/v1/planta/categorias/{id}" : {
+      "delete" : {
+        "operationId" : "desactivar_9",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK"
+          }
+        },
+        "summary" : "Desactivar (baja logica)",
+        "tags" : [ "Planta - Categorias" ]
+      },
+      "get" : {
+        "operationId" : "obtener_9",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CategoriaProductoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Obtener por id",
+        "tags" : [ "Planta - Categorias" ]
+      },
+      "put" : {
+        "operationId" : "actualizar_9",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/CategoriaProductoRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CategoriaProductoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Actualizar",
+        "tags" : [ "Planta - Categorias" ]
+      }
+    },
+    "/api/v1/planta/categorias/{id}/activar" : {
+      "patch" : {
+        "operationId" : "activar_9",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CategoriaProductoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Reactivar",
+        "tags" : [ "Planta - Categorias" ]
+      }
+    },
+    "/api/v1/planta/destinos-merma" : {
+      "get" : {
+        "operationId" : "listar_8",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "q",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "activo",
+          "required" : false,
+          "schema" : {
+            "type" : "boolean"
+          }
+        }, {
+          "in" : "query",
+          "name" : "cultivoId",
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        }, {
+          "description" : "Zero-based page index (0..N)",
+          "in" : "query",
+          "name" : "page",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 0,
+            "minimum" : 0
+          }
+        }, {
+          "description" : "The size of the page to be returned",
+          "in" : "query",
+          "name" : "size",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 20,
+            "minimum" : 1
+          }
+        }, {
+          "description" : "Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported.",
+          "in" : "query",
+          "name" : "sort",
+          "required" : false,
+          "schema" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PageResponseDestinoMermaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Listar (paginado y filtrado)",
+        "tags" : [ "Planta - Destinos de merma" ]
+      },
+      "post" : {
+        "operationId" : "crear_8",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/DestinoMermaRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/DestinoMermaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Crear",
+        "tags" : [ "Planta - Destinos de merma" ]
+      }
+    },
+    "/api/v1/planta/destinos-merma/{id}" : {
+      "delete" : {
+        "operationId" : "desactivar_8",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK"
+          }
+        },
+        "summary" : "Desactivar (baja logica)",
+        "tags" : [ "Planta - Destinos de merma" ]
+      },
+      "get" : {
+        "operationId" : "obtener_8",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/DestinoMermaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Obtener por id",
+        "tags" : [ "Planta - Destinos de merma" ]
+      },
+      "put" : {
+        "operationId" : "actualizar_8",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/DestinoMermaRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/DestinoMermaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Actualizar",
+        "tags" : [ "Planta - Destinos de merma" ]
+      }
+    },
+    "/api/v1/planta/destinos-merma/{id}/activar" : {
+      "patch" : {
+        "operationId" : "activar_8",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/DestinoMermaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Reactivar",
+        "tags" : [ "Planta - Destinos de merma" ]
+      }
+    },
+    "/api/v1/planta/empaques" : {
+      "get" : {
+        "operationId" : "listar_7",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "q",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "activo",
+          "required" : false,
+          "schema" : {
+            "type" : "boolean"
+          }
+        }, {
+          "in" : "query",
+          "name" : "cultivoId",
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        }, {
+          "description" : "Zero-based page index (0..N)",
+          "in" : "query",
+          "name" : "page",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 0,
+            "minimum" : 0
+          }
+        }, {
+          "description" : "The size of the page to be returned",
+          "in" : "query",
+          "name" : "size",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 20,
+            "minimum" : 1
+          }
+        }, {
+          "description" : "Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported.",
+          "in" : "query",
+          "name" : "sort",
+          "required" : false,
+          "schema" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PageResponseEmpaqueProductoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Listar (paginado y filtrado)",
+        "tags" : [ "Planta - Empaques" ]
+      },
+      "post" : {
+        "operationId" : "crear_7",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/EmpaqueProductoRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/EmpaqueProductoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Crear",
+        "tags" : [ "Planta - Empaques" ]
+      }
+    },
+    "/api/v1/planta/empaques/{id}" : {
+      "delete" : {
+        "operationId" : "desactivar_7",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK"
+          }
+        },
+        "summary" : "Desactivar (baja logica)",
+        "tags" : [ "Planta - Empaques" ]
+      },
+      "get" : {
+        "operationId" : "obtener_7",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/EmpaqueProductoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Obtener por id",
+        "tags" : [ "Planta - Empaques" ]
+      },
+      "put" : {
+        "operationId" : "actualizar_7",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/EmpaqueProductoRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/EmpaqueProductoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Actualizar",
+        "tags" : [ "Planta - Empaques" ]
+      }
+    },
+    "/api/v1/planta/empaques/{id}/activar" : {
+      "patch" : {
+        "operationId" : "activar_7",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/EmpaqueProductoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Reactivar",
+        "tags" : [ "Planta - Empaques" ]
+      }
+    },
+    "/api/v1/planta/insumos" : {
+      "get" : {
+        "operationId" : "listar_6",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "q",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "activo",
+          "required" : false,
+          "schema" : {
+            "type" : "boolean"
+          }
+        }, {
+          "in" : "query",
+          "name" : "cultivoId",
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        }, {
+          "description" : "Zero-based page index (0..N)",
+          "in" : "query",
+          "name" : "page",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 0,
+            "minimum" : 0
+          }
+        }, {
+          "description" : "The size of the page to be returned",
+          "in" : "query",
+          "name" : "size",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 20,
+            "minimum" : 1
+          }
+        }, {
+          "description" : "Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported.",
+          "in" : "query",
+          "name" : "sort",
+          "required" : false,
+          "schema" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PageResponseInsumoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Listar (paginado y filtrado)",
+        "tags" : [ "Planta - Insumos" ]
+      },
+      "post" : {
+        "operationId" : "crear_6",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/InsumoRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/InsumoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Crear",
+        "tags" : [ "Planta - Insumos" ]
+      }
+    },
+    "/api/v1/planta/insumos/{id}" : {
+      "delete" : {
+        "operationId" : "desactivar_6",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK"
+          }
+        },
+        "summary" : "Desactivar (baja logica)",
+        "tags" : [ "Planta - Insumos" ]
+      },
+      "get" : {
+        "operationId" : "obtener_6",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/InsumoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Obtener por id",
+        "tags" : [ "Planta - Insumos" ]
+      },
+      "put" : {
+        "operationId" : "actualizar_6",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/InsumoRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/InsumoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Actualizar",
+        "tags" : [ "Planta - Insumos" ]
+      }
+    },
+    "/api/v1/planta/insumos/{id}/activar" : {
+      "patch" : {
+        "operationId" : "activar_6",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/InsumoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Reactivar",
+        "tags" : [ "Planta - Insumos" ]
+      }
+    },
+    "/api/v1/planta/plantas" : {
+      "get" : {
+        "operationId" : "listar_5",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "q",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "activo",
+          "required" : false,
+          "schema" : {
+            "type" : "boolean"
+          }
+        }, {
+          "in" : "query",
+          "name" : "cultivoId",
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        }, {
+          "description" : "Zero-based page index (0..N)",
+          "in" : "query",
+          "name" : "page",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 0,
+            "minimum" : 0
+          }
+        }, {
+          "description" : "The size of the page to be returned",
+          "in" : "query",
+          "name" : "size",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 20,
+            "minimum" : 1
+          }
+        }, {
+          "description" : "Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported.",
+          "in" : "query",
+          "name" : "sort",
+          "required" : false,
+          "schema" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PageResponsePlantaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Listar (paginado y filtrado)",
+        "tags" : [ "Planta - Plantas" ]
+      },
+      "post" : {
+        "operationId" : "crear_5",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PlantaRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PlantaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Crear",
+        "tags" : [ "Planta - Plantas" ]
+      }
+    },
+    "/api/v1/planta/plantas/{id}" : {
+      "delete" : {
+        "operationId" : "desactivar_5",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK"
+          }
+        },
+        "summary" : "Desactivar (baja logica)",
+        "tags" : [ "Planta - Plantas" ]
+      },
+      "get" : {
+        "operationId" : "obtener_5",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PlantaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Obtener por id",
+        "tags" : [ "Planta - Plantas" ]
+      },
+      "put" : {
+        "operationId" : "actualizar_5",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PlantaRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PlantaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Actualizar",
+        "tags" : [ "Planta - Plantas" ]
+      }
+    },
+    "/api/v1/planta/plantas/{id}/activar" : {
+      "patch" : {
+        "operationId" : "activar_5",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PlantaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Reactivar",
+        "tags" : [ "Planta - Plantas" ]
+      }
+    },
+    "/api/v1/planta/presentaciones" : {
+      "get" : {
+        "operationId" : "listar_4",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "q",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "activo",
+          "required" : false,
+          "schema" : {
+            "type" : "boolean"
+          }
+        }, {
+          "in" : "query",
+          "name" : "cultivoId",
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        }, {
+          "description" : "Zero-based page index (0..N)",
+          "in" : "query",
+          "name" : "page",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 0,
+            "minimum" : 0
+          }
+        }, {
+          "description" : "The size of the page to be returned",
+          "in" : "query",
+          "name" : "size",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 20,
+            "minimum" : 1
+          }
+        }, {
+          "description" : "Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported.",
+          "in" : "query",
+          "name" : "sort",
+          "required" : false,
+          "schema" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PageResponsePresentacionResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Listar (paginado y filtrado)",
+        "tags" : [ "Planta - Presentaciones" ]
+      },
+      "post" : {
+        "operationId" : "crear_4",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PresentacionRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PresentacionResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Crear",
+        "tags" : [ "Planta - Presentaciones" ]
+      }
+    },
+    "/api/v1/planta/presentaciones/{id}" : {
+      "delete" : {
+        "operationId" : "desactivar_4",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK"
+          }
+        },
+        "summary" : "Desactivar (baja logica)",
+        "tags" : [ "Planta - Presentaciones" ]
+      },
+      "get" : {
+        "operationId" : "obtener_4",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PresentacionResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Obtener por id",
+        "tags" : [ "Planta - Presentaciones" ]
+      },
+      "put" : {
+        "operationId" : "actualizar_4",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PresentacionRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PresentacionResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Actualizar",
+        "tags" : [ "Planta - Presentaciones" ]
+      }
+    },
+    "/api/v1/planta/presentaciones/{id}/activar" : {
+      "patch" : {
+        "operationId" : "activar_4",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PresentacionResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Reactivar",
+        "tags" : [ "Planta - Presentaciones" ]
+      }
+    },
+    "/api/v1/planta/tipos-merma" : {
+      "get" : {
+        "operationId" : "listar_3",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "q",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "activo",
+          "required" : false,
+          "schema" : {
+            "type" : "boolean"
+          }
+        }, {
+          "in" : "query",
+          "name" : "cultivoId",
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        }, {
+          "description" : "Zero-based page index (0..N)",
+          "in" : "query",
+          "name" : "page",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 0,
+            "minimum" : 0
+          }
+        }, {
+          "description" : "The size of the page to be returned",
+          "in" : "query",
+          "name" : "size",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 20,
+            "minimum" : 1
+          }
+        }, {
+          "description" : "Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported.",
+          "in" : "query",
+          "name" : "sort",
+          "required" : false,
+          "schema" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PageResponseTipoMermaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Listar (paginado y filtrado)",
+        "tags" : [ "Planta - Tipos de merma" ]
+      },
+      "post" : {
+        "operationId" : "crear_3",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/TipoMermaRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/TipoMermaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Crear",
+        "tags" : [ "Planta - Tipos de merma" ]
+      }
+    },
+    "/api/v1/planta/tipos-merma/{id}" : {
+      "delete" : {
+        "operationId" : "desactivar_3",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK"
+          }
+        },
+        "summary" : "Desactivar (baja logica)",
+        "tags" : [ "Planta - Tipos de merma" ]
+      },
+      "get" : {
+        "operationId" : "obtener_3",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/TipoMermaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Obtener por id",
+        "tags" : [ "Planta - Tipos de merma" ]
+      },
+      "put" : {
+        "operationId" : "actualizar_3",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/TipoMermaRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/TipoMermaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Actualizar",
+        "tags" : [ "Planta - Tipos de merma" ]
+      }
+    },
+    "/api/v1/planta/tipos-merma/{id}/activar" : {
+      "patch" : {
+        "operationId" : "activar_3",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/TipoMermaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Reactivar",
+        "tags" : [ "Planta - Tipos de merma" ]
+      }
+    },
+    "/api/v1/planta/trabajadores" : {
+      "get" : {
+        "operationId" : "listar_2",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "q",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "activo",
+          "required" : false,
+          "schema" : {
+            "type" : "boolean"
+          }
+        }, {
+          "description" : "Zero-based page index (0..N)",
+          "in" : "query",
+          "name" : "page",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 0,
+            "minimum" : 0
+          }
+        }, {
+          "description" : "The size of the page to be returned",
+          "in" : "query",
+          "name" : "size",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "default" : 20,
+            "minimum" : 1
+          }
+        }, {
+          "description" : "Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported.",
+          "in" : "query",
+          "name" : "sort",
+          "required" : false,
+          "schema" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PageResponseRolPersonaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Listar (busca por nombres o numero de documento)",
+        "tags" : [ "Planta - Trabajadores" ]
+      },
+      "post" : {
+        "operationId" : "crear_2",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PersonaRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/RolPersonaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Registrar (reutiliza la persona si el documento ya existe)",
+        "tags" : [ "Planta - Trabajadores" ]
+      }
+    },
+    "/api/v1/planta/trabajadores/{id}" : {
+      "delete" : {
+        "operationId" : "desactivar_2",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK"
+          }
+        },
+        "summary" : "Desactivar (baja logica)",
+        "tags" : [ "Planta - Trabajadores" ]
+      },
+      "get" : {
+        "operationId" : "obtener_2",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/RolPersonaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "Planta - Trabajadores" ]
+      },
+      "put" : {
+        "operationId" : "actualizar_2",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PersonaRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/RolPersonaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Actualizar datos de identidad",
+        "tags" : [ "Planta - Trabajadores" ]
+      }
+    },
+    "/api/v1/planta/trabajadores/{id}/activar" : {
+      "patch" : {
+        "operationId" : "activar_2",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/RolPersonaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "Planta - Trabajadores" ]
       }
     },
     "/api/v1/proveedores" : {
@@ -5114,6 +7003,84 @@
         },
         "required" : [ "calibreId", "porcentaje" ]
       },
+      "CalibrePlantaRequest" : {
+        "type" : "object",
+        "properties" : {
+          "codigo" : {
+            "type" : "string",
+            "maxLength" : 30,
+            "minLength" : 0
+          },
+          "cultivoId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "nombre" : {
+            "type" : "string",
+            "maxLength" : 120,
+            "minLength" : 0
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "rangos" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/RangoCalibre"
+            },
+            "maxItems" : 10,
+            "minItems" : 0
+          },
+          "todos" : {
+            "type" : "boolean"
+          }
+        },
+        "required" : [ "codigo", "cultivoId", "nombre" ]
+      },
+      "CalibrePlantaResponse" : {
+        "type" : "object",
+        "properties" : {
+          "activo" : {
+            "type" : "boolean"
+          },
+          "codigo" : {
+            "type" : "string"
+          },
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "cultivoId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "nombre" : {
+            "type" : "string"
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "rangos" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/RangoCalibre"
+            }
+          },
+          "todos" : {
+            "type" : "boolean"
+          },
+          "updatedAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          }
+        }
+      },
       "CalibreRequest" : {
         "type" : "object",
         "properties" : {
@@ -5383,6 +7350,70 @@
           }
         }
       },
+      "CategoriaProductoRequest" : {
+        "type" : "object",
+        "properties" : {
+          "codigo" : {
+            "type" : "string",
+            "maxLength" : 30,
+            "minLength" : 0
+          },
+          "cultivoId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "exportable" : {
+            "type" : "boolean"
+          },
+          "nombre" : {
+            "type" : "string",
+            "maxLength" : 120,
+            "minLength" : 0
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        },
+        "required" : [ "codigo", "cultivoId", "nombre" ]
+      },
+      "CategoriaProductoResponse" : {
+        "type" : "object",
+        "properties" : {
+          "activo" : {
+            "type" : "boolean"
+          },
+          "codigo" : {
+            "type" : "string"
+          },
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "cultivoId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "exportable" : {
+            "type" : "boolean"
+          },
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "nombre" : {
+            "type" : "string"
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "updatedAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          }
+        }
+      },
       "ClaseCalidadRequest" : {
         "type" : "object",
         "properties" : {
@@ -5613,6 +7644,135 @@
           }
         },
         "required" : [ "tipoDanoId" ]
+      },
+      "DestinoMermaRequest" : {
+        "type" : "object",
+        "properties" : {
+          "codigo" : {
+            "type" : "string",
+            "maxLength" : 30,
+            "minLength" : 0
+          },
+          "nombre" : {
+            "type" : "string",
+            "maxLength" : 120,
+            "minLength" : 0
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "tipo" : {
+            "type" : "string",
+            "enum" : [ "VENTA", "REPROCESO", "DESECHO" ]
+          }
+        },
+        "required" : [ "codigo", "nombre", "tipo" ]
+      },
+      "DestinoMermaResponse" : {
+        "type" : "object",
+        "properties" : {
+          "activo" : {
+            "type" : "boolean"
+          },
+          "codigo" : {
+            "type" : "string"
+          },
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "nombre" : {
+            "type" : "string"
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "tipo" : {
+            "type" : "string",
+            "enum" : [ "VENTA", "REPROCESO", "DESECHO" ]
+          },
+          "updatedAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          }
+        }
+      },
+      "EmpaqueProductoRequest" : {
+        "type" : "object",
+        "properties" : {
+          "codigo" : {
+            "type" : "string",
+            "maxLength" : 30,
+            "minLength" : 0
+          },
+          "llevaEtiqueta" : {
+            "type" : "boolean"
+          },
+          "nombre" : {
+            "type" : "string",
+            "maxLength" : 120,
+            "minLength" : 0
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "pesoKg" : {
+            "type" : "number",
+            "minimum" : 0.0
+          },
+          "unidadesPorPallet" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        },
+        "required" : [ "codigo", "nombre", "pesoKg" ]
+      },
+      "EmpaqueProductoResponse" : {
+        "type" : "object",
+        "properties" : {
+          "activo" : {
+            "type" : "boolean"
+          },
+          "codigo" : {
+            "type" : "string"
+          },
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "llevaEtiqueta" : {
+            "type" : "boolean"
+          },
+          "nombre" : {
+            "type" : "string"
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "pesoKg" : {
+            "type" : "number"
+          },
+          "unidadesPorPallet" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "updatedAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          }
+        }
       },
       "Empresa" : {
         "type" : "object",
@@ -6120,6 +8280,70 @@
         },
         "required" : [ "presente", "tipoHumedadId" ]
       },
+      "InsumoRequest" : {
+        "type" : "object",
+        "properties" : {
+          "codigo" : {
+            "type" : "string",
+            "maxLength" : 30,
+            "minLength" : 0
+          },
+          "nombre" : {
+            "type" : "string",
+            "maxLength" : 120,
+            "minLength" : 0
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "stockMinimo" : {
+            "type" : "number"
+          },
+          "unidad" : {
+            "type" : "string",
+            "maxLength" : 20,
+            "minLength" : 0
+          }
+        },
+        "required" : [ "codigo", "nombre", "unidad" ]
+      },
+      "InsumoResponse" : {
+        "type" : "object",
+        "properties" : {
+          "activo" : {
+            "type" : "boolean"
+          },
+          "codigo" : {
+            "type" : "string"
+          },
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "nombre" : {
+            "type" : "string"
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "stockMinimo" : {
+            "type" : "number"
+          },
+          "unidad" : {
+            "type" : "string"
+          },
+          "updatedAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          }
+        }
+      },
       "LocalidadRequest" : {
         "type" : "object",
         "properties" : {
@@ -6401,6 +8625,33 @@
         },
         "required" : [ "numero" ]
       },
+      "PageResponseCalibrePlantaResponse" : {
+        "type" : "object",
+        "properties" : {
+          "content" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/CalibrePlantaResponse"
+            }
+          },
+          "page" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "size" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "totalElements" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
+          "totalPages" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        }
+      },
       "PageResponseCalibreResponse" : {
         "type" : "object",
         "properties" : {
@@ -6435,6 +8686,33 @@
             "type" : "array",
             "items" : {
               "$ref" : "#/components/schemas/CampaniaResponse"
+            }
+          },
+          "page" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "size" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "totalElements" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
+          "totalPages" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        }
+      },
+      "PageResponseCategoriaProductoResponse" : {
+        "type" : "object",
+        "properties" : {
+          "content" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/CategoriaProductoResponse"
             }
           },
           "page" : {
@@ -6509,6 +8787,60 @@
           }
         }
       },
+      "PageResponseDestinoMermaResponse" : {
+        "type" : "object",
+        "properties" : {
+          "content" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/DestinoMermaResponse"
+            }
+          },
+          "page" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "size" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "totalElements" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
+          "totalPages" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        }
+      },
+      "PageResponseEmpaqueProductoResponse" : {
+        "type" : "object",
+        "properties" : {
+          "content" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/EmpaqueProductoResponse"
+            }
+          },
+          "page" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "size" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "totalElements" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
+          "totalPages" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        }
+      },
       "PageResponseEnfermedadResponse" : {
         "type" : "object",
         "properties" : {
@@ -6543,6 +8875,33 @@
             "type" : "array",
             "items" : {
               "$ref" : "#/components/schemas/EvaluacionResumen"
+            }
+          },
+          "page" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "size" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "totalElements" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
+          "totalPages" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        }
+      },
+      "PageResponseInsumoResponse" : {
+        "type" : "object",
+        "properties" : {
+          "content" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/InsumoResponse"
             }
           },
           "page" : {
@@ -6624,6 +8983,60 @@
             "type" : "array",
             "items" : {
               "$ref" : "#/components/schemas/PersonaResponse"
+            }
+          },
+          "page" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "size" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "totalElements" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
+          "totalPages" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        }
+      },
+      "PageResponsePlantaResponse" : {
+        "type" : "object",
+        "properties" : {
+          "content" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/PlantaResponse"
+            }
+          },
+          "page" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "size" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "totalElements" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
+          "totalPages" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        }
+      },
+      "PageResponsePresentacionResponse" : {
+        "type" : "object",
+        "properties" : {
+          "content" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/PresentacionResponse"
             }
           },
           "page" : {
@@ -6813,6 +9226,33 @@
             "type" : "array",
             "items" : {
               "$ref" : "#/components/schemas/TipoHumedadResponse"
+            }
+          },
+          "page" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "size" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "totalElements" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
+          "totalPages" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        }
+      },
+      "PageResponseTipoMermaResponse" : {
+        "type" : "object",
+        "properties" : {
+          "content" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/TipoMermaResponse"
             }
           },
           "page" : {
@@ -7158,6 +9598,70 @@
           }
         }
       },
+      "PlantaRequest" : {
+        "type" : "object",
+        "properties" : {
+          "codigo" : {
+            "type" : "string",
+            "maxLength" : 30,
+            "minLength" : 0
+          },
+          "nombre" : {
+            "type" : "string",
+            "maxLength" : 120,
+            "minLength" : 0
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "propia" : {
+            "type" : "boolean"
+          },
+          "ubicacion" : {
+            "type" : "string",
+            "maxLength" : 200,
+            "minLength" : 0
+          }
+        },
+        "required" : [ "codigo", "nombre" ]
+      },
+      "PlantaResponse" : {
+        "type" : "object",
+        "properties" : {
+          "activo" : {
+            "type" : "boolean"
+          },
+          "codigo" : {
+            "type" : "string"
+          },
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "nombre" : {
+            "type" : "string"
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "propia" : {
+            "type" : "boolean"
+          },
+          "ubicacion" : {
+            "type" : "string"
+          },
+          "updatedAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          }
+        }
+      },
       "PrecioClase" : {
         "type" : "object",
         "properties" : {
@@ -7184,6 +9688,79 @@
           }
         }
       },
+      "PresentacionRequest" : {
+        "type" : "object",
+        "properties" : {
+          "bulbosPorUnidad" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "codigo" : {
+            "type" : "string",
+            "maxLength" : 30,
+            "minLength" : 0
+          },
+          "cultivoId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "nombre" : {
+            "type" : "string",
+            "maxLength" : 120,
+            "minLength" : 0
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "pesoUnidadKg" : {
+            "type" : "number",
+            "minimum" : 0.0
+          }
+        },
+        "required" : [ "codigo", "cultivoId", "nombre" ]
+      },
+      "PresentacionResponse" : {
+        "type" : "object",
+        "properties" : {
+          "activo" : {
+            "type" : "boolean"
+          },
+          "bulbosPorUnidad" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "codigo" : {
+            "type" : "string"
+          },
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "cultivoId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "nombre" : {
+            "type" : "string"
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "pesoUnidadKg" : {
+            "type" : "number"
+          },
+          "updatedAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          }
+        }
+      },
       "Promedios" : {
         "type" : "object",
         "properties" : {
@@ -7200,6 +9777,25 @@
             }
           }
         }
+      },
+      "RangoCalibre" : {
+        "type" : "object",
+        "properties" : {
+          "dimension" : {
+            "type" : "string",
+            "maxLength" : 30,
+            "minLength" : 0
+          },
+          "maxMm" : {
+            "type" : "number",
+            "minimum" : 0.0
+          },
+          "minMm" : {
+            "type" : "number",
+            "minimum" : 0.0
+          }
+        },
+        "required" : [ "minMm" ]
       },
       "RefreshRequest" : {
         "type" : "object",
@@ -7707,6 +10303,76 @@
           "orden" : {
             "type" : "integer",
             "format" : "int32"
+          },
+          "updatedAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          }
+        }
+      },
+      "TipoMermaRequest" : {
+        "type" : "object",
+        "properties" : {
+          "codigo" : {
+            "type" : "string",
+            "maxLength" : 30,
+            "minLength" : 0
+          },
+          "cultivoId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "nombre" : {
+            "type" : "string",
+            "maxLength" : 120,
+            "minLength" : 0
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "reprocesable" : {
+            "type" : "boolean"
+          },
+          "sePesa" : {
+            "type" : "boolean"
+          }
+        },
+        "required" : [ "codigo", "cultivoId", "nombre" ]
+      },
+      "TipoMermaResponse" : {
+        "type" : "object",
+        "properties" : {
+          "activo" : {
+            "type" : "boolean"
+          },
+          "codigo" : {
+            "type" : "string"
+          },
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "cultivoId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "nombre" : {
+            "type" : "string"
+          },
+          "orden" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "reprocesable" : {
+            "type" : "boolean"
+          },
+          "sePesa" : {
+            "type" : "boolean"
           },
           "updatedAt" : {
             "type" : "string",

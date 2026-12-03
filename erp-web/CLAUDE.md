@@ -40,6 +40,9 @@ patrón: tabla, formulario, diálogo…), **frontend-design** / **ui-ux-pro-max*
 - `localStorage`: claves versionadas (`erp:v1:...`) y escritura en try/catch.
 - **Navegadores** (sugerido, por confirmar): Baseline *ampliamente disponible*; lo más nuevo solo con respaldo.
 - Errores del API: ProblemDetail → `ErrorApi`; mostrar `mensajeDeError(e)`.
+- **Catálogos de planta (E2)**: `features/catalogos-planta/definiciones.ts` describe cada catálogo (campos, tipo,
+  por cultivo); página, tabla y formulario son genéricos. Un catálogo nuevo = una entrada ahí + sus rutas en el
+  backend. Navegación entre catálogos con enlaces y `aria-current` (no tablist); alta y edición en `Sheet`.
 - **Permisos (E1)**: el servidor decide y omite lo sensible; la web solo oculta. `usePermiso(PERMISO.x)` y
   `useEsAdmin()` (`features/auth/permisos.ts`); los permisos llegan en la sesión y se refrescan con `/auth/yo`
   (`useRefrescoDeSesion`). Una consulta que exige permiso se monta solo si lo tiene (evita 403). Módulo solo para

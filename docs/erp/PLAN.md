@@ -180,7 +180,7 @@ Leyenda: ✅ se puede hacer ya · ⚠️ se puede empezar, un punto espera respu
 - O-E1.1 Dado un usuario con perfil Operaciones, cuando consulta un lote, entonces no ve precios ni pagos.
 - O-E1.2 Dado un administrador, cuando cambia los permisos de un perfil, entonces el cambio aplica sin desplegar.
 
-### E2 — Catálogos de planta ⚠️
+### E2 — Catálogos de planta ✅ — **implementada en local (2026-12-03)**; outcomes en `docs/erp/outcomes/E2.md`
 **Objetivo:** que el cliente configure su planta antes de registrar operaciones.
 - Plantas (propia; maquila de terceros como atributo), categorías (CAT 1, CAT B, INDUSTRIAL), presentaciones
   (suelto en caja, mallitas tubulares 3/4/5 bulbos, bolsa de malla 5 lb, saco de malla), **calibres de planta**
@@ -189,7 +189,8 @@ Leyenda: ✅ se puede hacer ya · ⚠️ se puede empezar, un punto espera respu
   (con unidad y stock mínimo), trabajadores de planta.
 - Administración en `erp-web` (tablas con alta, edición, baja lógica y reactivación).
 - ⚠️ Los rangos en mm dependen de "MEDIO/ENTERO" **[BLOQUEADO P1]** y C6 ENTERO **[P2]**: modelar el rango como
-  dato del calibre con una dimensión opcional, sin asumir qué es.
+  dato del calibre con una dimensión opcional, sin asumir qué es. *(Hecho así: la semilla carga MEDIO/ENTERO como
+  dato editable; al responder P1/P2 se corrige el dato, no el código.)*
 
 **Outcomes:**
 - O-E2.1 Dado el catálogo vacío, cuando se carga la semilla de producción, entonces existen las categorías,

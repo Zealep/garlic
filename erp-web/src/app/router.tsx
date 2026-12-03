@@ -1,6 +1,12 @@
 import { createBrowserRouter } from "react-router"
 import { LoginPage } from "@/features/auth/LoginPage"
-import { cargarInicio, cargarLoteDetalle, cargarLotes, cargarPerfiles } from "./modulos"
+import {
+  cargarCatalogosPlanta,
+  cargarInicio,
+  cargarLoteDetalle,
+  cargarLotes,
+  cargarPerfiles,
+} from "./modulos"
 import { NoEncontrado } from "./NoEncontrado"
 import { RequiereSesion } from "./RequiereSesion"
 
@@ -29,6 +35,10 @@ export const router = createBrowserRouter([
           {
             path: "lotes/:id",
             lazy: () => cargarLoteDetalle().then((m) => ({ Component: m.LoteDetallePage })),
+          },
+          {
+            path: "catalogos-planta/:catalogo?",
+            lazy: () => cargarCatalogosPlanta().then((m) => ({ Component: m.CatalogosPlantaPage })),
           },
           { path: "perfiles", lazy: () => cargarPerfiles().then((m) => ({ Component: m.PerfilesPage })) },
           { path: "*", element: <NoEncontrado /> },

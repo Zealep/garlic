@@ -12,10 +12,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (busca por nombres o numero de documento) */
-        get: operations["listar_18"];
+        get: operations["listar_27"];
         put?: never;
         /** Registrar (reutiliza la persona si el documento ya existe) */
-        post: operations["crear_18"];
+        post: operations["crear_27"];
         delete?: never;
         options?: never;
         head?: never;
@@ -29,12 +29,12 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["obtener_18"];
+        get: operations["obtener_27"];
         /** Actualizar datos de identidad */
-        put: operations["actualizar_18"];
+        put: operations["actualizar_27"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_15"];
+        delete: operations["desactivar_24"];
         options?: never;
         head?: never;
         patch?: never;
@@ -53,7 +53,7 @@ export interface paths {
         delete?: never;
         options?: never;
         head?: never;
-        patch: operations["activar_15"];
+        patch: operations["activar_24"];
         trace?: never;
     };
     "/api/v1/auth/clave": {
@@ -149,10 +149,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_17"];
+        get: operations["listar_26"];
         put?: never;
         /** Crear */
-        post: operations["crear_17"];
+        post: operations["crear_26"];
         delete?: never;
         options?: never;
         head?: never;
@@ -167,12 +167,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_17"];
+        get: operations["obtener_26"];
         /** Actualizar */
-        put: operations["actualizar_17"];
+        put: operations["actualizar_26"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_14"];
+        delete: operations["desactivar_23"];
         options?: never;
         head?: never;
         patch?: never;
@@ -192,7 +192,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_14"];
+        patch: operations["activar_23"];
         trace?: never;
     };
     "/api/v1/catalogos/campanias": {
@@ -203,10 +203,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_16"];
+        get: operations["listar_25"];
         put?: never;
         /** Crear */
-        post: operations["crear_16"];
+        post: operations["crear_25"];
         delete?: never;
         options?: never;
         head?: never;
@@ -221,12 +221,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_16"];
+        get: operations["obtener_25"];
         /** Actualizar */
-        put: operations["actualizar_16"];
+        put: operations["actualizar_25"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_13"];
+        delete: operations["desactivar_22"];
         options?: never;
         head?: never;
         patch?: never;
@@ -246,7 +246,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_13"];
+        patch: operations["activar_22"];
         trace?: never;
     };
     "/api/v1/catalogos/clases-calidad": {
@@ -257,10 +257,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_15"];
+        get: operations["listar_24"];
         put?: never;
         /** Crear */
-        post: operations["crear_15"];
+        post: operations["crear_24"];
         delete?: never;
         options?: never;
         head?: never;
@@ -275,12 +275,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_15"];
+        get: operations["obtener_24"];
         /** Actualizar */
-        put: operations["actualizar_15"];
+        put: operations["actualizar_24"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_12"];
+        delete: operations["desactivar_21"];
         options?: never;
         head?: never;
         patch?: never;
@@ -300,7 +300,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_12"];
+        patch: operations["activar_21"];
         trace?: never;
     };
     "/api/v1/catalogos/condiciones-pago": {
@@ -311,10 +311,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_14"];
+        get: operations["listar_23"];
         put?: never;
         /** Crear */
-        post: operations["crear_14"];
+        post: operations["crear_23"];
         delete?: never;
         options?: never;
         head?: never;
@@ -329,12 +329,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_14"];
+        get: operations["obtener_23"];
         /** Actualizar */
-        put: operations["actualizar_14"];
+        put: operations["actualizar_23"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_11"];
+        delete: operations["desactivar_20"];
         options?: never;
         head?: never;
         patch?: never;
@@ -354,7 +354,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_11"];
+        patch: operations["activar_20"];
         trace?: never;
     };
     "/api/v1/catalogos/cultivos": {
@@ -364,7 +364,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["listar_20"];
+        get: operations["listar_29"];
         put?: never;
         post?: never;
         delete?: never;
@@ -380,7 +380,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["obtener_20"];
+        get: operations["obtener_29"];
         put?: never;
         post?: never;
         delete?: never;
@@ -397,10 +397,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_13"];
+        get: operations["listar_22"];
         put?: never;
         /** Crear */
-        post: operations["crear_13"];
+        post: operations["crear_22"];
         delete?: never;
         options?: never;
         head?: never;
@@ -415,12 +415,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_13"];
+        get: operations["obtener_22"];
         /** Actualizar */
-        put: operations["actualizar_13"];
+        put: operations["actualizar_22"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_10"];
+        delete: operations["desactivar_19"];
         options?: never;
         head?: never;
         patch?: never;
@@ -440,7 +440,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_10"];
+        patch: operations["activar_19"];
         trace?: never;
     };
     "/api/v1/catalogos/localidades": {
@@ -451,10 +451,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_12"];
+        get: operations["listar_21"];
         put?: never;
         /** Crear */
-        post: operations["crear_12"];
+        post: operations["crear_21"];
         delete?: never;
         options?: never;
         head?: never;
@@ -469,12 +469,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_12"];
+        get: operations["obtener_21"];
         /** Actualizar */
-        put: operations["actualizar_12"];
+        put: operations["actualizar_21"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_9"];
+        delete: operations["desactivar_18"];
         options?: never;
         head?: never;
         patch?: never;
@@ -494,7 +494,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_9"];
+        patch: operations["activar_18"];
         trace?: never;
     };
     "/api/v1/catalogos/tipos-compra": {
@@ -505,10 +505,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_11"];
+        get: operations["listar_20"];
         put?: never;
         /** Crear */
-        post: operations["crear_11"];
+        post: operations["crear_20"];
         delete?: never;
         options?: never;
         head?: never;
@@ -523,12 +523,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_11"];
+        get: operations["obtener_20"];
         /** Actualizar */
-        put: operations["actualizar_11"];
+        put: operations["actualizar_20"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_8"];
+        delete: operations["desactivar_17"];
         options?: never;
         head?: never;
         patch?: never;
@@ -548,7 +548,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_8"];
+        patch: operations["activar_17"];
         trace?: never;
     };
     "/api/v1/catalogos/tipos-dano": {
@@ -559,10 +559,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_10"];
+        get: operations["listar_19"];
         put?: never;
         /** Crear */
-        post: operations["crear_10"];
+        post: operations["crear_19"];
         delete?: never;
         options?: never;
         head?: never;
@@ -577,12 +577,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_10"];
+        get: operations["obtener_19"];
         /** Actualizar */
-        put: operations["actualizar_10"];
+        put: operations["actualizar_19"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_7"];
+        delete: operations["desactivar_16"];
         options?: never;
         head?: never;
         patch?: never;
@@ -602,7 +602,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_7"];
+        patch: operations["activar_16"];
         trace?: never;
     };
     "/api/v1/catalogos/tipos-empaque": {
@@ -613,10 +613,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_9"];
+        get: operations["listar_18"];
         put?: never;
         /** Crear */
-        post: operations["crear_9"];
+        post: operations["crear_18"];
         delete?: never;
         options?: never;
         head?: never;
@@ -631,12 +631,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_9"];
+        get: operations["obtener_18"];
         /** Actualizar */
-        put: operations["actualizar_9"];
+        put: operations["actualizar_18"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_6"];
+        delete: operations["desactivar_15"];
         options?: never;
         head?: never;
         patch?: never;
@@ -656,7 +656,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_6"];
+        patch: operations["activar_15"];
         trace?: never;
     };
     "/api/v1/catalogos/tipos-empaste": {
@@ -667,10 +667,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_8"];
+        get: operations["listar_17"];
         put?: never;
         /** Crear */
-        post: operations["crear_8"];
+        post: operations["crear_17"];
         delete?: never;
         options?: never;
         head?: never;
@@ -685,12 +685,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_8"];
+        get: operations["obtener_17"];
         /** Actualizar */
-        put: operations["actualizar_8"];
+        put: operations["actualizar_17"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_5"];
+        delete: operations["desactivar_14"];
         options?: never;
         head?: never;
         patch?: never;
@@ -710,7 +710,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_5"];
+        patch: operations["activar_14"];
         trace?: never;
     };
     "/api/v1/catalogos/tipos-gasto": {
@@ -721,10 +721,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_7"];
+        get: operations["listar_16"];
         put?: never;
         /** Crear */
-        post: operations["crear_7"];
+        post: operations["crear_16"];
         delete?: never;
         options?: never;
         head?: never;
@@ -739,12 +739,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_7"];
+        get: operations["obtener_16"];
         /** Actualizar */
-        put: operations["actualizar_7"];
+        put: operations["actualizar_16"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_4"];
+        delete: operations["desactivar_13"];
         options?: never;
         head?: never;
         patch?: never;
@@ -764,7 +764,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_4"];
+        patch: operations["activar_13"];
         trace?: never;
     };
     "/api/v1/catalogos/tipos-humedad": {
@@ -775,10 +775,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_6"];
+        get: operations["listar_15"];
         put?: never;
         /** Crear */
-        post: operations["crear_6"];
+        post: operations["crear_15"];
         delete?: never;
         options?: never;
         head?: never;
@@ -793,12 +793,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_6"];
+        get: operations["obtener_15"];
         /** Actualizar */
-        put: operations["actualizar_6"];
+        put: operations["actualizar_15"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_3"];
+        delete: operations["desactivar_12"];
         options?: never;
         head?: never;
         patch?: never;
@@ -818,7 +818,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_3"];
+        patch: operations["activar_12"];
         trace?: never;
     };
     "/api/v1/catalogos/variedades": {
@@ -829,10 +829,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (paginado y filtrado) */
-        get: operations["listar_5"];
+        get: operations["listar_14"];
         put?: never;
         /** Crear */
-        post: operations["crear_5"];
+        post: operations["crear_14"];
         delete?: never;
         options?: never;
         head?: never;
@@ -847,12 +847,12 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_5"];
+        get: operations["obtener_14"];
         /** Actualizar */
-        put: operations["actualizar_5"];
+        put: operations["actualizar_14"];
         post?: never;
         /** Desactivar (baja logica) */
-        delete: operations["desactivar_2"];
+        delete: operations["desactivar_11"];
         options?: never;
         head?: never;
         patch?: never;
@@ -872,7 +872,7 @@ export interface paths {
         options?: never;
         head?: never;
         /** Reactivar */
-        patch: operations["activar_2"];
+        patch: operations["activar_11"];
         trace?: never;
     };
     "/api/v1/compras/pendientes": {
@@ -933,7 +933,7 @@ export interface paths {
             cookie?: never;
         };
         /** Bandeja de evaluaciones (filtra por estado, lote y fechas) */
-        get: operations["listar_19"];
+        get: operations["listar_28"];
         put?: never;
         post?: never;
         delete?: never;
@@ -966,7 +966,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["listar_4"];
+        get: operations["listar_13"];
         put?: never;
         /** Subir foto (JPG/PNG/WEBP/HEIC, max 10MB); sin muestraId ni muestraNumero = evidencia general; muestraId identifica la muestra aunque se renumere; id opcional del cliente (200 si ya existe) */
         post: operations["subir"];
@@ -984,9 +984,9 @@ export interface paths {
             cookie?: never;
         };
         /** Detalle con muestras, promedios y factores */
-        get: operations["obtener_4"];
+        get: operations["obtener_13"];
         /** Guardar (reemplaza el contenido; solo BORRADOR) */
-        put: operations["actualizar_4"];
+        put: operations["actualizar_13"];
         post?: never;
         /** Eliminar borrador (y sus evidencias) */
         delete: operations["eliminar_1"];
@@ -1070,10 +1070,10 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (busca por codigo, zona o agricultor) */
-        get: operations["listar_3"];
+        get: operations["listar_12"];
         put?: never;
         /** Registrar lote (409 si la zona ya tiene un lote activo; 200 si el id del cliente ya existe) */
-        post: operations["crear_3"];
+        post: operations["crear_12"];
         delete?: never;
         options?: never;
         head?: never;
@@ -1087,8 +1087,8 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["obtener_3"];
-        put: operations["actualizar_3"];
+        get: operations["obtener_12"];
+        put: operations["actualizar_12"];
         post?: never;
         delete?: never;
         options?: never;
@@ -1139,7 +1139,7 @@ export interface paths {
             cookie?: never;
         };
         /** Fijacion de precio, cargas, gastos, pagos, comprobantes y balance del lote (sin lo que el perfil no puede ver: precios, pagos o costos llegan en null / vacios) */
-        get: operations["obtener_19"];
+        get: operations["obtener_28"];
         put?: never;
         post?: never;
         delete?: never;
@@ -1176,7 +1176,7 @@ export interface paths {
         get: operations["listarPorLote"];
         put?: never;
         /** Crear evaluacion en BORRADOR (200 si el id del cliente ya existe) */
-        post: operations["crear_4"];
+        post: operations["crear_13"];
         delete?: never;
         options?: never;
         head?: never;
@@ -1310,9 +1310,9 @@ export interface paths {
             cookie?: never;
         };
         /** Listar (busca por nombres o numero de documento) */
-        get: operations["listar_2"];
+        get: operations["listar_11"];
         put?: never;
-        post: operations["crear_2"];
+        post: operations["crear_11"];
         delete?: never;
         options?: never;
         head?: never;
@@ -1343,14 +1343,498 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["obtener_2"];
-        put: operations["actualizar_2"];
+        get: operations["obtener_11"];
+        put: operations["actualizar_11"];
         post?: never;
         /** Eliminar (solo si no esta en uso) */
         delete: operations["eliminar"];
         options?: never;
         head?: never;
         patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/calibres": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Listar (paginado y filtrado) */
+        get: operations["listar_10"];
+        put?: never;
+        /** Crear */
+        post: operations["crear_10"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/calibres/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Obtener por id */
+        get: operations["obtener_10"];
+        /** Actualizar */
+        put: operations["actualizar_10"];
+        post?: never;
+        /** Desactivar (baja logica) */
+        delete: operations["desactivar_10"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/calibres/{id}/activar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        /** Reactivar */
+        patch: operations["activar_10"];
+        trace?: never;
+    };
+    "/api/v1/planta/categorias": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Listar (paginado y filtrado) */
+        get: operations["listar_9"];
+        put?: never;
+        /** Crear */
+        post: operations["crear_9"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/categorias/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Obtener por id */
+        get: operations["obtener_9"];
+        /** Actualizar */
+        put: operations["actualizar_9"];
+        post?: never;
+        /** Desactivar (baja logica) */
+        delete: operations["desactivar_9"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/categorias/{id}/activar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        /** Reactivar */
+        patch: operations["activar_9"];
+        trace?: never;
+    };
+    "/api/v1/planta/destinos-merma": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Listar (paginado y filtrado) */
+        get: operations["listar_8"];
+        put?: never;
+        /** Crear */
+        post: operations["crear_8"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/destinos-merma/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Obtener por id */
+        get: operations["obtener_8"];
+        /** Actualizar */
+        put: operations["actualizar_8"];
+        post?: never;
+        /** Desactivar (baja logica) */
+        delete: operations["desactivar_8"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/destinos-merma/{id}/activar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        /** Reactivar */
+        patch: operations["activar_8"];
+        trace?: never;
+    };
+    "/api/v1/planta/empaques": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Listar (paginado y filtrado) */
+        get: operations["listar_7"];
+        put?: never;
+        /** Crear */
+        post: operations["crear_7"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/empaques/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Obtener por id */
+        get: operations["obtener_7"];
+        /** Actualizar */
+        put: operations["actualizar_7"];
+        post?: never;
+        /** Desactivar (baja logica) */
+        delete: operations["desactivar_7"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/empaques/{id}/activar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        /** Reactivar */
+        patch: operations["activar_7"];
+        trace?: never;
+    };
+    "/api/v1/planta/insumos": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Listar (paginado y filtrado) */
+        get: operations["listar_6"];
+        put?: never;
+        /** Crear */
+        post: operations["crear_6"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/insumos/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Obtener por id */
+        get: operations["obtener_6"];
+        /** Actualizar */
+        put: operations["actualizar_6"];
+        post?: never;
+        /** Desactivar (baja logica) */
+        delete: operations["desactivar_6"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/insumos/{id}/activar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        /** Reactivar */
+        patch: operations["activar_6"];
+        trace?: never;
+    };
+    "/api/v1/planta/plantas": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Listar (paginado y filtrado) */
+        get: operations["listar_5"];
+        put?: never;
+        /** Crear */
+        post: operations["crear_5"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/plantas/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Obtener por id */
+        get: operations["obtener_5"];
+        /** Actualizar */
+        put: operations["actualizar_5"];
+        post?: never;
+        /** Desactivar (baja logica) */
+        delete: operations["desactivar_5"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/plantas/{id}/activar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        /** Reactivar */
+        patch: operations["activar_5"];
+        trace?: never;
+    };
+    "/api/v1/planta/presentaciones": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Listar (paginado y filtrado) */
+        get: operations["listar_4"];
+        put?: never;
+        /** Crear */
+        post: operations["crear_4"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/presentaciones/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Obtener por id */
+        get: operations["obtener_4"];
+        /** Actualizar */
+        put: operations["actualizar_4"];
+        post?: never;
+        /** Desactivar (baja logica) */
+        delete: operations["desactivar_4"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/presentaciones/{id}/activar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        /** Reactivar */
+        patch: operations["activar_4"];
+        trace?: never;
+    };
+    "/api/v1/planta/tipos-merma": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Listar (paginado y filtrado) */
+        get: operations["listar_3"];
+        put?: never;
+        /** Crear */
+        post: operations["crear_3"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/tipos-merma/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Obtener por id */
+        get: operations["obtener_3"];
+        /** Actualizar */
+        put: operations["actualizar_3"];
+        post?: never;
+        /** Desactivar (baja logica) */
+        delete: operations["desactivar_3"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/tipos-merma/{id}/activar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        /** Reactivar */
+        patch: operations["activar_3"];
+        trace?: never;
+    };
+    "/api/v1/planta/trabajadores": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Listar (busca por nombres o numero de documento) */
+        get: operations["listar_2"];
+        put?: never;
+        /** Registrar (reutiliza la persona si el documento ya existe) */
+        post: operations["crear_2"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/trabajadores/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["obtener_2"];
+        /** Actualizar datos de identidad */
+        put: operations["actualizar_2"];
+        post?: never;
+        /** Desactivar (baja logica) */
+        delete: operations["desactivar_2"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/trabajadores/{id}/activar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["activar_2"];
         trace?: never;
     };
     "/api/v1/proveedores": {
@@ -1529,6 +2013,33 @@ export interface components {
             calibreId: string;
             porcentaje: number;
         };
+        CalibrePlantaRequest: {
+            codigo: string;
+            /** Format: uuid */
+            cultivoId: string;
+            nombre: string;
+            /** Format: int32 */
+            orden?: number;
+            rangos?: components["schemas"]["RangoCalibre"][];
+            todos?: boolean;
+        };
+        CalibrePlantaResponse: {
+            activo?: boolean;
+            codigo?: string;
+            /** Format: date-time */
+            createdAt?: string;
+            /** Format: uuid */
+            cultivoId?: string;
+            /** Format: uuid */
+            id?: string;
+            nombre?: string;
+            /** Format: int32 */
+            orden?: number;
+            rangos?: components["schemas"]["RangoCalibre"][];
+            todos?: boolean;
+            /** Format: date-time */
+            updatedAt?: string;
+        };
         CalibreRequest: {
             codigo: string;
             /** Format: uuid */
@@ -1633,6 +2144,31 @@ export interface components {
             id?: string;
             nombre?: string;
         };
+        CategoriaProductoRequest: {
+            codigo: string;
+            /** Format: uuid */
+            cultivoId: string;
+            exportable?: boolean;
+            nombre: string;
+            /** Format: int32 */
+            orden?: number;
+        };
+        CategoriaProductoResponse: {
+            activo?: boolean;
+            codigo?: string;
+            /** Format: date-time */
+            createdAt?: string;
+            /** Format: uuid */
+            cultivoId?: string;
+            exportable?: boolean;
+            /** Format: uuid */
+            id?: string;
+            nombre?: string;
+            /** Format: int32 */
+            orden?: number;
+            /** Format: date-time */
+            updatedAt?: string;
+        };
         ClaseCalidadRequest: {
             codigo: string;
             /** Format: uuid */
@@ -1720,6 +2256,56 @@ export interface components {
             frutosTotal?: number;
             /** Format: uuid */
             tipoDanoId: string;
+        };
+        DestinoMermaRequest: {
+            codigo: string;
+            nombre: string;
+            /** Format: int32 */
+            orden?: number;
+            /** @enum {string} */
+            tipo: "VENTA" | "REPROCESO" | "DESECHO";
+        };
+        DestinoMermaResponse: {
+            activo?: boolean;
+            codigo?: string;
+            /** Format: date-time */
+            createdAt?: string;
+            /** Format: uuid */
+            id?: string;
+            nombre?: string;
+            /** Format: int32 */
+            orden?: number;
+            /** @enum {string} */
+            tipo?: "VENTA" | "REPROCESO" | "DESECHO";
+            /** Format: date-time */
+            updatedAt?: string;
+        };
+        EmpaqueProductoRequest: {
+            codigo: string;
+            llevaEtiqueta?: boolean;
+            nombre: string;
+            /** Format: int32 */
+            orden?: number;
+            pesoKg: number;
+            /** Format: int32 */
+            unidadesPorPallet?: number;
+        };
+        EmpaqueProductoResponse: {
+            activo?: boolean;
+            codigo?: string;
+            /** Format: date-time */
+            createdAt?: string;
+            /** Format: uuid */
+            id?: string;
+            llevaEtiqueta?: boolean;
+            nombre?: string;
+            /** Format: int32 */
+            orden?: number;
+            pesoKg?: number;
+            /** Format: int32 */
+            unidadesPorPallet?: number;
+            /** Format: date-time */
+            updatedAt?: string;
         };
         Empresa: {
             /** Format: uuid */
@@ -1912,6 +2498,29 @@ export interface components {
             /** Format: uuid */
             tipoHumedadId: string;
         };
+        InsumoRequest: {
+            codigo: string;
+            nombre: string;
+            /** Format: int32 */
+            orden?: number;
+            stockMinimo?: number;
+            unidad: string;
+        };
+        InsumoResponse: {
+            activo?: boolean;
+            codigo?: string;
+            /** Format: date-time */
+            createdAt?: string;
+            /** Format: uuid */
+            id?: string;
+            nombre?: string;
+            /** Format: int32 */
+            orden?: number;
+            stockMinimo?: number;
+            unidad?: string;
+            /** Format: date-time */
+            updatedAt?: string;
+        };
         LocalidadRequest: {
             nombre: string;
             /** @enum {string} */
@@ -2009,6 +2618,17 @@ export interface components {
             observacion?: string;
             sanidad?: components["schemas"]["Sanidad"][];
         };
+        PageResponseCalibrePlantaResponse: {
+            content?: components["schemas"]["CalibrePlantaResponse"][];
+            /** Format: int32 */
+            page?: number;
+            /** Format: int32 */
+            size?: number;
+            /** Format: int64 */
+            totalElements?: number;
+            /** Format: int32 */
+            totalPages?: number;
+        };
         PageResponseCalibreResponse: {
             content?: components["schemas"]["CalibreResponse"][];
             /** Format: int32 */
@@ -2022,6 +2642,17 @@ export interface components {
         };
         PageResponseCampaniaResponse: {
             content?: components["schemas"]["CampaniaResponse"][];
+            /** Format: int32 */
+            page?: number;
+            /** Format: int32 */
+            size?: number;
+            /** Format: int64 */
+            totalElements?: number;
+            /** Format: int32 */
+            totalPages?: number;
+        };
+        PageResponseCategoriaProductoResponse: {
+            content?: components["schemas"]["CategoriaProductoResponse"][];
             /** Format: int32 */
             page?: number;
             /** Format: int32 */
@@ -2053,6 +2684,28 @@ export interface components {
             /** Format: int32 */
             totalPages?: number;
         };
+        PageResponseDestinoMermaResponse: {
+            content?: components["schemas"]["DestinoMermaResponse"][];
+            /** Format: int32 */
+            page?: number;
+            /** Format: int32 */
+            size?: number;
+            /** Format: int64 */
+            totalElements?: number;
+            /** Format: int32 */
+            totalPages?: number;
+        };
+        PageResponseEmpaqueProductoResponse: {
+            content?: components["schemas"]["EmpaqueProductoResponse"][];
+            /** Format: int32 */
+            page?: number;
+            /** Format: int32 */
+            size?: number;
+            /** Format: int64 */
+            totalElements?: number;
+            /** Format: int32 */
+            totalPages?: number;
+        };
         PageResponseEnfermedadResponse: {
             content?: components["schemas"]["EnfermedadResponse"][];
             /** Format: int32 */
@@ -2066,6 +2719,17 @@ export interface components {
         };
         PageResponseEvaluacionResumen: {
             content?: components["schemas"]["EvaluacionResumen"][];
+            /** Format: int32 */
+            page?: number;
+            /** Format: int32 */
+            size?: number;
+            /** Format: int64 */
+            totalElements?: number;
+            /** Format: int32 */
+            totalPages?: number;
+        };
+        PageResponseInsumoResponse: {
+            content?: components["schemas"]["InsumoResponse"][];
             /** Format: int32 */
             page?: number;
             /** Format: int32 */
@@ -2099,6 +2763,28 @@ export interface components {
         };
         PageResponsePersonaResponse: {
             content?: components["schemas"]["PersonaResponse"][];
+            /** Format: int32 */
+            page?: number;
+            /** Format: int32 */
+            size?: number;
+            /** Format: int64 */
+            totalElements?: number;
+            /** Format: int32 */
+            totalPages?: number;
+        };
+        PageResponsePlantaResponse: {
+            content?: components["schemas"]["PlantaResponse"][];
+            /** Format: int32 */
+            page?: number;
+            /** Format: int32 */
+            size?: number;
+            /** Format: int64 */
+            totalElements?: number;
+            /** Format: int32 */
+            totalPages?: number;
+        };
+        PageResponsePresentacionResponse: {
+            content?: components["schemas"]["PresentacionResponse"][];
             /** Format: int32 */
             page?: number;
             /** Format: int32 */
@@ -2176,6 +2862,17 @@ export interface components {
         };
         PageResponseTipoHumedadResponse: {
             content?: components["schemas"]["TipoHumedadResponse"][];
+            /** Format: int32 */
+            page?: number;
+            /** Format: int32 */
+            size?: number;
+            /** Format: int64 */
+            totalElements?: number;
+            /** Format: int32 */
+            totalPages?: number;
+        };
+        PageResponseTipoMermaResponse: {
+            content?: components["schemas"]["TipoMermaResponse"][];
             /** Format: int32 */
             page?: number;
             /** Format: int32 */
@@ -2307,6 +3004,29 @@ export interface components {
             /** Format: date-time */
             updatedAt?: string;
         };
+        PlantaRequest: {
+            codigo: string;
+            nombre: string;
+            /** Format: int32 */
+            orden?: number;
+            propia?: boolean;
+            ubicacion?: string;
+        };
+        PlantaResponse: {
+            activo?: boolean;
+            codigo?: string;
+            /** Format: date-time */
+            createdAt?: string;
+            /** Format: uuid */
+            id?: string;
+            nombre?: string;
+            /** Format: int32 */
+            orden?: number;
+            propia?: boolean;
+            ubicacion?: string;
+            /** Format: date-time */
+            updatedAt?: string;
+        };
         PrecioClase: {
             /** Format: uuid */
             claseCalidadId: string;
@@ -2317,9 +3037,43 @@ export interface components {
             numero?: number;
             precio?: number;
         };
+        PresentacionRequest: {
+            /** Format: int32 */
+            bulbosPorUnidad?: number;
+            codigo: string;
+            /** Format: uuid */
+            cultivoId: string;
+            nombre: string;
+            /** Format: int32 */
+            orden?: number;
+            pesoUnidadKg?: number;
+        };
+        PresentacionResponse: {
+            activo?: boolean;
+            /** Format: int32 */
+            bulbosPorUnidad?: number;
+            codigo?: string;
+            /** Format: date-time */
+            createdAt?: string;
+            /** Format: uuid */
+            cultivoId?: string;
+            /** Format: uuid */
+            id?: string;
+            nombre?: string;
+            /** Format: int32 */
+            orden?: number;
+            pesoUnidadKg?: number;
+            /** Format: date-time */
+            updatedAt?: string;
+        };
         Promedios: {
             calibres?: components["schemas"]["ValorPorcentaje"][];
             calidad?: components["schemas"]["ValorPorcentaje"][];
+        };
+        RangoCalibre: {
+            dimension?: string;
+            maxMm?: number;
+            minMm: number;
         };
         RefreshRequest: {
             refreshToken: string;
@@ -2520,6 +3274,33 @@ export interface components {
             /** Format: date-time */
             updatedAt?: string;
         };
+        TipoMermaRequest: {
+            codigo: string;
+            /** Format: uuid */
+            cultivoId: string;
+            nombre: string;
+            /** Format: int32 */
+            orden?: number;
+            reprocesable?: boolean;
+            sePesa?: boolean;
+        };
+        TipoMermaResponse: {
+            activo?: boolean;
+            codigo?: string;
+            /** Format: date-time */
+            createdAt?: string;
+            /** Format: uuid */
+            cultivoId?: string;
+            /** Format: uuid */
+            id?: string;
+            nombre?: string;
+            /** Format: int32 */
+            orden?: number;
+            reprocesable?: boolean;
+            sePesa?: boolean;
+            /** Format: date-time */
+            updatedAt?: string;
+        };
         UsuarioRequest: {
             clave?: string;
             dni: string;
@@ -2596,7 +3377,7 @@ export interface components {
 }
 export type $defs = Record<string, never>;
 export interface operations {
-    listar_18: {
+    listar_27: {
         parameters: {
             query?: {
                 q?: string;
@@ -2625,7 +3406,7 @@ export interface operations {
             };
         };
     };
-    crear_18: {
+    crear_27: {
         parameters: {
             query?: never;
             header?: never;
@@ -2649,7 +3430,7 @@ export interface operations {
             };
         };
     };
-    obtener_18: {
+    obtener_27: {
         parameters: {
             query?: never;
             header?: never;
@@ -2671,7 +3452,7 @@ export interface operations {
             };
         };
     };
-    actualizar_18: {
+    actualizar_27: {
         parameters: {
             query?: never;
             header?: never;
@@ -2697,7 +3478,7 @@ export interface operations {
             };
         };
     };
-    desactivar_15: {
+    desactivar_24: {
         parameters: {
             query?: never;
             header?: never;
@@ -2717,7 +3498,7 @@ export interface operations {
             };
         };
     };
-    activar_15: {
+    activar_24: {
         parameters: {
             query?: never;
             header?: never;
@@ -2853,7 +3634,7 @@ export interface operations {
             };
         };
     };
-    listar_17: {
+    listar_26: {
         parameters: {
             query?: {
                 q?: string;
@@ -2883,7 +3664,7 @@ export interface operations {
             };
         };
     };
-    crear_17: {
+    crear_26: {
         parameters: {
             query?: never;
             header?: never;
@@ -2907,7 +3688,7 @@ export interface operations {
             };
         };
     };
-    obtener_17: {
+    obtener_26: {
         parameters: {
             query?: never;
             header?: never;
@@ -2929,7 +3710,7 @@ export interface operations {
             };
         };
     };
-    actualizar_17: {
+    actualizar_26: {
         parameters: {
             query?: never;
             header?: never;
@@ -2951,6 +3732,1344 @@ export interface operations {
                 };
                 content: {
                     "*/*": components["schemas"]["CalibreResponse"];
+                };
+            };
+        };
+    };
+    desactivar_23: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_23: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CalibreResponse"];
+                };
+            };
+        };
+    };
+    listar_25: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseCampaniaResponse"];
+                };
+            };
+        };
+    };
+    crear_25: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CampaniaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CampaniaResponse"];
+                };
+            };
+        };
+    };
+    obtener_25: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CampaniaResponse"];
+                };
+            };
+        };
+    };
+    actualizar_25: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CampaniaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CampaniaResponse"];
+                };
+            };
+        };
+    };
+    desactivar_22: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_22: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CampaniaResponse"];
+                };
+            };
+        };
+    };
+    listar_24: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseClaseCalidadResponse"];
+                };
+            };
+        };
+    };
+    crear_24: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ClaseCalidadRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClaseCalidadResponse"];
+                };
+            };
+        };
+    };
+    obtener_24: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClaseCalidadResponse"];
+                };
+            };
+        };
+    };
+    actualizar_24: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ClaseCalidadRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClaseCalidadResponse"];
+                };
+            };
+        };
+    };
+    desactivar_21: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_21: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClaseCalidadResponse"];
+                };
+            };
+        };
+    };
+    listar_23: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseCondicionPagoResponse"];
+                };
+            };
+        };
+    };
+    crear_23: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CondicionPagoRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CondicionPagoResponse"];
+                };
+            };
+        };
+    };
+    obtener_23: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CondicionPagoResponse"];
+                };
+            };
+        };
+    };
+    actualizar_23: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CondicionPagoRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CondicionPagoResponse"];
+                };
+            };
+        };
+    };
+    desactivar_20: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_20: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CondicionPagoResponse"];
+                };
+            };
+        };
+    };
+    listar_29: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CultivoResponse"][];
+                };
+            };
+        };
+    };
+    obtener_29: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CultivoResponse"];
+                };
+            };
+        };
+    };
+    listar_22: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseEnfermedadResponse"];
+                };
+            };
+        };
+    };
+    crear_22: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["EnfermedadRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["EnfermedadResponse"];
+                };
+            };
+        };
+    };
+    obtener_22: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["EnfermedadResponse"];
+                };
+            };
+        };
+    };
+    actualizar_22: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["EnfermedadRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["EnfermedadResponse"];
+                };
+            };
+        };
+    };
+    desactivar_19: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_19: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["EnfermedadResponse"];
+                };
+            };
+        };
+    };
+    listar_21: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseLocalidadResponse"];
+                };
+            };
+        };
+    };
+    crear_21: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["LocalidadRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["LocalidadResponse"];
+                };
+            };
+        };
+    };
+    obtener_21: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["LocalidadResponse"];
+                };
+            };
+        };
+    };
+    actualizar_21: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["LocalidadRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["LocalidadResponse"];
+                };
+            };
+        };
+    };
+    desactivar_18: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_18: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["LocalidadResponse"];
+                };
+            };
+        };
+    };
+    listar_20: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseTipoCompraResponse"];
+                };
+            };
+        };
+    };
+    crear_20: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TipoCompraRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoCompraResponse"];
+                };
+            };
+        };
+    };
+    obtener_20: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoCompraResponse"];
+                };
+            };
+        };
+    };
+    actualizar_20: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TipoCompraRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoCompraResponse"];
+                };
+            };
+        };
+    };
+    desactivar_17: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_17: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoCompraResponse"];
+                };
+            };
+        };
+    };
+    listar_19: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseTipoDanoResponse"];
+                };
+            };
+        };
+    };
+    crear_19: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TipoDanoRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoDanoResponse"];
+                };
+            };
+        };
+    };
+    obtener_19: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoDanoResponse"];
+                };
+            };
+        };
+    };
+    actualizar_19: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TipoDanoRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoDanoResponse"];
+                };
+            };
+        };
+    };
+    desactivar_16: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_16: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoDanoResponse"];
+                };
+            };
+        };
+    };
+    listar_18: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseTipoEmpaqueResponse"];
+                };
+            };
+        };
+    };
+    crear_18: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TipoEmpaqueRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoEmpaqueResponse"];
+                };
+            };
+        };
+    };
+    obtener_18: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoEmpaqueResponse"];
+                };
+            };
+        };
+    };
+    actualizar_18: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TipoEmpaqueRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoEmpaqueResponse"];
+                };
+            };
+        };
+    };
+    desactivar_15: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_15: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoEmpaqueResponse"];
+                };
+            };
+        };
+    };
+    listar_17: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseTipoEmpasteResponse"];
+                };
+            };
+        };
+    };
+    crear_17: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TipoEmpasteRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoEmpasteResponse"];
+                };
+            };
+        };
+    };
+    obtener_17: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoEmpasteResponse"];
+                };
+            };
+        };
+    };
+    actualizar_17: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TipoEmpasteRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoEmpasteResponse"];
                 };
             };
         };
@@ -2992,7 +5111,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["CalibreResponse"];
+                    "*/*": components["schemas"]["TipoEmpasteResponse"];
                 };
             };
         };
@@ -3022,7 +5141,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["PageResponseCampaniaResponse"];
+                    "*/*": components["schemas"]["PageResponseTipoGastoResponse"];
                 };
             };
         };
@@ -3036,7 +5155,7 @@ export interface operations {
         };
         requestBody: {
             content: {
-                "application/json": components["schemas"]["CampaniaRequest"];
+                "application/json": components["schemas"]["TipoGastoRequest"];
             };
         };
         responses: {
@@ -3046,7 +5165,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["CampaniaResponse"];
+                    "*/*": components["schemas"]["TipoGastoResponse"];
                 };
             };
         };
@@ -3068,7 +5187,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["CampaniaResponse"];
+                    "*/*": components["schemas"]["TipoGastoResponse"];
                 };
             };
         };
@@ -3084,7 +5203,7 @@ export interface operations {
         };
         requestBody: {
             content: {
-                "application/json": components["schemas"]["CampaniaRequest"];
+                "application/json": components["schemas"]["TipoGastoRequest"];
             };
         };
         responses: {
@@ -3094,7 +5213,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["CampaniaResponse"];
+                    "*/*": components["schemas"]["TipoGastoResponse"];
                 };
             };
         };
@@ -3136,7 +5255,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["CampaniaResponse"];
+                    "*/*": components["schemas"]["TipoGastoResponse"];
                 };
             };
         };
@@ -3166,7 +5285,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["PageResponseClaseCalidadResponse"];
+                    "*/*": components["schemas"]["PageResponseTipoHumedadResponse"];
                 };
             };
         };
@@ -3180,7 +5299,7 @@ export interface operations {
         };
         requestBody: {
             content: {
-                "application/json": components["schemas"]["ClaseCalidadRequest"];
+                "application/json": components["schemas"]["TipoHumedadRequest"];
             };
         };
         responses: {
@@ -3190,7 +5309,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["ClaseCalidadResponse"];
+                    "*/*": components["schemas"]["TipoHumedadResponse"];
                 };
             };
         };
@@ -3212,7 +5331,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["ClaseCalidadResponse"];
+                    "*/*": components["schemas"]["TipoHumedadResponse"];
                 };
             };
         };
@@ -3228,7 +5347,7 @@ export interface operations {
         };
         requestBody: {
             content: {
-                "application/json": components["schemas"]["ClaseCalidadRequest"];
+                "application/json": components["schemas"]["TipoHumedadRequest"];
             };
         };
         responses: {
@@ -3238,7 +5357,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["ClaseCalidadResponse"];
+                    "*/*": components["schemas"]["TipoHumedadResponse"];
                 };
             };
         };
@@ -3280,7 +5399,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["ClaseCalidadResponse"];
+                    "*/*": components["schemas"]["TipoHumedadResponse"];
                 };
             };
         };
@@ -3310,7 +5429,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["PageResponseCondicionPagoResponse"];
+                    "*/*": components["schemas"]["PageResponseVariedadResponse"];
                 };
             };
         };
@@ -3324,7 +5443,7 @@ export interface operations {
         };
         requestBody: {
             content: {
-                "application/json": components["schemas"]["CondicionPagoRequest"];
+                "application/json": components["schemas"]["VariedadRequest"];
             };
         };
         responses: {
@@ -3334,7 +5453,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["CondicionPagoResponse"];
+                    "*/*": components["schemas"]["VariedadResponse"];
                 };
             };
         };
@@ -3356,7 +5475,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["CondicionPagoResponse"];
+                    "*/*": components["schemas"]["VariedadResponse"];
                 };
             };
         };
@@ -3372,7 +5491,7 @@ export interface operations {
         };
         requestBody: {
             content: {
-                "application/json": components["schemas"]["CondicionPagoRequest"];
+                "application/json": components["schemas"]["VariedadRequest"];
             };
         };
         responses: {
@@ -3382,7 +5501,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["CondicionPagoResponse"];
+                    "*/*": components["schemas"]["VariedadResponse"];
                 };
             };
         };
@@ -3408,1344 +5527,6 @@ export interface operations {
         };
     };
     activar_11: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["CondicionPagoResponse"];
-                };
-            };
-        };
-    };
-    listar_20: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["CultivoResponse"][];
-                };
-            };
-        };
-    };
-    obtener_20: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["CultivoResponse"];
-                };
-            };
-        };
-    };
-    listar_13: {
-        parameters: {
-            query?: {
-                q?: string;
-                activo?: boolean;
-                cultivoId?: string;
-                /** @description Zero-based page index (0..N) */
-                page?: number;
-                /** @description The size of the page to be returned */
-                size?: number;
-                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
-                sort?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["PageResponseEnfermedadResponse"];
-                };
-            };
-        };
-    };
-    crear_13: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["EnfermedadRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["EnfermedadResponse"];
-                };
-            };
-        };
-    };
-    obtener_13: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["EnfermedadResponse"];
-                };
-            };
-        };
-    };
-    actualizar_13: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["EnfermedadRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["EnfermedadResponse"];
-                };
-            };
-        };
-    };
-    desactivar_10: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    activar_10: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["EnfermedadResponse"];
-                };
-            };
-        };
-    };
-    listar_12: {
-        parameters: {
-            query?: {
-                q?: string;
-                activo?: boolean;
-                cultivoId?: string;
-                /** @description Zero-based page index (0..N) */
-                page?: number;
-                /** @description The size of the page to be returned */
-                size?: number;
-                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
-                sort?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["PageResponseLocalidadResponse"];
-                };
-            };
-        };
-    };
-    crear_12: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["LocalidadRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["LocalidadResponse"];
-                };
-            };
-        };
-    };
-    obtener_12: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["LocalidadResponse"];
-                };
-            };
-        };
-    };
-    actualizar_12: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["LocalidadRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["LocalidadResponse"];
-                };
-            };
-        };
-    };
-    desactivar_9: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    activar_9: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["LocalidadResponse"];
-                };
-            };
-        };
-    };
-    listar_11: {
-        parameters: {
-            query?: {
-                q?: string;
-                activo?: boolean;
-                cultivoId?: string;
-                /** @description Zero-based page index (0..N) */
-                page?: number;
-                /** @description The size of the page to be returned */
-                size?: number;
-                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
-                sort?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["PageResponseTipoCompraResponse"];
-                };
-            };
-        };
-    };
-    crear_11: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TipoCompraRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoCompraResponse"];
-                };
-            };
-        };
-    };
-    obtener_11: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoCompraResponse"];
-                };
-            };
-        };
-    };
-    actualizar_11: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TipoCompraRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoCompraResponse"];
-                };
-            };
-        };
-    };
-    desactivar_8: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    activar_8: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoCompraResponse"];
-                };
-            };
-        };
-    };
-    listar_10: {
-        parameters: {
-            query?: {
-                q?: string;
-                activo?: boolean;
-                cultivoId?: string;
-                /** @description Zero-based page index (0..N) */
-                page?: number;
-                /** @description The size of the page to be returned */
-                size?: number;
-                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
-                sort?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["PageResponseTipoDanoResponse"];
-                };
-            };
-        };
-    };
-    crear_10: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TipoDanoRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoDanoResponse"];
-                };
-            };
-        };
-    };
-    obtener_10: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoDanoResponse"];
-                };
-            };
-        };
-    };
-    actualizar_10: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TipoDanoRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoDanoResponse"];
-                };
-            };
-        };
-    };
-    desactivar_7: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    activar_7: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoDanoResponse"];
-                };
-            };
-        };
-    };
-    listar_9: {
-        parameters: {
-            query?: {
-                q?: string;
-                activo?: boolean;
-                cultivoId?: string;
-                /** @description Zero-based page index (0..N) */
-                page?: number;
-                /** @description The size of the page to be returned */
-                size?: number;
-                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
-                sort?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["PageResponseTipoEmpaqueResponse"];
-                };
-            };
-        };
-    };
-    crear_9: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TipoEmpaqueRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoEmpaqueResponse"];
-                };
-            };
-        };
-    };
-    obtener_9: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoEmpaqueResponse"];
-                };
-            };
-        };
-    };
-    actualizar_9: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TipoEmpaqueRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoEmpaqueResponse"];
-                };
-            };
-        };
-    };
-    desactivar_6: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    activar_6: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoEmpaqueResponse"];
-                };
-            };
-        };
-    };
-    listar_8: {
-        parameters: {
-            query?: {
-                q?: string;
-                activo?: boolean;
-                cultivoId?: string;
-                /** @description Zero-based page index (0..N) */
-                page?: number;
-                /** @description The size of the page to be returned */
-                size?: number;
-                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
-                sort?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["PageResponseTipoEmpasteResponse"];
-                };
-            };
-        };
-    };
-    crear_8: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TipoEmpasteRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoEmpasteResponse"];
-                };
-            };
-        };
-    };
-    obtener_8: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoEmpasteResponse"];
-                };
-            };
-        };
-    };
-    actualizar_8: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TipoEmpasteRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoEmpasteResponse"];
-                };
-            };
-        };
-    };
-    desactivar_5: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    activar_5: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoEmpasteResponse"];
-                };
-            };
-        };
-    };
-    listar_7: {
-        parameters: {
-            query?: {
-                q?: string;
-                activo?: boolean;
-                cultivoId?: string;
-                /** @description Zero-based page index (0..N) */
-                page?: number;
-                /** @description The size of the page to be returned */
-                size?: number;
-                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
-                sort?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["PageResponseTipoGastoResponse"];
-                };
-            };
-        };
-    };
-    crear_7: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TipoGastoRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoGastoResponse"];
-                };
-            };
-        };
-    };
-    obtener_7: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoGastoResponse"];
-                };
-            };
-        };
-    };
-    actualizar_7: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TipoGastoRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoGastoResponse"];
-                };
-            };
-        };
-    };
-    desactivar_4: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    activar_4: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoGastoResponse"];
-                };
-            };
-        };
-    };
-    listar_6: {
-        parameters: {
-            query?: {
-                q?: string;
-                activo?: boolean;
-                cultivoId?: string;
-                /** @description Zero-based page index (0..N) */
-                page?: number;
-                /** @description The size of the page to be returned */
-                size?: number;
-                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
-                sort?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["PageResponseTipoHumedadResponse"];
-                };
-            };
-        };
-    };
-    crear_6: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TipoHumedadRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoHumedadResponse"];
-                };
-            };
-        };
-    };
-    obtener_6: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoHumedadResponse"];
-                };
-            };
-        };
-    };
-    actualizar_6: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TipoHumedadRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoHumedadResponse"];
-                };
-            };
-        };
-    };
-    desactivar_3: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    activar_3: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["TipoHumedadResponse"];
-                };
-            };
-        };
-    };
-    listar_5: {
-        parameters: {
-            query?: {
-                q?: string;
-                activo?: boolean;
-                cultivoId?: string;
-                /** @description Zero-based page index (0..N) */
-                page?: number;
-                /** @description The size of the page to be returned */
-                size?: number;
-                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
-                sort?: string[];
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["PageResponseVariedadResponse"];
-                };
-            };
-        };
-    };
-    crear_5: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["VariedadRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["VariedadResponse"];
-                };
-            };
-        };
-    };
-    obtener_5: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["VariedadResponse"];
-                };
-            };
-        };
-    };
-    actualizar_5: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["VariedadRequest"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["VariedadResponse"];
-                };
-            };
-        };
-    };
-    desactivar_2: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    activar_2: {
         parameters: {
             query?: never;
             header?: never;
@@ -4829,7 +5610,7 @@ export interface operations {
             };
         };
     };
-    listar_19: {
+    listar_28: {
         parameters: {
             query?: {
                 estado?: "BORRADOR" | "CERRADA";
@@ -4882,7 +5663,7 @@ export interface operations {
             };
         };
     };
-    listar_4: {
+    listar_13: {
         parameters: {
             query?: never;
             header?: never;
@@ -4940,7 +5721,7 @@ export interface operations {
             };
         };
     };
-    obtener_4: {
+    obtener_13: {
         parameters: {
             query?: never;
             header?: never;
@@ -4962,7 +5743,7 @@ export interface operations {
             };
         };
     };
-    actualizar_4: {
+    actualizar_13: {
         parameters: {
             query?: never;
             header?: never;
@@ -5098,7 +5879,7 @@ export interface operations {
             };
         };
     };
-    listar_3: {
+    listar_12: {
         parameters: {
             query?: {
                 q?: string;
@@ -5130,7 +5911,7 @@ export interface operations {
             };
         };
     };
-    crear_3: {
+    crear_12: {
         parameters: {
             query?: never;
             header?: never;
@@ -5154,7 +5935,7 @@ export interface operations {
             };
         };
     };
-    obtener_3: {
+    obtener_12: {
         parameters: {
             query?: never;
             header?: never;
@@ -5176,7 +5957,7 @@ export interface operations {
             };
         };
     };
-    actualizar_3: {
+    actualizar_12: {
         parameters: {
             query?: never;
             header?: never;
@@ -5272,7 +6053,7 @@ export interface operations {
             };
         };
     };
-    obtener_19: {
+    obtener_28: {
         parameters: {
             query?: never;
             header?: never;
@@ -5350,7 +6131,7 @@ export interface operations {
             };
         };
     };
-    crear_4: {
+    crear_13: {
         parameters: {
             query?: never;
             header?: never;
@@ -5584,7 +6365,7 @@ export interface operations {
             };
         };
     };
-    listar_2: {
+    listar_11: {
         parameters: {
             query?: {
                 q?: string;
@@ -5612,7 +6393,7 @@ export interface operations {
             };
         };
     };
-    crear_2: {
+    crear_11: {
         parameters: {
             query?: never;
             header?: never;
@@ -5659,7 +6440,7 @@ export interface operations {
             };
         };
     };
-    obtener_2: {
+    obtener_11: {
         parameters: {
             query?: never;
             header?: never;
@@ -5681,7 +6462,7 @@ export interface operations {
             };
         };
     };
-    actualizar_2: {
+    actualizar_11: {
         parameters: {
             query?: never;
             header?: never;
@@ -5724,6 +6505,1301 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
+            };
+        };
+    };
+    listar_10: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseCalibrePlantaResponse"];
+                };
+            };
+        };
+    };
+    crear_10: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CalibrePlantaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CalibrePlantaResponse"];
+                };
+            };
+        };
+    };
+    obtener_10: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CalibrePlantaResponse"];
+                };
+            };
+        };
+    };
+    actualizar_10: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CalibrePlantaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CalibrePlantaResponse"];
+                };
+            };
+        };
+    };
+    desactivar_10: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_10: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CalibrePlantaResponse"];
+                };
+            };
+        };
+    };
+    listar_9: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseCategoriaProductoResponse"];
+                };
+            };
+        };
+    };
+    crear_9: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CategoriaProductoRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CategoriaProductoResponse"];
+                };
+            };
+        };
+    };
+    obtener_9: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CategoriaProductoResponse"];
+                };
+            };
+        };
+    };
+    actualizar_9: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CategoriaProductoRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CategoriaProductoResponse"];
+                };
+            };
+        };
+    };
+    desactivar_9: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_9: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CategoriaProductoResponse"];
+                };
+            };
+        };
+    };
+    listar_8: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseDestinoMermaResponse"];
+                };
+            };
+        };
+    };
+    crear_8: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DestinoMermaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["DestinoMermaResponse"];
+                };
+            };
+        };
+    };
+    obtener_8: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["DestinoMermaResponse"];
+                };
+            };
+        };
+    };
+    actualizar_8: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DestinoMermaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["DestinoMermaResponse"];
+                };
+            };
+        };
+    };
+    desactivar_8: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_8: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["DestinoMermaResponse"];
+                };
+            };
+        };
+    };
+    listar_7: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseEmpaqueProductoResponse"];
+                };
+            };
+        };
+    };
+    crear_7: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["EmpaqueProductoRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["EmpaqueProductoResponse"];
+                };
+            };
+        };
+    };
+    obtener_7: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["EmpaqueProductoResponse"];
+                };
+            };
+        };
+    };
+    actualizar_7: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["EmpaqueProductoRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["EmpaqueProductoResponse"];
+                };
+            };
+        };
+    };
+    desactivar_7: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_7: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["EmpaqueProductoResponse"];
+                };
+            };
+        };
+    };
+    listar_6: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseInsumoResponse"];
+                };
+            };
+        };
+    };
+    crear_6: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["InsumoRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["InsumoResponse"];
+                };
+            };
+        };
+    };
+    obtener_6: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["InsumoResponse"];
+                };
+            };
+        };
+    };
+    actualizar_6: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["InsumoRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["InsumoResponse"];
+                };
+            };
+        };
+    };
+    desactivar_6: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_6: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["InsumoResponse"];
+                };
+            };
+        };
+    };
+    listar_5: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponsePlantaResponse"];
+                };
+            };
+        };
+    };
+    crear_5: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PlantaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PlantaResponse"];
+                };
+            };
+        };
+    };
+    obtener_5: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PlantaResponse"];
+                };
+            };
+        };
+    };
+    actualizar_5: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PlantaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PlantaResponse"];
+                };
+            };
+        };
+    };
+    desactivar_5: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_5: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PlantaResponse"];
+                };
+            };
+        };
+    };
+    listar_4: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponsePresentacionResponse"];
+                };
+            };
+        };
+    };
+    crear_4: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PresentacionRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PresentacionResponse"];
+                };
+            };
+        };
+    };
+    obtener_4: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PresentacionResponse"];
+                };
+            };
+        };
+    };
+    actualizar_4: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PresentacionRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PresentacionResponse"];
+                };
+            };
+        };
+    };
+    desactivar_4: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_4: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PresentacionResponse"];
+                };
+            };
+        };
+    };
+    listar_3: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                cultivoId?: string;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseTipoMermaResponse"];
+                };
+            };
+        };
+    };
+    crear_3: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TipoMermaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoMermaResponse"];
+                };
+            };
+        };
+    };
+    obtener_3: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoMermaResponse"];
+                };
+            };
+        };
+    };
+    actualizar_3: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TipoMermaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoMermaResponse"];
+                };
+            };
+        };
+    };
+    desactivar_3: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_3: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["TipoMermaResponse"];
+                };
+            };
+        };
+    };
+    listar_2: {
+        parameters: {
+            query?: {
+                q?: string;
+                activo?: boolean;
+                /** @description Zero-based page index (0..N) */
+                page?: number;
+                /** @description The size of the page to be returned */
+                size?: number;
+                /** @description Sorting criteria in the format: property,(asc|desc). Default sort order is ascending. Multiple sort criteria are supported. */
+                sort?: string[];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PageResponseRolPersonaResponse"];
+                };
+            };
+        };
+    };
+    crear_2: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PersonaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["RolPersonaResponse"];
+                };
+            };
+        };
+    };
+    obtener_2: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["RolPersonaResponse"];
+                };
+            };
+        };
+    };
+    actualizar_2: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PersonaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["RolPersonaResponse"];
+                };
+            };
+        };
+    };
+    desactivar_2: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    activar_2: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["RolPersonaResponse"];
+                };
             };
         };
     };

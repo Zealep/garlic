@@ -1,4 +1,5 @@
 import type { Icon } from "@phosphor-icons/react"
+import { FactoryIcon } from "@phosphor-icons/react/dist/csr/Factory"
 import { HouseIcon } from "@phosphor-icons/react/dist/csr/House"
 import { PlantIcon } from "@phosphor-icons/react/dist/csr/Plant"
 import { ShieldCheckIcon } from "@phosphor-icons/react/dist/csr/ShieldCheck"
@@ -20,11 +21,18 @@ export interface Modulo {
 export const cargarInicio = () => import("@/features/inicio/InicioPage")
 export const cargarLotes = () => import("@/features/lotes/LotesPage")
 export const cargarLoteDetalle = () => import("@/features/lotes/LoteDetallePage")
+export const cargarCatalogosPlanta = () => import("@/features/catalogos-planta/CatalogosPlantaPage")
 export const cargarPerfiles = () => import("@/features/perfiles/PerfilesPage")
 
 export const MODULOS: Modulo[] = [
   { ruta: "/", texto: "Inicio", icono: HouseIcon, cargar: cargarInicio },
   { ruta: "/lotes", texto: "Lotes de campo", icono: PlantIcon, cargar: cargarLotes },
+  {
+    ruta: "/catalogos-planta",
+    texto: "Catálogos de planta",
+    icono: FactoryIcon,
+    cargar: cargarCatalogosPlanta,
+  },
   {
     ruta: "/perfiles",
     texto: "Perfiles y permisos",
