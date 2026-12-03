@@ -1,58 +1,243 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 @import "@fontsource-variable/inter";
 @import "@fontsource-variable/bricolage-grotesque";
 
-/* Tokens de design-system/garlic/MASTER.md (marca Guadalupe: verde + naranja sobre marfil) */
-@theme {
-  --color-primario: #10662f;
-  --color-primario-oscuro: #0b4521;
-  --color-primario-suave: #e8f2ea;
-  --color-secundario: #2e8b4e;
-  --color-secundario-suave: #ddefe2;
-  --color-acento: #ec9a2d;
-  --color-acento-suave: #fcebd3;
-  --color-fondo: #f7f4ec;
-  --color-superficie: #ffffff;
-  --color-superficie-alt: #efebdf;
-  --color-tinta: #1d2620;
-  --color-tinta-suave: #55605a;
-  --color-borde: #e2e0d6;
-  --color-error: #b42318;
-  --color-aviso: #b8740f;
-  --color-info: #2f6fa3;
+/*
+ * Tema shadcn con la marca Guadalupe (design-system/garlic/MASTER.md): verde + naranja sobre marfil.
+ * Solo tema claro (la oficina y la planta trabajan de día; no hay modo oscuro en MASTER.md).
+ */
+:root {
+  --background: #f7f4ec; /* marfil */
+  --foreground: #1d2620; /* ink */
+  --card: #ffffff;
+  --card-foreground: #1d2620;
+  --popover: #ffffff;
+  --popover-foreground: #1d2620;
+  --primary: #10662f; /* verde Guadalupe */
+  --primary-foreground: #ffffff;
+  --secondary: #efebdf; /* surfaceAlt */
+  --secondary-foreground: #1d2620;
+  --muted: #efebdf;
+  --muted-foreground: #55605a; /* inkMuted, 4.5:1 sobre marfil */
+  --accent: #e8f2ea; /* primarySoft: hover y selección */
+  --accent-foreground: #0b4521;
+  --destructive: #b42318;
+  --border: #e2e0d6;
+  --input: #d6d3c6;
+  --ring: #10662f;
+  --radius: 0.75rem; /* 12 px: inputs y botones; tarjetas rounded-xl ≈ 17 px */
 
+  /* Gráficos: verde, naranja cosecha, verde hoja, azul info, ámbar */
+  --chart-1: #10662f;
+  --chart-2: #ec9a2d;
+  --chart-3: #2e8b4e;
+  --chart-4: #2f6fa3;
+  --chart-5: #b8740f;
+
+  /* Menú lateral: verde profundo con texto blanco */
+  --sidebar: #0b4521;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: #0b4521;
+  --sidebar-accent: rgb(255 255 255 / 0.12);
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: rgb(255 255 255 / 0.14);
+  --sidebar-ring: #ec9a2d;
+
+  /* Extras de marca que shadcn no trae */
+  --acento: #ec9a2d; /* naranja cosecha: badges y alertas de corte */
+  --acento-suave: #fcebd3;
+  --exito: #2e8b4e;
+  --exito-suave: #ddefe2;
+  --aviso: #b8740f;
+  --info: #2f6fa3;
+}
+
+@theme inline {
   --font-sans: "Inter Variable", system-ui, sans-serif;
-  --font-titulo: "Bricolage Grotesque Variable", "Inter Variable", system-ui, sans-serif;
+  --font-heading: "Bricolage Grotesque Variable", "Inter Variable", system-ui, sans-serif;
 
-  --radius-control: 12px;
-  --radius-tarjeta: 18px;
-  --radius-panel: 28px;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-acento: var(--acento);
+  --color-acento-suave: var(--acento-suave);
+  --color-exito: var(--exito);
+  --color-exito-suave: var(--exito-suave);
+  --color-aviso: var(--aviso);
+  --color-info: var(--info);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
 }
 
 @layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
   html {
-    @apply bg-fondo text-tinta antialiased;
-    font-family: var(--font-sans);
+    /* respeta el tamaño de texto del sistema (rem) */
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background font-sans text-sm text-foreground antialiased;
   }
   h1,
   h2,
   h3 {
-    font-family: var(--font-titulo);
+    @apply font-heading;
   }
-  :focus-visible {
-    @apply outline-primario outline-2 outline-offset-2;
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
   }
+  /* El spinner no se detiene: solo se hace lento (ver .spinner) */
   @media (prefers-reduced-motion: reduce) {
-    *,
+    *:not(progress.spinner),
     *::before,
     *::after {
       transition-duration: 0ms !important;
       animation-duration: 0ms !important;
+      scroll-behavior: auto !important;
     }
   }
 }
 
 /* Cifras alineadas en tablas y KPIs */
-.cifra {
+@utility cifra {
   font-variant-numeric: tabular-nums;
+}
+
+/*
+ * Spinner (Modern Web Guidance "spinner"): <progress> sin value = indeterminado, accesible por sí mismo.
+ * Anillo con conic-gradient; máscara radial para el hueco (funciona en todos los navegadores).
+ */
+@layer components {
+  progress.spinner {
+    --size: 1.25rem;
+    --thickness: 2.5px;
+    --spinner-color: currentColor;
+    --track-color: color-mix(in oklab, currentColor 18%, transparent);
+    --_duracion: 0.9s;
+
+    inline-size: var(--size);
+    block-size: var(--size);
+    flex: none;
+    border: 0;
+    border-radius: 50%;
+    appearance: none;
+    background: conic-gradient(var(--spinner-color) 0 28%, var(--track-color) 0);
+    mask-image: radial-gradient(
+      farthest-side,
+      transparent calc(100% - var(--thickness)),
+      black calc(100% - var(--thickness))
+    );
+    animation: spinner-giro var(--_duracion) linear infinite;
+
+    &::-webkit-progress-bar,
+    &::-webkit-progress-value,
+    &::-moz-progress-bar {
+      background: none;
+    }
+
+    @media (forced-colors: active) {
+      forced-color-adjust: none;
+      --spinner-color: CanvasText;
+      --track-color: Canvas;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      --_duracion: 4s;
+    }
+  }
+
+  @keyframes spinner-giro {
+    to {
+      rotate: 1turn;
+    }
+  }
+}
+
+/*
+ * Tablas (Modern Web Guidance "responsive-table"): región desplazable con encabezado fijo; bajo 600 px de ancho
+ * del contenedor (no de la pantalla) cada fila se apila como tarjeta y cada dato muestra su etiqueta (data-label).
+ */
+@layer components {
+  .tabla-region {
+    container-type: inline-size;
+    overflow: auto;
+    max-inline-size: 100%;
+
+    & thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 1;
+      background: var(--secondary);
+    }
+  }
+
+  @container (width < 600px) {
+    .tabla-region :is(table, thead, tbody, tr, th, td) {
+      display: block;
+    }
+    .tabla-region thead {
+      display: none;
+    }
+    .tabla-region tbody tr {
+      height: auto !important;
+      margin: 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding-block: 0.5rem;
+    }
+    /* !important: las utilidades de Tailwind (h-10, text-right, whitespace-nowrap) ganan a esta capa */
+    .tabla-region :is(th, td) {
+      height: auto !important;
+      padding-block: 0.25rem !important;
+      text-align: start !important;
+      white-space: normal !important;
+    }
+    .tabla-region tbody th {
+      font-size: 1.0625rem;
+    }
+    .tabla-region td[data-label]::before {
+      content: attr(data-label) ": ";
+      font-weight: 600;
+      color: var(--muted-foreground);
+    }
+  }
 }

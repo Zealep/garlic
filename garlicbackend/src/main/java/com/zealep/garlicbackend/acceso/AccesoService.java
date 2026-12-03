@@ -14,6 +14,8 @@ import java.util.Optional;
 import java.util.UUID;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import com.zealep.garlicbackend.permiso.PerfilService;
+import com.zealep.garlicbackend.permiso.Permisos;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -35,9 +37,13 @@ public class AccesoService {
     private final Instalacion instalacion;
     /** Hash de una clave al azar: se compara aunque el DNI no exista (mismo tiempo de respuesta). */
     private final String senuelo;
+    private final Permisos permisos;
+    private final PerfilService perfiles;
 
     public AccesoService(Credenciales credenciales, TokenService tokens, PasswordEncoder encoder,
-            IntentosLogin intentos, Instalacion instalacion) {
+            IntentosLogin intentos, Instalacion instalacion, Permisos permisos, PerfilService perfiles) {
+        this.permisos = permisos;
+        this.perfiles = perfiles;
         this.credenciales = credenciales;
         this.tokens = tokens;
         this.encoder = encoder;
@@ -96,7 +102,7 @@ public class AccesoService {
     @Transactional(readOnly = true)
     public PerfilResponse perfil() {
         Credenciales.Usuario u = actual();
-        return new PerfilResponse(UsuarioSesion.de(u), credenciales.empresa(u.empresaId()).orElse(null));
+        return new PerfilResponse(sesion(u), credenciales.empresa(u.empresaId()).orElse(null));
     }
 
     /** Cambia la propia clave; cierra las demas sesiones del usuario (otros celulares). */
@@ -113,7 +119,7 @@ public class AccesoService {
         credenciales.revocarTodas(u.id(), UsuarioActual.sesion().orElse(null));
         logger.info("Cambio de clave: usuario {}", u.id());
         return new PerfilResponse(
-                UsuarioSesion.de(credenciales.porId(u.id()).orElseThrow()),
+                sesion(credenciales.porId(u.id()).orElseThrow()),
                 credenciales.empresa(u.empresaId()).orElse(null));
     }
 
@@ -125,12 +131,17 @@ public class AccesoService {
 
     private SesionResponse respuesta(Credenciales.Usuario u, UUID sesion, String refresh) {
         TokenService.Acceso acceso = tokens.acceso(u.id(), u.empresaId(), sesion, u.nombres(), u.admin());
-        return new SesionResponse(acceso.token(), acceso.expiraEn(), refresh, UsuarioSesion.de(u),
+        return new SesionResponse(acceso.token(), acceso.expiraEn(), refresh, sesion(u),
                 credenciales.empresa(u.empresaId()).orElse(null));
     }
 
     /** En la instalacion del cliente solo entran los usuarios de su empresa. */
     private boolean deLaInstalacion(Credenciales.Usuario u) {
         return instalacion.empresa().map(e -> e.id().equals(u.empresaId())).orElse(true);
+    }
+
+    /** Datos del usuario para la sesion, con sus permisos y perfil (E1). */
+    private UsuarioSesion sesion(Credenciales.Usuario u) {
+        return UsuarioSesion.de(u, permisos.de(u.id(), u.admin()), perfiles.asignado(u.id()).orElse(null));
     }
 }

@@ -163,7 +163,7 @@ Leyenda: ✅ se puede hacer ya · ⚠️ se puede empezar, un punto espera respu
 
 **Outcomes:** detallados con su verificación en `docs/erp/outcomes/E0.md` (O-E0.1 a O-E0.6).
 
-### E1 — Permisos por perfil (base) ⚠️
+### E1 — Permisos por perfil (base) ✅ — **implementada en local (2026-12-03)**; outcomes en `docs/erp/outcomes/E1.md`
 **Objetivo:** dejar listo el mecanismo de perfiles y permisos que usarán todos los módulos nuevos.
 - Perfiles configurables con permisos por acción (ver, registrar, aprobar) y por dato sensible
   (precios de compra, precios de venta, costos, pagos).

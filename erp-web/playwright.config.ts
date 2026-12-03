@@ -1,4 +1,4 @@
-import { defineConfig, devices } from "@playwright/test";
+import { defineConfig, devices } from "@playwright/test"
 
 /**
  * e2e de los outcomes (docs/erp/outcomes). Requiere el backend local con el perfil dev
@@ -33,4 +33,4 @@ export default defineConfig({
     url: "http://localhost:5174",
     reuseExistingServer: !process.env.CI,
   },
-});
+})

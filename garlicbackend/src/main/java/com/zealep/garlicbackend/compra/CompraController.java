@@ -23,6 +23,8 @@ import org.springframework.core.io.Resource;
 import org.springframework.http.CacheControl;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
+import com.zealep.garlicbackend.permiso.Permisos;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -47,23 +49,29 @@ public class CompraController {
     private final CompraService service;
     private final ComprobanteService comprobanteService;
 
-    public CompraController(CompraService service, ComprobanteService comprobanteService) {
+    private final Permisos permisos;
+
+    public CompraController(CompraService service, ComprobanteService comprobanteService, Permisos permisos) {
+        this.permisos = permisos;
         this.service = service;
         this.comprobanteService = comprobanteService;
     }
 
     @GetMapping("/lotes/{loteId}/compra")
-    @Operation(summary = "Fijacion de precio, cargas, gastos, pagos, comprobantes y balance del lote")
+    @Operation(summary = "Fijacion de precio, cargas, gastos, pagos, comprobantes y balance del lote "
+            + "(sin lo que el perfil no puede ver: precios, pagos o costos llegan en null / vacios)")
     public CompraLoteResponse obtener(@PathVariable UUID loteId) {
-        return service.obtener(loteId);
+        return VisibilidadCompra.filtrar(service.obtener(loteId), permisos.delUsuarioActual());
     }
 
+    @PreAuthorize("@permisos.tiene('compra.pago.ver')")
     @GetMapping("/compras/pendientes")
     @Operation(summary = "Lotes activos con saldo por pagar al agricultor (por pagar o parcial), del mayor saldo al menor")
     public List<PendientePago> pendientesDePago() {
         return service.pendientesDePago();
     }
 
+    @PreAuthorize("@permisos.tiene('compra.registrar')")
     @PutMapping("/lotes/{loteId}/fijacion-precio")
     @Operation(summary = "Crear o reemplazar la fijacion de precio (requiere una evaluacion cerrada del lote)")
     public ResponseEntity<FijacionResponse> guardarFijacion(@PathVariable UUID loteId,
@@ -71,6 +79,7 @@ public class CompraController {
         return responder(service.guardarFijacion(loteId, request));
     }
 
+    @PreAuthorize("@permisos.tiene('compra.registrar')")
     @PutMapping("/lotes/{loteId}/cargas/{id}")
     @Operation(summary = "Crear o actualizar una carga (camion)")
     public ResponseEntity<CargaResponse> guardarCarga(@PathVariable UUID loteId, @PathVariable UUID id,
@@ -78,6 +87,7 @@ public class CompraController {
         return responder(service.guardarCarga(loteId, id, request));
     }
 
+    @PreAuthorize("@permisos.tiene('compra.registrar')")
     @DeleteMapping("/lotes/{loteId}/cargas/{id}")
     @Operation(summary = "Eliminar una carga (409 si tiene gastos vinculados)")
     public ResponseEntity<Void> eliminarCarga(@PathVariable UUID loteId, @PathVariable UUID id) {
@@ -85,6 +95,7 @@ public class CompraController {
         return ResponseEntity.noContent().build();
     }
 
+    @PreAuthorize("@permisos.tiene('compra.registrar')")
     @PutMapping("/lotes/{loteId}/gastos/{id}")
     @Operation(summary = "Crear o actualizar un gasto vinculado a la materia prima")
     public ResponseEntity<GastoResponse> guardarGasto(@PathVariable UUID loteId, @PathVariable UUID id,
@@ -92,12 +103,14 @@ public class CompraController {
         return responder(service.guardarGasto(loteId, id, request));
     }
 
+    @PreAuthorize("@permisos.tiene('compra.registrar')")
     @DeleteMapping("/lotes/{loteId}/gastos/{id}")
     public ResponseEntity<Void> eliminarGasto(@PathVariable UUID loteId, @PathVariable UUID id) {
         service.eliminarGasto(loteId, id);
         return ResponseEntity.noContent().build();
     }
 
+    @PreAuthorize("@permisos.tiene('compra.registrar')")
     @PutMapping("/lotes/{loteId}/pagos/{id}")
     @Operation(summary = "Crear o actualizar un pago (abono / adelanto) por la materia prima")
     public ResponseEntity<PagoResponse> guardarPago(@PathVariable UUID loteId, @PathVariable UUID id,
@@ -105,12 +118,14 @@ public class CompraController {
         return responder(service.guardarPago(loteId, id, request));
     }
 
+    @PreAuthorize("@permisos.tiene('compra.registrar')")
     @DeleteMapping("/lotes/{loteId}/pagos/{id}")
     public ResponseEntity<Void> eliminarPago(@PathVariable UUID loteId, @PathVariable UUID id) {
         service.eliminarPago(loteId, id);
         return ResponseEntity.noContent().build();
     }
 
+    @PreAuthorize("@permisos.tiene('compra.registrar')")
     @PostMapping(path = "/lotes/{loteId}/comprobantes", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
     @Operation(summary = "Subir foto de respaldo de una carga, gasto o pago (id opcional del cliente: 200 si ya existe)")
     public ResponseEntity<ComprobanteResponse> subirComprobante(
@@ -135,6 +150,7 @@ public class CompraController {
                 .body(archivo.contenido());
     }
 
+    @PreAuthorize("@permisos.tiene('compra.registrar')")
     @DeleteMapping("/comprobantes/{id}")
     public ResponseEntity<Void> eliminarComprobante(@PathVariable UUID id) {
         comprobanteService.eliminar(id);

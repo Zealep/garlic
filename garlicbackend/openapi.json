@@ -3936,7 +3936,7 @@
             "description" : "OK"
           }
         },
-        "summary" : "Fijacion de precio, cargas, gastos, pagos, comprobantes y balance del lote",
+        "summary" : "Fijacion de precio, cargas, gastos, pagos, comprobantes y balance del lote (sin lo que el perfil no puede ver: precios, pagos o costos llegan en null / vacios)",
         "tags" : [ "Compra del lote (precio, cargas, gastos, pagos)" ]
       }
     },
@@ -4263,6 +4263,110 @@
         },
         "summary" : "Crear o actualizar un pago (abono / adelanto) por la materia prima",
         "tags" : [ "Compra del lote (precio, cargas, gastos, pagos)" ]
+      }
+    },
+    "/api/v1/perfiles" : {
+      "get" : {
+        "operationId" : "perfiles",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "type" : "array",
+                  "items" : {
+                    "$ref" : "#/components/schemas/PerfilAccesoResponse"
+                  }
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Perfiles de la empresa con sus permisos",
+        "tags" : [ "Perfiles y permisos" ]
+      }
+    },
+    "/api/v1/perfiles/asignaciones" : {
+      "get" : {
+        "operationId" : "asignaciones",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "type" : "array",
+                  "items" : {
+                    "$ref" : "#/components/schemas/AsignacionPerfilResponse"
+                  }
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Usuarios con perfil asignado (los que no aparecen tienen acceso completo)",
+        "tags" : [ "Perfiles y permisos" ]
+      }
+    },
+    "/api/v1/perfiles/{id}" : {
+      "put" : {
+        "operationId" : "guardar",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PerfilAccesoRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PerfilAccesoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Crear o reemplazar un perfil (nombre, permisos, activo); aplica en la siguiente request",
+        "tags" : [ "Perfiles y permisos" ]
+      }
+    },
+    "/api/v1/permisos" : {
+      "get" : {
+        "operationId" : "permisos",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "type" : "array",
+                  "items" : {
+                    "$ref" : "#/components/schemas/PermisoResponse"
+                  }
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Catalogo de permisos del sistema",
+        "tags" : [ "Perfiles y permisos" ]
       }
     },
     "/api/v1/personas" : {
@@ -4915,6 +5019,44 @@
         "tags" : [ "Usuarios" ]
       }
     },
+    "/api/v1/usuarios/{id}/perfil" : {
+      "put" : {
+        "operationId" : "asignar",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/AsignacionPerfilRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/AsignacionPerfilResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Asignar un perfil al usuario (perfilId null = sin perfil: acceso completo)",
+        "tags" : [ "Perfiles y permisos" ]
+      }
+    },
     "/instalacion/empresa" : {
       "get" : {
         "operationId" : "empresa",
@@ -4937,6 +5079,28 @@
   },
   "components" : {
     "schemas" : {
+      "AsignacionPerfilRequest" : {
+        "type" : "object",
+        "properties" : {
+          "perfilId" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        }
+      },
+      "AsignacionPerfilResponse" : {
+        "type" : "object",
+        "properties" : {
+          "perfilId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "usuarioId" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        }
+      },
       "Calibre" : {
         "type" : "object",
         "properties" : {
@@ -6829,6 +6993,72 @@
           }
         }
       },
+      "PerfilAccesoRequest" : {
+        "type" : "object",
+        "properties" : {
+          "activo" : {
+            "type" : "boolean"
+          },
+          "descripcion" : {
+            "type" : "string",
+            "maxLength" : 250,
+            "minLength" : 0
+          },
+          "nombre" : {
+            "type" : "string",
+            "maxLength" : 80,
+            "minLength" : 0
+          },
+          "permisos" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            },
+            "uniqueItems" : true
+          }
+        },
+        "required" : [ "nombre", "permisos" ]
+      },
+      "PerfilAccesoResponse" : {
+        "type" : "object",
+        "properties" : {
+          "activo" : {
+            "type" : "boolean"
+          },
+          "descripcion" : {
+            "type" : "string"
+          },
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "nombre" : {
+            "type" : "string"
+          },
+          "permisos" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          },
+          "usuarios" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        }
+      },
+      "PerfilAsignado" : {
+        "type" : "object",
+        "properties" : {
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "nombre" : {
+            "type" : "string"
+          }
+        }
+      },
       "PerfilResponse" : {
         "type" : "object",
         "properties" : {
@@ -6837,6 +7067,20 @@
           },
           "usuario" : {
             "$ref" : "#/components/schemas/UsuarioSesion"
+          }
+        }
+      },
+      "PermisoResponse" : {
+        "type" : "object",
+        "properties" : {
+          "codigo" : {
+            "type" : "string"
+          },
+          "descripcion" : {
+            "type" : "string"
+          },
+          "grupo" : {
+            "type" : "string"
           }
         }
       },
@@ -7562,6 +7806,15 @@
           },
           "nombres" : {
             "type" : "string"
+          },
+          "perfil" : {
+            "$ref" : "#/components/schemas/PerfilAsignado"
+          },
+          "permisos" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
           }
         }
       },

@@ -1138,7 +1138,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        /** Fijacion de precio, cargas, gastos, pagos, comprobantes y balance del lote */
+        /** Fijacion de precio, cargas, gastos, pagos, comprobantes y balance del lote (sin lo que el perfil no puede ver: precios, pagos o costos llegan en null / vacios) */
         get: operations["obtener_19"];
         put?: never;
         post?: never;
@@ -1229,6 +1229,74 @@ export interface paths {
         put: operations["guardarPago"];
         post?: never;
         delete: operations["eliminarPago"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/perfiles": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Perfiles de la empresa con sus permisos */
+        get: operations["perfiles"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/perfiles/asignaciones": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Usuarios con perfil asignado (los que no aparecen tienen acceso completo) */
+        get: operations["asignaciones"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/perfiles/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** Crear o reemplazar un perfil (nombre, permisos, activo); aplica en la siguiente request */
+        put: operations["guardar"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/permisos": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Catalogo de permisos del sistema */
+        get: operations["permisos"];
+        put?: never;
+        post?: never;
+        delete?: never;
         options?: never;
         head?: never;
         patch?: never;
@@ -1408,6 +1476,23 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/usuarios/{id}/perfil": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** Asignar un perfil al usuario (perfilId null = sin perfil: acceso completo) */
+        put: operations["asignar"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/instalacion/empresa": {
         parameters: {
             query?: never;
@@ -1429,6 +1514,16 @@ export interface paths {
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
+        AsignacionPerfilRequest: {
+            /** Format: uuid */
+            perfilId?: string;
+        };
+        AsignacionPerfilResponse: {
+            /** Format: uuid */
+            perfilId?: string;
+            /** Format: uuid */
+            usuarioId?: string;
+        };
         Calibre: {
             /** Format: uuid */
             calibreId: string;
@@ -2154,9 +2249,35 @@ export interface components {
             totalPagado?: number;
             zona?: string;
         };
+        PerfilAccesoRequest: {
+            activo?: boolean;
+            descripcion?: string;
+            nombre: string;
+            permisos: string[];
+        };
+        PerfilAccesoResponse: {
+            activo?: boolean;
+            descripcion?: string;
+            /** Format: uuid */
+            id?: string;
+            nombre?: string;
+            permisos?: string[];
+            /** Format: int32 */
+            usuarios?: number;
+        };
+        PerfilAsignado: {
+            /** Format: uuid */
+            id?: string;
+            nombre?: string;
+        };
         PerfilResponse: {
             empresa?: components["schemas"]["EmpresaSesion"];
             usuario?: components["schemas"]["UsuarioSesion"];
+        };
+        PermisoResponse: {
+            codigo?: string;
+            descripcion?: string;
+            grupo?: string;
         };
         PersonaRef: {
             /** Format: uuid */
@@ -2433,6 +2554,8 @@ export interface components {
             /** Format: uuid */
             id?: string;
             nombres?: string;
+            perfil?: components["schemas"]["PerfilAsignado"];
+            permisos?: string[];
         };
         ValorPorcentaje: {
             codigo?: string;
@@ -5375,6 +5498,92 @@ export interface operations {
             };
         };
     };
+    perfiles: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PerfilAccesoResponse"][];
+                };
+            };
+        };
+    };
+    asignaciones: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["AsignacionPerfilResponse"][];
+                };
+            };
+        };
+    };
+    guardar: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PerfilAccesoRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PerfilAccesoResponse"];
+                };
+            };
+        };
+    };
+    permisos: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PermisoResponse"][];
+                };
+            };
+        };
+    };
     listar_2: {
         parameters: {
             query?: {
@@ -5827,6 +6036,32 @@ export interface operations {
                 };
                 content: {
                     "*/*": components["schemas"]["UsuarioResponse"];
+                };
+            };
+        };
+    };
+    asignar: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AsignacionPerfilRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["AsignacionPerfilResponse"];
                 };
             };
         };

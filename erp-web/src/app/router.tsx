@@ -1,39 +1,39 @@
-import { createBrowserRouter } from "react-router";
-import { CambiarClavePage } from "@/features/auth/CambiarClavePage";
-import { LoginPage } from "@/features/auth/LoginPage";
-import { AppShell } from "./AppShell";
-import { NoEncontrado } from "./NoEncontrado";
-import { RequiereSesion } from "./RequiereSesion";
+import { createBrowserRouter } from "react-router"
+import { LoginPage } from "@/features/auth/LoginPage"
+import { cargarInicio, cargarLoteDetalle, cargarLotes, cargarPerfiles } from "./modulos"
+import { NoEncontrado } from "./NoEncontrado"
+import { RequiereSesion } from "./RequiereSesion"
 
 export const router = createBrowserRouter([
   { path: "/login", element: <LoginPage /> },
   {
     element: <RequiereSesion permitirClaveTemporal />,
-    children: [{ path: "/cambiar-clave", element: <CambiarClavePage /> }],
+    children: [
+      {
+        path: "/cambiar-clave",
+        lazy: () =>
+          import("@/features/auth/CambiarClavePage").then((m) => ({ Component: m.CambiarClavePage })),
+      },
+    ],
   },
   {
     element: <RequiereSesion />,
     children: [
       {
-        element: <AppShell />,
+        // El layout (sidebar, sheet, tooltip de Radix) se baja después del login: la pantalla de entrada queda liviana
+        lazy: () => import("./AppShell").then((m) => ({ Component: m.AppShell })),
         children: [
           // Cada módulo se carga al entrar (bundle inicial liviano para la tablet)
-          {
-            index: true,
-            lazy: () => import("@/features/inicio/InicioPage").then((m) => ({ Component: m.InicioPage })),
-          },
-          {
-            path: "lotes",
-            lazy: () => import("@/features/lotes/LotesPage").then((m) => ({ Component: m.LotesPage })),
-          },
+          { index: true, lazy: () => cargarInicio().then((m) => ({ Component: m.InicioPage })) },
+          { path: "lotes", lazy: () => cargarLotes().then((m) => ({ Component: m.LotesPage })) },
           {
             path: "lotes/:id",
-            lazy: () =>
-              import("@/features/lotes/LoteDetallePage").then((m) => ({ Component: m.LoteDetallePage })),
+            lazy: () => cargarLoteDetalle().then((m) => ({ Component: m.LoteDetallePage })),
           },
+          { path: "perfiles", lazy: () => cargarPerfiles().then((m) => ({ Component: m.PerfilesPage })) },
           { path: "*", element: <NoEncontrado /> },
         ],
       },
     ],
   },
-]);
+])

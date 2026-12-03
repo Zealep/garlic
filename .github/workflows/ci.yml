@@ -28,6 +28,15 @@ jobs:
       - run: ./mvnw -B verify
       - name: Contrato OpenAPI al día (O-E0.4)
         run: git diff --exit-code -- openapi.json || (echo "::error::garlicbackend/openapi.json desactualizado. Ejecute ./mvnw verify y suba el archivo." && exit 1)
+      # El API que usa la app de compras solo crece: no se quita ni cambia nada (CLAUDE.md, "API de la app congelado")
+      - name: API compatible con la app de compras
+        env:
+          BASE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ]; then echo "Sin commit base"; exit 0; fi
+          git fetch --depth=1 origin "$BASE"
+          if ! git show "$BASE:garlicbackend/openapi.json" > /tmp/openapi-base.json 2>/dev/null; then echo "La base no tiene contrato"; exit 0; fi
+          node ../.github/scripts/api-compatible.mjs /tmp/openapi-base.json openapi.json
 
   app:
     name: App Flutter (analyze + test)

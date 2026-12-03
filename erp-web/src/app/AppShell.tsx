@@ -1,130 +1,121 @@
-import { House, List, Plant, SignOut, X, Key } from "@phosphor-icons/react";
-import type { Icon } from "@phosphor-icons/react";
-import { useQueryClient } from "@tanstack/react-query";
-import { useState } from "react";
-import { Link, NavLink, Outlet } from "react-router";
-import { salir, useSesion } from "@/features/auth/acceso";
-import { cn } from "@/lib/cn";
+import { KeyIcon } from "@phosphor-icons/react/dist/csr/Key"
+import { SignOutIcon } from "@phosphor-icons/react/dist/csr/SignOut"
+import { useQueryClient } from "@tanstack/react-query"
+import { Link, NavLink, Outlet, matchPath, useLocation } from "react-router"
+import { Button } from "@/components/ui/button"
+import {
+  Sidebar,
+  SidebarContent,
+  SidebarGroup,
+  SidebarGroupContent,
+  SidebarHeader,
+  SidebarInset,
+  SidebarMenu,
+  SidebarMenuButton,
+  SidebarMenuItem,
+  SidebarProvider,
+  SidebarTrigger,
+  useSidebar,
+} from "@/components/ui/sidebar"
+import { salir, useRefrescoDeSesion, useSesion } from "@/features/auth/acceso"
+import { useEsAdmin } from "@/features/auth/permisos"
+import { MODULOS } from "./modulos"
 
-interface Destino {
-  a: string;
-  texto: string;
-  icono: Icon;
+function MenuModulos() {
+  const { pathname } = useLocation()
+  const { isMobile, setOpenMobile } = useSidebar()
+  const admin = useEsAdmin()
+  return (
+    <SidebarMenu>
+      {MODULOS.filter((m) => admin || !m.soloAdmin).map(({ ruta, texto, icono: Icono, cargar }) => {
+        const activo = matchPath({ path: ruta, end: ruta === "/" }, pathname) !== null
+        return (
+          <SidebarMenuItem key={ruta}>
+            <SidebarMenuButton
+              asChild
+              isActive={activo}
+              className="data-active:bg-sidebar-primary data-active:text-sidebar-primary-foreground"
+            >
+              <NavLink
+                to={ruta}
+                end={ruta === "/"}
+                onMouseEnter={() => void cargar()}
+                onFocus={() => void cargar()}
+                onClick={() => isMobile && setOpenMobile(false)}
+              >
+                <Icono weight="bold" aria-hidden />
+                <span>{texto}</span>
+              </NavLink>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+        )
+      })}
+    </SidebarMenu>
+  )
 }
 
-/** Un destino por módulo; los de planta se agregan en sus entregas (E2 en adelante). */
-const MENU: Destino[] = [
-  { a: "/", texto: "Inicio", icono: House },
-  { a: "/lotes", texto: "Lotes de campo", icono: Plant },
-];
+function Cabecera() {
+  const s = useSesion()
+  const queryClient = useQueryClient()
+  const { isMobile, openMobile, open } = useSidebar()
+  if (s.estado !== "activa") return null
 
-function Menu({ alElegir }: { alElegir?: () => void }) {
+  const cerrarSesion = async () => {
+    await salir()
+    queryClient.clear()
+  }
+
   return (
-    <nav aria-label="Módulos" className="flex flex-col gap-1">
-      {MENU.map(({ a, texto, icono: Icono }) => (
-        <NavLink
-          key={a}
-          to={a}
-          end={a === "/"}
-          onClick={alElegir}
-          className={({ isActive }) =>
-            cn(
-              "rounded-control flex min-h-12 items-center gap-3 px-4 font-medium text-white/85 transition-colors hover:bg-white/10 hover:text-white",
-              isActive && "text-primario-oscuro hover:text-primario-oscuro bg-white hover:bg-white",
-            )
-          }
-        >
-          <Icono size={22} weight="bold" aria-hidden />
-          {texto}
-        </NavLink>
-      ))}
-    </nav>
-  );
+    <header className="sticky top-0 z-10 flex h-12 items-center gap-1.5 border-b bg-background/95 px-2 backdrop-blur lg:px-4">
+      <SidebarTrigger size="icon" aria-expanded={isMobile ? openMobile : open} />
+      <p className="min-w-0 flex-1 truncate text-sm text-muted-foreground">
+        <span className="font-semibold text-foreground">{s.empresa.razonSocial}</span>
+        <span className="hidden sm:inline"> · RUC {s.empresa.ruc}</span>
+      </p>
+      <span className="hidden text-xs font-medium md:inline">{s.usuario.nombres}</span>
+      <Button asChild variant="ghost" size="icon" title="Cambiar contraseña">
+        <Link to="/cambiar-clave" aria-label="Cambiar contraseña">
+          <KeyIcon aria-hidden />
+        </Link>
+      </Button>
+      <Button variant="ghost" onClick={() => void cerrarSesion()} aria-label="Salir">
+        <SignOutIcon aria-hidden />
+        <span className="hidden sm:inline">Salir</span>
+      </Button>
+    </header>
+  )
 }
 
 export function AppShell() {
-  const s = useSesion();
-  const queryClient = useQueryClient();
-  const [abierto, setAbierto] = useState(false);
-  if (s.estado !== "activa") return null;
-
-  const cerrarSesion = async () => {
-    await salir();
-    queryClient.clear();
-  };
-
+  useRefrescoDeSesion()
   return (
-    <div className="min-h-dvh lg:grid lg:grid-cols-[260px_1fr]">
-      {/* Menú lateral: fijo desde 1024 px; cajón en pantallas menores */}
-      <aside
-        className={cn(
-          "bg-primario-oscuro fixed inset-y-0 left-0 z-30 flex w-[260px] flex-col p-4 transition-transform duration-200 lg:static lg:translate-x-0",
-          abierto ? "translate-x-0" : "-translate-x-full",
-        )}
-      >
-        <div className="mb-6 flex items-center justify-between">
-          <Link to="/" className="rounded-control px-2 py-1">
+    <SidebarProvider>
+      <Sidebar>
+        <SidebarHeader className="px-3 py-3">
+          <Link to="/" className="rounded-lg px-2 py-1">
             <img
               src="/marca/logo-blanco.png"
               alt="Agroexportadora Guadalupe — Inicio"
-              className="h-10 w-auto"
+              className="h-8 w-auto"
             />
           </Link>
-          <button
-            className="rounded-control grid size-12 place-items-center text-white lg:hidden"
-            onClick={() => setAbierto(false)}
-            aria-label="Cerrar menú"
-          >
-            <X size={22} weight="bold" />
-          </button>
-        </div>
-        <Menu alElegir={() => setAbierto(false)} />
-      </aside>
-      {abierto && (
-        <div
-          className="bg-tinta/40 fixed inset-0 z-20 lg:hidden"
-          onClick={() => setAbierto(false)}
-          aria-hidden
-        />
-      )}
-
-      <div className="flex min-w-0 flex-col">
-        <header className="border-borde bg-fondo/95 sticky top-0 z-10 flex min-h-16 items-center gap-3 border-b px-4 backdrop-blur lg:px-8">
-          <button
-            className="rounded-control hover:bg-superficie-alt grid size-12 place-items-center lg:hidden"
-            onClick={() => setAbierto(true)}
-            aria-label="Abrir menú"
-          >
-            <List size={24} weight="bold" />
-          </button>
-          <p className="text-tinta-suave min-w-0 flex-1 truncate text-sm">
-            <span className="text-tinta font-semibold">{s.empresa.razonSocial}</span>
-            <span className="hidden sm:inline"> · RUC {s.empresa.ruc}</span>
-          </p>
-          <span className="hidden text-sm font-medium md:inline" data-testid="usuario-actual">
-            {s.usuario.nombres}
-          </span>
-          <Link
-            to="/cambiar-clave"
-            className="rounded-control text-tinta-suave hover:bg-superficie-alt grid size-12 place-items-center"
-            aria-label="Cambiar contraseña"
-            title="Cambiar contraseña"
-          >
-            <Key size={22} />
-          </Link>
-          <button
-            onClick={() => void cerrarSesion()}
-            aria-label="Salir"
-            className="rounded-control text-tinta-suave hover:bg-superficie-alt hover:text-tinta inline-flex min-h-12 items-center gap-2 px-3"
-          >
-            <SignOut size={22} aria-hidden />
-            <span className="hidden sm:inline">Salir</span>
-          </button>
-        </header>
-        <main className="mx-auto w-full max-w-7xl flex-1 p-4 lg:p-8">
+        </SidebarHeader>
+        <SidebarContent>
+          <SidebarGroup>
+            <SidebarGroupContent>
+              <nav aria-label="Módulos">
+                <MenuModulos />
+              </nav>
+            </SidebarGroupContent>
+          </SidebarGroup>
+        </SidebarContent>
+      </Sidebar>
+      <SidebarInset>
+        <Cabecera />
+        <div className="mx-auto w-full max-w-[96rem] flex-1 p-3 lg:p-5">
           <Outlet />
-        </main>
-      </div>
-    </div>
-  );
+        </div>
+      </SidebarInset>
+    </SidebarProvider>
+  )
 }

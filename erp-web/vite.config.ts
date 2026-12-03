@@ -1,11 +1,11 @@
 /// <reference types="vitest/config" />
-import { defineConfig } from "vite";
-import react from "@vitejs/plugin-react";
-import tailwindcss from "@tailwindcss/vite";
-import { fileURLToPath, URL } from "node:url";
+import { defineConfig } from "vite"
+import react from "@vitejs/plugin-react"
+import tailwindcss from "@tailwindcss/vite"
+import { fileURLToPath, URL } from "node:url"
 
 // En desarrollo el API se proxia al backend local: mismo origen que en el servidor (sin CORS).
-const backend = process.env.ERP_BACKEND_URL ?? "http://localhost:8080";
+const backend = process.env.ERP_BACKEND_URL ?? "http://localhost:8080"
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
@@ -29,4 +29,4 @@ export default defineConfig({
     setupFiles: ["./src/test/setup.ts"],
     include: ["src/**/*.test.{ts,tsx}"],
   },
-});
+})

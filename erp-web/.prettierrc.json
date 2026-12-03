@@ -1,1 +1,12 @@
-{ "printWidth": 110, "plugins": ["prettier-plugin-tailwindcss"] }
+{
+  "printWidth": 110,
+  "plugins": [
+    "prettier-plugin-tailwindcss"
+  ],
+  "semi": false,
+  "tailwindStylesheet": "./src/index.css",
+  "tailwindFunctions": [
+    "cn",
+    "cva"
+  ]
+}

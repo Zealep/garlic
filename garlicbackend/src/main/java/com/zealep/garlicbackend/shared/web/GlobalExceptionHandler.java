@@ -65,7 +65,7 @@ public class GlobalExceptionHandler extends ResponseEntityExceptionHandler {
 
     @ExceptionHandler(AccessDeniedException.class)
     ProblemDetail handleAccesoDenegado(AccessDeniedException ex) {
-        return problem(HttpStatus.FORBIDDEN, "Sin permiso", ex.getMessage());
+        return problem(HttpStatus.FORBIDDEN, "Sin permiso", "Su perfil no permite esta accion");
     }
 
     @ExceptionHandler(TenantRequiredException.class)

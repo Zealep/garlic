@@ -19,6 +19,7 @@ import org.springframework.http.HttpMethod;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.security.config.Customizer;
+import org.springframework.security.config.annotation.method.configuration.EnableMethodSecurity;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.core.GrantedAuthority;
@@ -39,11 +40,12 @@ import org.springframework.security.web.access.AccessDeniedHandler;
  * Login propio: la app envia DNI + clave a {@code /api/v1/auth/login} y recibe un access token (JWT HS256
  * firmado por este servidor) y un refresh token. Todo {@code /api/**} exige el access token, salvo el login.
  * <p>
- * Sin roles de negocio: cualquier usuario autenticado puede trabajar. La unica restriccion es que solo un
- * administrador ({@code rol = ADMIN}) gestiona usuarios.
+ * Solo un administrador ({@code rol = ADMIN}) gestiona usuarios y perfiles. Los permisos por perfil (E1) se
+ * revisan por metodo ({@code @PreAuthorize("@permisos.tiene(...)")}, ver {@code permiso.Permisos}).
  */
 @Configuration(proxyBeanMethods = false)
 @EnableConfigurationProperties(AccesoProperties.class)
+@EnableMethodSecurity
 public class SecurityConfig {
 
     private static final Logger logger = LoggerFactory.getLogger(SecurityConfig.class);

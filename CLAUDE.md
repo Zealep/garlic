@@ -57,7 +57,8 @@ Excel del cliente "N°1 EVALUACION CAMPO AJO 2025", hoja **"LOTE #XXX MODELO - V
 - `garlicbackend/` — Spring Boot 4.1 / Java 21, monolito modular por feature (ver su README). Skill: `java-springboot`.
 - `garlic_app/` — Flutter 3.29 / Dart 3.7, MVVM + repositorios (guía oficial), offline-first con Drift + outbox.
   Skills: `flutter-apply-architecture-best-practices`, `flutter-build-responsive-layout`, además de `ui-ux-pro-max`/`frontend-design` (usuario).
-- `erp-web/` — ERP web (React 19 + Vite + TS), mismo backend; convenciones en `erp-web/CLAUDE.md`.
+- `erp-web/` — ERP web (React 19 + Vite + TS + shadcn/ui), mismo backend; convenciones en `erp-web/CLAUDE.md`.
+  Skills en todo trabajo web: `vercel-react-best-practices`, `modern-web-guidance`, `frontend-design`, `ui-ux-pro-max`.
 - `.github/workflows/ci.yml` — CI: backend `verify`, app `analyze`/`test`, erp-web lint/typecheck/test/build y e2e.
 - `design-system/garlic/MASTER.md` — marca Guadalupe "verde + naranja sobre marfil" (fuente de verdad visual).
 - `docs/modelo-datos/` — modelo y diccionario de datos.
@@ -75,6 +76,12 @@ Excel del cliente "N°1 EVALUACION CAMPO AJO 2025", hoja **"LOTE #XXX MODELO - V
 - **Contrato del API**: `garlicbackend/openapi.json` (versionado) lo escribe `ContratoOpenApiIT` en cada `verify`;
   erp-web genera sus tipos con `pnpm gen:api`. Si cambia un controlador o DTO, subir ambos archivos (el CI lo exige).
   Los `Pageable` de los controladores llevan `@ParameterObject` (page/size/sort como parámetros sueltos).
+- **API de la app congelado** (2026-12-03): mismo backend y base para la app de compras y el ERP. Lo que ya existe
+  solo **se agrega** (rutas nuevas, campos opcionales): nunca quitar, renombrar ni volver obligatorio un campo, ruta o
+  valor de enum (hay APKs viejos y outbox pendientes en campo). El CI lo revisa
+  (`.github/scripts/api-compatible.mjs` compara `openapi.json` con el commit anterior). Migraciones solo aditivas;
+  no tocar las columnas de las tablas de la app (lo del ERP en tablas nuevas o vistas). Antes de desplegar el
+  backend: respaldo de producción, migraciones probadas sobre una copia y la app probada contra el backend nuevo.
 - No subir secretos (`.env`) ni datos locales (`data/`).
 
 ## Cómo levantar
@@ -110,8 +117,13 @@ El ERP de Guadalupe crece **en este mismo repo** sobre el mismo backend y base (
 - Orden: Fase 2 (planta e inventario) primero; finanzas en la Fase 4 (decidido 2026-12-03).
 - Lo marcado **[BLOQUEADO Pn]** en el plan depende de una pregunta al cliente: preguntar antes de decidirlo.
 - **E0 implementada en local** (2026-12-03): login, menú, lotes y compra de solo lectura, CI y kit de despliegue
-  (`deploy/Caddyfile` sitio `erp.`, `deploy/nginx-erp.conf`, `deploy/publicar-erp.ps1`). Siguiente: E1 (permisos) y
-  E2 (catálogos de planta).
+  (`deploy/Caddyfile` sitio `erp.`, `deploy/nginx-erp.conf`, `deploy/publicar-erp.ps1`).
+- **E1 implementada en local** (2026-12-03): perfiles y permisos (módulo `permiso`, migración V9). **Usuario sin
+  perfil = acceso completo** (así la app no cambia); el administrador tiene todo y gestiona perfiles en el ERP
+  ("Perfiles y permisos"). Permisos resueltos por request (bean `permisos`, caché 60 s), `@PreAuthorize
+  ("@permisos.tiene('...')")` y datos sensibles omitidos en el DTO (`compra/VisibilidadCompra`). Perfiles semilla
+  (propuesta, P11) los crea `InicializadorPerfiles`. La app de compras aún asume acceso completo: no asignar perfiles
+  restringidos a sus usuarios. Siguiente: E2 (catálogos de planta).
 - **El ERP no se despliega** (decisión 2026-12-03): todo se trabaja y prueba **en local** hasta tener un MVP más
   completo. No publicar erp-web ni tocar los droplets (pruebas ni producción) por el ERP sin que el usuario lo pida.
 - Preguntas al cliente de la Fase 2: `docs/erp/preguntas-cliente-fase2.md`.
