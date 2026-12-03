@@ -7,6 +7,8 @@ export const PERMISO = {
   costoVer: "compra.costo.ver",
   compraRegistrar: "compra.registrar",
   plantaCatalogo: "planta.catalogo.editar",
+  plantaRecepcion: "planta.recepcion.registrar",
+  plantaParametro: "planta.parametro.editar",
 } as const
 export type CodigoPermiso = (typeof PERMISO)[keyof typeof PERMISO]
 

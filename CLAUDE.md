@@ -127,7 +127,12 @@ El ERP de Guadalupe crece **en este mismo repo** sobre el mismo backend y base (
 - **E2 implementada en local** (2026-12-03): catálogos de planta (paquete `planta.catalogo`, migración V10, rutas
   `/api/v1/planta/<catálogo>`; misma base genérica que los catálogos de la app) y semilla del cuestionario en
   `R__instalacion.sql`. Consultar: cualquiera; editar: permiso `planta.catalogo.editar` (`SecurityConfig`). Calibres
-  con rangos en mm por dimensión opcional (MEDIO/ENTERO es dato, pendiente P1/P2). Siguiente: E3 (recepción y curado).
+  con rangos en mm por dimensión opcional (MEDIO/ENTERO es dato, pendiente P1/P2).
+- **E3 implementada en local** (2026-12-03): recepción en planta por carga, curado y kardex de MP en kg (paquetes
+  `planta.recepcion`, `planta.curado`, `planta.kardex`, `planta.parametro`; migración V11). Estado del lote en planta
+  derivado (vista `lote_planta`); `movimiento_inventario` es inmutable (las correcciones son AJUSTE). La recepción
+  guarda `carga_id` sin FK (la app puede seguir borrando cargas). Permisos `planta.recepcion.registrar` y
+  `planta.parametro.editar`. Valorización del kardex en E8 (P4/P6). Siguiente: E4.
 - **El ERP no se despliega** (decisión 2026-12-03): todo se trabaja y prueba **en local** hasta tener un MVP más
   completo. No publicar erp-web ni tocar los droplets (pruebas ni producción) por el ERP sin que el usuario lo pida.
 - Preguntas al cliente de la Fase 2: `docs/erp/preguntas-cliente-fase2.md`.

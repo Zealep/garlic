@@ -2,6 +2,8 @@ import { createBrowserRouter } from "react-router"
 import { LoginPage } from "@/features/auth/LoginPage"
 import {
   cargarCatalogosPlanta,
+  cargarLotePlanta,
+  cargarPlanta,
   cargarInicio,
   cargarLoteDetalle,
   cargarLotes,
@@ -35,6 +37,11 @@ export const router = createBrowserRouter([
           {
             path: "lotes/:id",
             lazy: () => cargarLoteDetalle().then((m) => ({ Component: m.LoteDetallePage })),
+          },
+          { path: "planta", lazy: () => cargarPlanta().then((m) => ({ Component: m.PlantaPage })) },
+          {
+            path: "planta/lotes/:id",
+            lazy: () => cargarLotePlanta().then((m) => ({ Component: m.LotePlantaPage })),
           },
           {
             path: "catalogos-planta/:catalogo?",

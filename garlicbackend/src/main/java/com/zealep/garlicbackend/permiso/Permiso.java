@@ -15,13 +15,17 @@ public enum Permiso {
     COMPRA_PAGO_VER(Permiso.PAGO_VER),
     COMPRA_COSTO_VER(Permiso.COSTO_VER),
     COMPRA_REGISTRAR(Permiso.COMPRA_REG),
-    PLANTA_CATALOGO_EDITAR(Permiso.PLANTA_CATALOGO);
+    PLANTA_CATALOGO_EDITAR(Permiso.PLANTA_CATALOGO),
+    PLANTA_RECEPCION_REGISTRAR(Permiso.PLANTA_RECEPCION),
+    PLANTA_PARAMETRO_EDITAR(Permiso.PLANTA_PARAMETRO);
 
     public static final String PRECIO_VER = "compra.precio.ver";
     public static final String PAGO_VER = "compra.pago.ver";
     public static final String COSTO_VER = "compra.costo.ver";
     public static final String COMPRA_REG = "compra.registrar";
     public static final String PLANTA_CATALOGO = "planta.catalogo.editar";
+    public static final String PLANTA_RECEPCION = "planta.recepcion.registrar";
+    public static final String PLANTA_PARAMETRO = "planta.parametro.editar";
 
     /** Todos los codigos: lo que tiene un administrador o un usuario sin perfil. */
     public static final Set<String> TODOS =

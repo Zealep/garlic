@@ -198,7 +198,7 @@ Leyenda: ✅ se puede hacer ya · ⚠️ se puede empezar, un punto espera respu
 - O-E2.2 Dado un catálogo nuevo agregado por el cliente (ej. otra presentación), cuando se registra un proceso,
   entonces aparece como opción sin cambiar código.
 
-### E3 — Recepción en planta y curado ✅
+### E3 — Recepción en planta y curado ✅ — **implementada en local (2026-12-03)**; outcomes en `docs/erp/outcomes/E3.md`
 **Objetivo:** que todo ajo que llega quede registrado con su peso.
 - Recepción por carga de un lote de campo: fecha, **peso de ingreso obligatorio**, mallas o jabas, foto del
   ticket de balanza, observación de calidad (texto libre; la inspección formal es de Cartillas).

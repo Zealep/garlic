@@ -43,6 +43,10 @@ patrón: tabla, formulario, diálogo…), **frontend-design** / **ui-ux-pro-max*
 - **Catálogos de planta (E2)**: `features/catalogos-planta/definiciones.ts` describe cada catálogo (campos, tipo,
   por cultivo); página, tabla y formulario son genéricos. Un catálogo nuevo = una entrada ahí + sus rutas en el
   backend. Navegación entre catálogos con enlaces y `aria-current` (no tablist); alta y edición en `Sheet`.
+- **Recepción en planta (E3)**: `features/planta/` (lotes por estado, detalle con cargas, curados y kardex,
+  parámetros). Todas sus consultas cuelgan de la clave `["planta", …]` y cada escritura invalida el bloque
+  completo (estado, stock y curados cambian juntos). Foto del ticket con `<input type="file" accept="image/*"
+  capture="environment">`; se ve bajándola como blob (lleva token). Confirmaciones destructivas con `AlertDialog`.
 - **Permisos (E1)**: el servidor decide y omite lo sensible; la web solo oculta. `usePermiso(PERMISO.x)` y
   `useEsAdmin()` (`features/auth/permisos.ts`); los permisos llegan en la sesión y se refrescan con `/auth/yo`
   (`useRefrescoDeSesion`). Una consulta que exige permiso se monta solo si lo tiene (evita 403). Módulo solo para

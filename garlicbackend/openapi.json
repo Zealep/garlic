@@ -123,7 +123,7 @@
         "tags" : [ "Agricultores" ]
       },
       "get" : {
-        "operationId" : "obtener_27",
+        "operationId" : "obtener_29",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -460,7 +460,7 @@
         "tags" : [ "Catalogo - Calibre" ]
       },
       "get" : {
-        "operationId" : "obtener_26",
+        "operationId" : "obtener_28",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -671,7 +671,7 @@
         "tags" : [ "Catalogo - Campania" ]
       },
       "get" : {
-        "operationId" : "obtener_25",
+        "operationId" : "obtener_27",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -882,7 +882,7 @@
         "tags" : [ "Catalogo - Clase de calidad" ]
       },
       "get" : {
-        "operationId" : "obtener_24",
+        "operationId" : "obtener_26",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1093,7 +1093,7 @@
         "tags" : [ "Catalogo - Condicion de pago" ]
       },
       "get" : {
-        "operationId" : "obtener_23",
+        "operationId" : "obtener_25",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1185,7 +1185,7 @@
     },
     "/api/v1/catalogos/cultivos" : {
       "get" : {
-        "operationId" : "listar_29",
+        "operationId" : "listar_31",
         "responses" : {
           "200" : {
             "content" : {
@@ -1206,7 +1206,7 @@
     },
     "/api/v1/catalogos/cultivos/{id}" : {
       "get" : {
-        "operationId" : "obtener_29",
+        "operationId" : "obtener_31",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1352,7 +1352,7 @@
         "tags" : [ "Catalogo - Enfermedad" ]
       },
       "get" : {
-        "operationId" : "obtener_22",
+        "operationId" : "obtener_24",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1563,7 +1563,7 @@
         "tags" : [ "Catalogo - Localidad" ]
       },
       "get" : {
-        "operationId" : "obtener_21",
+        "operationId" : "obtener_23",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1774,7 +1774,7 @@
         "tags" : [ "Catalogo - Tipo de compra" ]
       },
       "get" : {
-        "operationId" : "obtener_20",
+        "operationId" : "obtener_22",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1985,7 +1985,7 @@
         "tags" : [ "Catalogo - Tipo de dano" ]
       },
       "get" : {
-        "operationId" : "obtener_19",
+        "operationId" : "obtener_21",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2196,7 +2196,7 @@
         "tags" : [ "Catalogo - Tipo de empaque" ]
       },
       "get" : {
-        "operationId" : "obtener_18",
+        "operationId" : "obtener_20",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2407,7 +2407,7 @@
         "tags" : [ "Catalogo - Tipo de empaste" ]
       },
       "get" : {
-        "operationId" : "obtener_17",
+        "operationId" : "obtener_19",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2618,7 +2618,7 @@
         "tags" : [ "Catalogo - Tipo de gasto" ]
       },
       "get" : {
-        "operationId" : "obtener_16",
+        "operationId" : "obtener_18",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2829,7 +2829,7 @@
         "tags" : [ "Catalogo - Tipo de humedad" ]
       },
       "get" : {
-        "operationId" : "obtener_15",
+        "operationId" : "obtener_17",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3040,7 +3040,7 @@
         "tags" : [ "Catalogo - Variedad" ]
       },
       "get" : {
-        "operationId" : "obtener_14",
+        "operationId" : "obtener_16",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3203,7 +3203,7 @@
     },
     "/api/v1/evaluaciones" : {
       "get" : {
-        "operationId" : "listar_28",
+        "operationId" : "listar_30",
         "parameters" : [ {
           "in" : "query",
           "name" : "estado",
@@ -3436,7 +3436,7 @@
     },
     "/api/v1/evaluaciones/{id}" : {
       "delete" : {
-        "operationId" : "eliminar_1",
+        "operationId" : "eliminar_2",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3455,7 +3455,7 @@
         "tags" : [ "Evaluacion de lotes" ]
       },
       "get" : {
-        "operationId" : "obtener_13",
+        "operationId" : "obtener_15",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3519,7 +3519,7 @@
     },
     "/api/v1/evaluaciones/{id}/cerrar" : {
       "post" : {
-        "operationId" : "cerrar",
+        "operationId" : "cerrar_1",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3585,7 +3585,7 @@
     },
     "/api/v1/evidencias/{id}" : {
       "delete" : {
-        "operationId" : "eliminar_2",
+        "operationId" : "eliminar_3",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3751,7 +3751,7 @@
     },
     "/api/v1/lotes/{id}" : {
       "get" : {
-        "operationId" : "obtener_12",
+        "operationId" : "obtener_14",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3813,7 +3813,7 @@
     },
     "/api/v1/lotes/{id}/anular" : {
       "post" : {
-        "operationId" : "anular",
+        "operationId" : "anular_1",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3914,7 +3914,7 @@
     },
     "/api/v1/lotes/{loteId}/compra" : {
       "get" : {
-        "operationId" : "obtener_28",
+        "operationId" : "obtener_30",
         "parameters" : [ {
           "in" : "path",
           "name" : "loteId",
@@ -4311,7 +4311,7 @@
     },
     "/api/v1/perfiles/{id}" : {
       "put" : {
-        "operationId" : "guardar",
+        "operationId" : "guardar_3",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -4490,7 +4490,7 @@
     },
     "/api/v1/personas/{id}" : {
       "delete" : {
-        "operationId" : "eliminar",
+        "operationId" : "eliminar_1",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -4509,7 +4509,7 @@
         "tags" : [ "Personas" ]
       },
       "get" : {
-        "operationId" : "obtener_11",
+        "operationId" : "obtener_13",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -4690,7 +4690,7 @@
         "tags" : [ "Planta - Calibres" ]
       },
       "get" : {
-        "operationId" : "obtener_10",
+        "operationId" : "obtener_12",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -4901,7 +4901,7 @@
         "tags" : [ "Planta - Categorias" ]
       },
       "get" : {
-        "operationId" : "obtener_9",
+        "operationId" : "obtener_11",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -4989,6 +4989,156 @@
         },
         "summary" : "Reactivar",
         "tags" : [ "Planta - Categorias" ]
+      }
+    },
+    "/api/v1/planta/curados" : {
+      "get" : {
+        "operationId" : "listar_29",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "abiertos",
+          "required" : false,
+          "schema" : {
+            "type" : "boolean"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "type" : "array",
+                  "items" : {
+                    "$ref" : "#/components/schemas/CuradoResponse"
+                  }
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Curados (abiertos=true: los que falta cerrar), los mas recientes primero",
+        "tags" : [ "Planta - Curado" ]
+      }
+    },
+    "/api/v1/planta/curados/{id}" : {
+      "delete" : {
+        "operationId" : "eliminar",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK"
+          }
+        },
+        "summary" : "Eliminar un curado abierto",
+        "tags" : [ "Planta - Curado" ]
+      },
+      "get" : {
+        "operationId" : "obtener_10",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CuradoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "Planta - Curado" ]
+      },
+      "put" : {
+        "operationId" : "guardar_2",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/CuradoRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CuradoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Abrir un curado o corregirlo mientras siga abierto (id del cliente: 201 nuevo, 200 corregido)",
+        "tags" : [ "Planta - Curado" ]
+      }
+    },
+    "/api/v1/planta/curados/{id}/cierre" : {
+      "post" : {
+        "operationId" : "cerrar",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/CierreRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CuradoResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Cerrar el curado con el peso de salida: calcula y registra la perdida por secado de cada lote",
+        "tags" : [ "Planta - Curado" ]
       }
     },
     "/api/v1/planta/destinos-merma" : {
@@ -5112,7 +5262,7 @@
         "tags" : [ "Planta - Destinos de merma" ]
       },
       "get" : {
-        "operationId" : "obtener_8",
+        "operationId" : "obtener_9",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -5323,7 +5473,7 @@
         "tags" : [ "Planta - Empaques" ]
       },
       "get" : {
-        "operationId" : "obtener_7",
+        "operationId" : "obtener_8",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -5534,7 +5684,7 @@
         "tags" : [ "Planta - Insumos" ]
       },
       "get" : {
-        "operationId" : "obtener_6",
+        "operationId" : "obtener_7",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -5622,6 +5772,132 @@
         },
         "summary" : "Reactivar",
         "tags" : [ "Planta - Insumos" ]
+      }
+    },
+    "/api/v1/planta/lotes" : {
+      "get" : {
+        "operationId" : "lotes",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "estado",
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "enum" : [ "POR_RECIBIR", "RECIBIDO_PARCIAL", "RECIBIDO", "EN_CURADO" ]
+          }
+        }, {
+          "in" : "query",
+          "name" : "q",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "type" : "array",
+                  "items" : {
+                    "$ref" : "#/components/schemas/LotePlanta"
+                  }
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Lotes de campo activos con cargas y su estado en planta (primero los que faltan recibir)",
+        "tags" : [ "Planta - Recepcion" ]
+      }
+    },
+    "/api/v1/planta/lotes/{loteId}" : {
+      "get" : {
+        "operationId" : "detalle",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "loteId",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/LotePlantaDetalle"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Lote en planta: cargas con su recepcion, curados y movimientos de MP (kardex)",
+        "tags" : [ "Planta - Recepcion" ]
+      }
+    },
+    "/api/v1/planta/parametros" : {
+      "get" : {
+        "operationId" : "listar_28",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "type" : "array",
+                  "items" : {
+                    "$ref" : "#/components/schemas/ParametroPlantaResponse"
+                  }
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Parametros de planta de cada cultivo (valores por defecto si no se configuraron)",
+        "tags" : [ "Planta - Parametros" ]
+      }
+    },
+    "/api/v1/planta/parametros/{cultivoId}" : {
+      "put" : {
+        "operationId" : "guardar_1",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "cultivoId",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/ParametroPlantaRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ParametroPlantaResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Guardar los parametros de planta de un cultivo",
+        "tags" : [ "Planta - Parametros" ]
       }
     },
     "/api/v1/planta/plantas" : {
@@ -5745,7 +6021,7 @@
         "tags" : [ "Planta - Plantas" ]
       },
       "get" : {
-        "operationId" : "obtener_5",
+        "operationId" : "obtener_6",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -5956,7 +6232,7 @@
         "tags" : [ "Planta - Presentaciones" ]
       },
       "get" : {
-        "operationId" : "obtener_4",
+        "operationId" : "obtener_5",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -6044,6 +6320,159 @@
         },
         "summary" : "Reactivar",
         "tags" : [ "Planta - Presentaciones" ]
+      }
+    },
+    "/api/v1/planta/recepciones/{id}" : {
+      "delete" : {
+        "operationId" : "anular",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK"
+          }
+        },
+        "summary" : "Anular la recepcion (el kardex recibe el movimiento contrario)",
+        "tags" : [ "Planta - Recepcion" ]
+      },
+      "get" : {
+        "operationId" : "obtener_4",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/RecepcionResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "Planta - Recepcion" ]
+      },
+      "put" : {
+        "operationId" : "guardar",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/RecepcionRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/RecepcionResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Recibir una carga en planta o corregir la recepcion (id del cliente: 201 nueva, 200 corregida)",
+        "tags" : [ "Planta - Recepcion" ]
+      }
+    },
+    "/api/v1/planta/recepciones/{id}/foto" : {
+      "get" : {
+        "operationId" : "foto",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "type" : "string",
+                  "format" : "binary"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Foto del ticket de balanza",
+        "tags" : [ "Planta - Recepcion" ]
+      },
+      "post" : {
+        "operationId" : "subirFoto",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "multipart/form-data" : {
+              "schema" : {
+                "type" : "object",
+                "properties" : {
+                  "archivo" : {
+                    "type" : "string",
+                    "format" : "binary"
+                  }
+                },
+                "required" : [ "archivo" ]
+              }
+            }
+          }
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/RecepcionResponse"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "summary" : "Subir o reemplazar la foto del ticket de balanza",
+        "tags" : [ "Planta - Recepcion" ]
       }
     },
     "/api/v1/planta/tipos-merma" : {
@@ -7239,6 +7668,42 @@
           }
         }
       },
+      "CargaPlanta" : {
+        "type" : "object",
+        "properties" : {
+          "cantidadEmpaques" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "cargaId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "destareKg" : {
+            "type" : "number"
+          },
+          "fecha" : {
+            "type" : "string",
+            "format" : "date"
+          },
+          "kg" : {
+            "type" : "number"
+          },
+          "placa" : {
+            "type" : "string"
+          },
+          "recepcion" : {
+            "$ref" : "#/components/schemas/RecepcionResponse"
+          },
+          "tipoEmpaque" : {
+            "type" : "string"
+          },
+          "tipoEmpaqueId" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        }
+      },
       "CargaRequest" : {
         "type" : "object",
         "properties" : {
@@ -7413,6 +7878,19 @@
             "format" : "date-time"
           }
         }
+      },
+      "CierreRequest" : {
+        "type" : "object",
+        "properties" : {
+          "fechaFin" : {
+            "type" : "string",
+            "format" : "date"
+          },
+          "kgSalida" : {
+            "type" : "number"
+          }
+        },
+        "required" : [ "fechaFin", "kgSalida" ]
       },
       "ClaseCalidadRequest" : {
         "type" : "object",
@@ -7624,6 +8102,145 @@
           },
           "nombre" : {
             "type" : "string"
+          }
+        }
+      },
+      "CuradoDelLote" : {
+        "type" : "object",
+        "properties" : {
+          "curadoId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "fechaFin" : {
+            "type" : "string",
+            "format" : "date"
+          },
+          "fechaInicio" : {
+            "type" : "string",
+            "format" : "date"
+          },
+          "kgEntrada" : {
+            "type" : "number"
+          },
+          "kgSalida" : {
+            "type" : "number"
+          },
+          "perdidaKg" : {
+            "type" : "number"
+          }
+        }
+      },
+      "CuradoLote" : {
+        "type" : "object",
+        "properties" : {
+          "agricultor" : {
+            "type" : "string"
+          },
+          "codigo" : {
+            "type" : "string"
+          },
+          "kgEntrada" : {
+            "type" : "number"
+          },
+          "kgSalida" : {
+            "type" : "number"
+          },
+          "loteId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "perdidaKg" : {
+            "type" : "number"
+          }
+        }
+      },
+      "CuradoLoteRequest" : {
+        "type" : "object",
+        "properties" : {
+          "kgEntrada" : {
+            "type" : "number",
+            "minimum" : 0.0
+          },
+          "loteId" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        },
+        "required" : [ "kgEntrada", "loteId" ]
+      },
+      "CuradoRequest" : {
+        "type" : "object",
+        "properties" : {
+          "fechaInicio" : {
+            "type" : "string",
+            "format" : "date"
+          },
+          "lotes" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/CuradoLoteRequest"
+            },
+            "maxItems" : 50,
+            "minItems" : 0
+          },
+          "observacion" : {
+            "type" : "string",
+            "maxLength" : 1000,
+            "minLength" : 0
+          },
+          "plantaId" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        },
+        "required" : [ "fechaInicio", "lotes", "plantaId" ]
+      },
+      "CuradoResponse" : {
+        "type" : "object",
+        "properties" : {
+          "abierto" : {
+            "type" : "boolean"
+          },
+          "fechaFin" : {
+            "type" : "string",
+            "format" : "date"
+          },
+          "fechaInicio" : {
+            "type" : "string",
+            "format" : "date"
+          },
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "kgEntrada" : {
+            "type" : "number"
+          },
+          "kgSalida" : {
+            "type" : "number"
+          },
+          "lotes" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/CuradoLote"
+            }
+          },
+          "observacion" : {
+            "type" : "string"
+          },
+          "perdidaKg" : {
+            "type" : "number"
+          },
+          "perdidaPct" : {
+            "type" : "number"
+          },
+          "planta" : {
+            "type" : "string"
+          },
+          "plantaId" : {
+            "type" : "string",
+            "format" : "uuid"
           }
         }
       },
@@ -8414,6 +9031,96 @@
         },
         "required" : [ "clave", "dni" ]
       },
+      "LotePlanta" : {
+        "type" : "object",
+        "properties" : {
+          "agricultor" : {
+            "type" : "string"
+          },
+          "campania" : {
+            "type" : "string"
+          },
+          "cargas" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "codigo" : {
+            "type" : "string"
+          },
+          "cultivoId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "estado" : {
+            "type" : "string",
+            "enum" : [ "POR_RECIBIR", "RECIBIDO_PARCIAL", "RECIBIDO", "EN_CURADO" ]
+          },
+          "kgBrutoRecibido" : {
+            "type" : "number"
+          },
+          "kgCampo" : {
+            "type" : "number"
+          },
+          "kgNetoRecibido" : {
+            "type" : "number"
+          },
+          "kgPorCurar" : {
+            "type" : "number"
+          },
+          "loteId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "recibidas" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "stockKg" : {
+            "type" : "number"
+          },
+          "variedad" : {
+            "type" : "string"
+          },
+          "zona" : {
+            "type" : "string"
+          }
+        }
+      },
+      "LotePlantaDetalle" : {
+        "type" : "object",
+        "properties" : {
+          "cargas" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/CargaPlanta"
+            }
+          },
+          "curados" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/CuradoDelLote"
+            }
+          },
+          "lote" : {
+            "$ref" : "#/components/schemas/LotePlanta"
+          },
+          "movimientos" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/MovimientoKardex"
+            }
+          },
+          "sinCarga" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/RecepcionResponse"
+            }
+          },
+          "toleranciaRecepcionPct" : {
+            "type" : "number"
+          }
+        }
+      },
       "LoteRequest" : {
         "type" : "object",
         "properties" : {
@@ -8566,6 +9273,45 @@
           },
           "zona" : {
             "type" : "string"
+          }
+        }
+      },
+      "MovimientoKardex" : {
+        "type" : "object",
+        "properties" : {
+          "fecha" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "kg" : {
+            "type" : "number"
+          },
+          "motivo" : {
+            "type" : "string"
+          },
+          "origen" : {
+            "type" : "string",
+            "enum" : [ "RECEPCION", "CURADO" ]
+          },
+          "origenId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "registrado" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "tipoItem" : {
+            "type" : "string",
+            "enum" : [ "MP", "PROCESO", "PT", "INSUMO" ]
+          },
+          "tipoMovimiento" : {
+            "type" : "string",
+            "enum" : [ "INGRESO", "CONSUMO", "AJUSTE", "SALIDA" ]
           }
         }
       },
@@ -9402,6 +10148,56 @@
           }
         }
       },
+      "ParametroPlantaRequest" : {
+        "type" : "object",
+        "properties" : {
+          "rendimientoMaxPct" : {
+            "type" : "number",
+            "maximum" : 100,
+            "minimum" : 0
+          },
+          "rendimientoMinPct" : {
+            "type" : "number",
+            "maximum" : 100,
+            "minimum" : 0
+          },
+          "toleranciaCuadrePct" : {
+            "type" : "number",
+            "maximum" : 100,
+            "minimum" : 0
+          },
+          "toleranciaRecepcionPct" : {
+            "type" : "number",
+            "maximum" : 100,
+            "minimum" : 0
+          }
+        },
+        "required" : [ "rendimientoMaxPct", "rendimientoMinPct", "toleranciaCuadrePct", "toleranciaRecepcionPct" ]
+      },
+      "ParametroPlantaResponse" : {
+        "type" : "object",
+        "properties" : {
+          "cultivo" : {
+            "type" : "string"
+          },
+          "cultivoId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "rendimientoMaxPct" : {
+            "type" : "number"
+          },
+          "rendimientoMinPct" : {
+            "type" : "number"
+          },
+          "toleranciaCuadrePct" : {
+            "type" : "number"
+          },
+          "toleranciaRecepcionPct" : {
+            "type" : "number"
+          }
+        }
+      },
       "PendientePago" : {
         "type" : "object",
         "properties" : {
@@ -9796,6 +10592,113 @@
           }
         },
         "required" : [ "minMm" ]
+      },
+      "RecepcionRequest" : {
+        "type" : "object",
+        "properties" : {
+          "cantidadEmpaques" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "cargaId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "destareKg" : {
+            "type" : "number"
+          },
+          "fechaHora" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "kgBruto" : {
+            "type" : "number",
+            "minimum" : 0.0
+          },
+          "observacion" : {
+            "type" : "string",
+            "maxLength" : 1000,
+            "minLength" : 0
+          },
+          "plantaId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "tipoEmpaqueId" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        },
+        "required" : [ "cargaId", "fechaHora", "kgBruto", "plantaId" ]
+      },
+      "RecepcionResponse" : {
+        "type" : "object",
+        "properties" : {
+          "anulada" : {
+            "type" : "boolean"
+          },
+          "cantidadEmpaques" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "cargaId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "destareKg" : {
+            "type" : "number"
+          },
+          "diferenciaKg" : {
+            "type" : "number"
+          },
+          "diferenciaPct" : {
+            "type" : "number"
+          },
+          "fechaHora" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "fueraDeTolerancia" : {
+            "type" : "boolean"
+          },
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "kgBruto" : {
+            "type" : "number"
+          },
+          "kgCampo" : {
+            "type" : "number"
+          },
+          "kgNeto" : {
+            "type" : "number"
+          },
+          "loteId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "observacion" : {
+            "type" : "string"
+          },
+          "planta" : {
+            "type" : "string"
+          },
+          "plantaId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "tieneFoto" : {
+            "type" : "boolean"
+          },
+          "tipoEmpaque" : {
+            "type" : "string"
+          },
+          "tipoEmpaqueId" : {
+            "type" : "string",
+            "format" : "uuid"
+          }
+        }
       },
       "RefreshRequest" : {
         "type" : "object",

@@ -191,9 +191,11 @@ public class PerfilService {
     /** Propuesta del funcional §6.1: editable por el administrador; la tabla real depende de la pregunta P11. */
     private enum Semilla {
         GERENCIA("Gerencia comercial", "Ve y registra todo. Aprueba compras, pagos y ventas.", Permiso.TODOS),
-        ADMINISTRACION("Administración", "Registra gastos, pagos, insumos y planilla.", Permiso.TODOS),
+        ADMINISTRACION("Administración", "Registra gastos, pagos, insumos y planilla.",
+                Set.of(Permiso.PRECIO_VER, Permiso.PAGO_VER, Permiso.COSTO_VER, Permiso.COMPRA_REG,
+                        Permiso.PLANTA_CATALOGO, Permiso.PLANTA_PARAMETRO)),
         OPERACIONES("Operaciones", "Recepción, proceso, tareo, pallets e insumos. No ve precios, pagos ni costos.",
-                Set.of(Permiso.PLANTA_CATALOGO)),
+                Set.of(Permiso.PLANTA_CATALOGO, Permiso.PLANTA_RECEPCION)),
         EVALUADOR("Evaluador de campo", "Lotes, evaluaciones y compra en campo. No ve pagos.",
                 Set.of(Permiso.PRECIO_VER, Permiso.COSTO_VER, Permiso.COMPRA_REG));
 

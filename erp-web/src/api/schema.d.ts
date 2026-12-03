@@ -29,7 +29,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["obtener_27"];
+        get: operations["obtener_29"];
         /** Actualizar datos de identidad */
         put: operations["actualizar_27"];
         post?: never;
@@ -167,7 +167,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_26"];
+        get: operations["obtener_28"];
         /** Actualizar */
         put: operations["actualizar_26"];
         post?: never;
@@ -221,7 +221,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_25"];
+        get: operations["obtener_27"];
         /** Actualizar */
         put: operations["actualizar_25"];
         post?: never;
@@ -275,7 +275,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_24"];
+        get: operations["obtener_26"];
         /** Actualizar */
         put: operations["actualizar_24"];
         post?: never;
@@ -329,7 +329,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_23"];
+        get: operations["obtener_25"];
         /** Actualizar */
         put: operations["actualizar_23"];
         post?: never;
@@ -364,7 +364,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["listar_29"];
+        get: operations["listar_31"];
         put?: never;
         post?: never;
         delete?: never;
@@ -380,7 +380,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["obtener_29"];
+        get: operations["obtener_31"];
         put?: never;
         post?: never;
         delete?: never;
@@ -415,7 +415,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_22"];
+        get: operations["obtener_24"];
         /** Actualizar */
         put: operations["actualizar_22"];
         post?: never;
@@ -469,7 +469,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_21"];
+        get: operations["obtener_23"];
         /** Actualizar */
         put: operations["actualizar_21"];
         post?: never;
@@ -523,7 +523,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_20"];
+        get: operations["obtener_22"];
         /** Actualizar */
         put: operations["actualizar_20"];
         post?: never;
@@ -577,7 +577,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_19"];
+        get: operations["obtener_21"];
         /** Actualizar */
         put: operations["actualizar_19"];
         post?: never;
@@ -631,7 +631,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_18"];
+        get: operations["obtener_20"];
         /** Actualizar */
         put: operations["actualizar_18"];
         post?: never;
@@ -685,7 +685,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_17"];
+        get: operations["obtener_19"];
         /** Actualizar */
         put: operations["actualizar_17"];
         post?: never;
@@ -739,7 +739,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_16"];
+        get: operations["obtener_18"];
         /** Actualizar */
         put: operations["actualizar_16"];
         post?: never;
@@ -793,7 +793,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_15"];
+        get: operations["obtener_17"];
         /** Actualizar */
         put: operations["actualizar_15"];
         post?: never;
@@ -847,7 +847,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_14"];
+        get: operations["obtener_16"];
         /** Actualizar */
         put: operations["actualizar_14"];
         post?: never;
@@ -933,7 +933,7 @@ export interface paths {
             cookie?: never;
         };
         /** Bandeja de evaluaciones (filtra por estado, lote y fechas) */
-        get: operations["listar_28"];
+        get: operations["listar_30"];
         put?: never;
         post?: never;
         delete?: never;
@@ -984,12 +984,12 @@ export interface paths {
             cookie?: never;
         };
         /** Detalle con muestras, promedios y factores */
-        get: operations["obtener_13"];
+        get: operations["obtener_15"];
         /** Guardar (reemplaza el contenido; solo BORRADOR) */
         put: operations["actualizar_13"];
         post?: never;
         /** Eliminar borrador (y sus evidencias) */
-        delete: operations["eliminar_1"];
+        delete: operations["eliminar_2"];
         options?: never;
         head?: never;
         patch?: never;
@@ -1005,7 +1005,7 @@ export interface paths {
         get?: never;
         put?: never;
         /** Cerrar (valida que este completa; idempotente si ya estaba cerrada) */
-        post: operations["cerrar"];
+        post: operations["cerrar_1"];
         delete?: never;
         options?: never;
         head?: never;
@@ -1039,7 +1039,7 @@ export interface paths {
         get?: never;
         put?: never;
         post?: never;
-        delete: operations["eliminar_2"];
+        delete: operations["eliminar_3"];
         options?: never;
         head?: never;
         patch?: never;
@@ -1087,7 +1087,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["obtener_12"];
+        get: operations["obtener_14"];
         put: operations["actualizar_12"];
         post?: never;
         delete?: never;
@@ -1106,7 +1106,7 @@ export interface paths {
         get?: never;
         put?: never;
         /** Anular lote (libera la zona) */
-        post: operations["anular"];
+        post: operations["anular_1"];
         delete?: never;
         options?: never;
         head?: never;
@@ -1139,7 +1139,7 @@ export interface paths {
             cookie?: never;
         };
         /** Fijacion de precio, cargas, gastos, pagos, comprobantes y balance del lote (sin lo que el perfil no puede ver: precios, pagos o costos llegan en null / vacios) */
-        get: operations["obtener_28"];
+        get: operations["obtener_30"];
         put?: never;
         post?: never;
         delete?: never;
@@ -1277,7 +1277,7 @@ export interface paths {
         };
         get?: never;
         /** Crear o reemplazar un perfil (nombre, permisos, activo); aplica en la siguiente request */
-        put: operations["guardar"];
+        put: operations["guardar_3"];
         post?: never;
         delete?: never;
         options?: never;
@@ -1343,11 +1343,11 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["obtener_11"];
+        get: operations["obtener_13"];
         put: operations["actualizar_11"];
         post?: never;
         /** Eliminar (solo si no esta en uso) */
-        delete: operations["eliminar"];
+        delete: operations["eliminar_1"];
         options?: never;
         head?: never;
         patch?: never;
@@ -1379,7 +1379,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_10"];
+        get: operations["obtener_12"];
         /** Actualizar */
         put: operations["actualizar_10"];
         post?: never;
@@ -1433,7 +1433,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_9"];
+        get: operations["obtener_11"];
         /** Actualizar */
         put: operations["actualizar_9"];
         post?: never;
@@ -1459,6 +1459,58 @@ export interface paths {
         head?: never;
         /** Reactivar */
         patch: operations["activar_9"];
+        trace?: never;
+    };
+    "/api/v1/planta/curados": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Curados (abiertos=true: los que falta cerrar), los mas recientes primero */
+        get: operations["listar_29"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/curados/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["obtener_10"];
+        /** Abrir un curado o corregirlo mientras siga abierto (id del cliente: 201 nuevo, 200 corregido) */
+        put: operations["guardar_2"];
+        post?: never;
+        /** Eliminar un curado abierto */
+        delete: operations["eliminar"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/curados/{id}/cierre": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Cerrar el curado con el peso de salida: calcula y registra la perdida por secado de cada lote */
+        post: operations["cerrar"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
         trace?: never;
     };
     "/api/v1/planta/destinos-merma": {
@@ -1487,7 +1539,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_8"];
+        get: operations["obtener_9"];
         /** Actualizar */
         put: operations["actualizar_8"];
         post?: never;
@@ -1541,7 +1593,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_7"];
+        get: operations["obtener_8"];
         /** Actualizar */
         put: operations["actualizar_7"];
         post?: never;
@@ -1595,7 +1647,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_6"];
+        get: operations["obtener_7"];
         /** Actualizar */
         put: operations["actualizar_6"];
         post?: never;
@@ -1621,6 +1673,74 @@ export interface paths {
         head?: never;
         /** Reactivar */
         patch: operations["activar_6"];
+        trace?: never;
+    };
+    "/api/v1/planta/lotes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Lotes de campo activos con cargas y su estado en planta (primero los que faltan recibir) */
+        get: operations["lotes"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/lotes/{loteId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Lote en planta: cargas con su recepcion, curados y movimientos de MP (kardex) */
+        get: operations["detalle"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/parametros": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Parametros de planta de cada cultivo (valores por defecto si no se configuraron) */
+        get: operations["listar_28"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/parametros/{cultivoId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /** Guardar los parametros de planta de un cultivo */
+        put: operations["guardar_1"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
         trace?: never;
     };
     "/api/v1/planta/plantas": {
@@ -1649,7 +1769,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_5"];
+        get: operations["obtener_6"];
         /** Actualizar */
         put: operations["actualizar_5"];
         post?: never;
@@ -1703,7 +1823,7 @@ export interface paths {
             cookie?: never;
         };
         /** Obtener por id */
-        get: operations["obtener_4"];
+        get: operations["obtener_5"];
         /** Actualizar */
         put: operations["actualizar_4"];
         post?: never;
@@ -1729,6 +1849,42 @@ export interface paths {
         head?: never;
         /** Reactivar */
         patch: operations["activar_4"];
+        trace?: never;
+    };
+    "/api/v1/planta/recepciones/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["obtener_4"];
+        /** Recibir una carga en planta o corregir la recepcion (id del cliente: 201 nueva, 200 corregida) */
+        put: operations["guardar"];
+        post?: never;
+        /** Anular la recepcion (el kardex recibe el movimiento contrario) */
+        delete: operations["anular"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/planta/recepciones/{id}/foto": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Foto del ticket de balanza */
+        get: operations["foto"];
+        put?: never;
+        /** Subir o reemplazar la foto del ticket de balanza */
+        post: operations["subirFoto"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
         trace?: never;
     };
     "/api/v1/planta/tipos-merma": {
@@ -2101,6 +2257,21 @@ export interface components {
             /** Format: date-time */
             updatedAt?: string;
         };
+        CargaPlanta: {
+            /** Format: int32 */
+            cantidadEmpaques?: number;
+            /** Format: uuid */
+            cargaId?: string;
+            destareKg?: number;
+            /** Format: date */
+            fecha?: string;
+            kg?: number;
+            placa?: string;
+            recepcion?: components["schemas"]["RecepcionResponse"];
+            tipoEmpaque?: string;
+            /** Format: uuid */
+            tipoEmpaqueId?: string;
+        };
         CargaRequest: {
             /** Format: int32 */
             cantidadEmpaques?: number;
@@ -2168,6 +2339,11 @@ export interface components {
             orden?: number;
             /** Format: date-time */
             updatedAt?: string;
+        };
+        CierreRequest: {
+            /** Format: date */
+            fechaFin: string;
+            kgSalida: number;
         };
         ClaseCalidadRequest: {
             codigo: string;
@@ -2248,6 +2424,57 @@ export interface components {
             /** Format: uuid */
             id?: string;
             nombre?: string;
+        };
+        CuradoDelLote: {
+            /** Format: uuid */
+            curadoId?: string;
+            /** Format: date */
+            fechaFin?: string;
+            /** Format: date */
+            fechaInicio?: string;
+            kgEntrada?: number;
+            kgSalida?: number;
+            perdidaKg?: number;
+        };
+        CuradoLote: {
+            agricultor?: string;
+            codigo?: string;
+            kgEntrada?: number;
+            kgSalida?: number;
+            /** Format: uuid */
+            loteId?: string;
+            perdidaKg?: number;
+        };
+        CuradoLoteRequest: {
+            kgEntrada: number;
+            /** Format: uuid */
+            loteId: string;
+        };
+        CuradoRequest: {
+            /** Format: date */
+            fechaInicio: string;
+            lotes: components["schemas"]["CuradoLoteRequest"][];
+            observacion?: string;
+            /** Format: uuid */
+            plantaId: string;
+        };
+        CuradoResponse: {
+            abierto?: boolean;
+            /** Format: date */
+            fechaFin?: string;
+            /** Format: date */
+            fechaInicio?: string;
+            /** Format: uuid */
+            id?: string;
+            kgEntrada?: number;
+            kgSalida?: number;
+            lotes?: components["schemas"]["CuradoLote"][];
+            observacion?: string;
+            perdidaKg?: number;
+            perdidaPct?: number;
+            planta?: string;
+            /** Format: uuid */
+            plantaId?: string;
         };
         Dano: {
             /** Format: int32 */
@@ -2545,6 +2772,36 @@ export interface components {
             dispositivo?: string;
             dni: string;
         };
+        LotePlanta: {
+            agricultor?: string;
+            campania?: string;
+            /** Format: int32 */
+            cargas?: number;
+            codigo?: string;
+            /** Format: uuid */
+            cultivoId?: string;
+            /** @enum {string} */
+            estado?: "POR_RECIBIR" | "RECIBIDO_PARCIAL" | "RECIBIDO" | "EN_CURADO";
+            kgBrutoRecibido?: number;
+            kgCampo?: number;
+            kgNetoRecibido?: number;
+            kgPorCurar?: number;
+            /** Format: uuid */
+            loteId?: string;
+            /** Format: int32 */
+            recibidas?: number;
+            stockKg?: number;
+            variedad?: string;
+            zona?: string;
+        };
+        LotePlantaDetalle: {
+            cargas?: components["schemas"]["CargaPlanta"][];
+            curados?: components["schemas"]["CuradoDelLote"][];
+            lote?: components["schemas"]["LotePlanta"];
+            movimientos?: components["schemas"]["MovimientoKardex"][];
+            sinCarga?: components["schemas"]["RecepcionResponse"][];
+            toleranciaRecepcionPct?: number;
+        };
         LoteRequest: {
             /** Format: uuid */
             agricultorId: string;
@@ -2604,6 +2861,24 @@ export interface components {
             updatedAt?: string;
             variedad?: components["schemas"]["CatalogoRef"];
             zona?: string;
+        };
+        MovimientoKardex: {
+            /** Format: date-time */
+            fecha?: string;
+            /** Format: uuid */
+            id?: string;
+            kg?: number;
+            motivo?: string;
+            /** @enum {string} */
+            origen?: "RECEPCION" | "CURADO";
+            /** Format: uuid */
+            origenId?: string;
+            /** Format: date-time */
+            registrado?: string;
+            /** @enum {string} */
+            tipoItem?: "MP" | "PROCESO" | "PT" | "INSUMO";
+            /** @enum {string} */
+            tipoMovimiento?: "INGRESO" | "CONSUMO" | "AJUSTE" | "SALIDA";
         };
         Muestra: {
             calibres?: components["schemas"]["Calibre"][];
@@ -2934,6 +3209,21 @@ export interface components {
             /** Format: date-time */
             updatedAt?: string;
         };
+        ParametroPlantaRequest: {
+            rendimientoMaxPct: number;
+            rendimientoMinPct: number;
+            toleranciaCuadrePct: number;
+            toleranciaRecepcionPct: number;
+        };
+        ParametroPlantaResponse: {
+            cultivo?: string;
+            /** Format: uuid */
+            cultivoId?: string;
+            rendimientoMaxPct?: number;
+            rendimientoMinPct?: number;
+            toleranciaCuadrePct?: number;
+            toleranciaRecepcionPct?: number;
+        };
         PendientePago: {
             agricultor?: string;
             /** @enum {string} */
@@ -3074,6 +3364,49 @@ export interface components {
             dimension?: string;
             maxMm?: number;
             minMm: number;
+        };
+        RecepcionRequest: {
+            /** Format: int32 */
+            cantidadEmpaques?: number;
+            /** Format: uuid */
+            cargaId: string;
+            destareKg?: number;
+            /** Format: date-time */
+            fechaHora: string;
+            kgBruto: number;
+            observacion?: string;
+            /** Format: uuid */
+            plantaId: string;
+            /** Format: uuid */
+            tipoEmpaqueId?: string;
+        };
+        RecepcionResponse: {
+            anulada?: boolean;
+            /** Format: int32 */
+            cantidadEmpaques?: number;
+            /** Format: uuid */
+            cargaId?: string;
+            destareKg?: number;
+            diferenciaKg?: number;
+            diferenciaPct?: number;
+            /** Format: date-time */
+            fechaHora?: string;
+            fueraDeTolerancia?: boolean;
+            /** Format: uuid */
+            id?: string;
+            kgBruto?: number;
+            kgCampo?: number;
+            kgNeto?: number;
+            /** Format: uuid */
+            loteId?: string;
+            observacion?: string;
+            planta?: string;
+            /** Format: uuid */
+            plantaId?: string;
+            tieneFoto?: boolean;
+            tipoEmpaque?: string;
+            /** Format: uuid */
+            tipoEmpaqueId?: string;
         };
         RefreshRequest: {
             refreshToken: string;
@@ -3430,7 +3763,7 @@ export interface operations {
             };
         };
     };
-    obtener_27: {
+    obtener_29: {
         parameters: {
             query?: never;
             header?: never;
@@ -3688,7 +4021,7 @@ export interface operations {
             };
         };
     };
-    obtener_26: {
+    obtener_28: {
         parameters: {
             query?: never;
             header?: never;
@@ -3832,7 +4165,7 @@ export interface operations {
             };
         };
     };
-    obtener_25: {
+    obtener_27: {
         parameters: {
             query?: never;
             header?: never;
@@ -3976,7 +4309,7 @@ export interface operations {
             };
         };
     };
-    obtener_24: {
+    obtener_26: {
         parameters: {
             query?: never;
             header?: never;
@@ -4120,7 +4453,7 @@ export interface operations {
             };
         };
     };
-    obtener_23: {
+    obtener_25: {
         parameters: {
             query?: never;
             header?: never;
@@ -4210,7 +4543,7 @@ export interface operations {
             };
         };
     };
-    listar_29: {
+    listar_31: {
         parameters: {
             query?: never;
             header?: never;
@@ -4230,7 +4563,7 @@ export interface operations {
             };
         };
     };
-    obtener_29: {
+    obtener_31: {
         parameters: {
             query?: never;
             header?: never;
@@ -4306,7 +4639,7 @@ export interface operations {
             };
         };
     };
-    obtener_22: {
+    obtener_24: {
         parameters: {
             query?: never;
             header?: never;
@@ -4450,7 +4783,7 @@ export interface operations {
             };
         };
     };
-    obtener_21: {
+    obtener_23: {
         parameters: {
             query?: never;
             header?: never;
@@ -4594,7 +4927,7 @@ export interface operations {
             };
         };
     };
-    obtener_20: {
+    obtener_22: {
         parameters: {
             query?: never;
             header?: never;
@@ -4738,7 +5071,7 @@ export interface operations {
             };
         };
     };
-    obtener_19: {
+    obtener_21: {
         parameters: {
             query?: never;
             header?: never;
@@ -4882,7 +5215,7 @@ export interface operations {
             };
         };
     };
-    obtener_18: {
+    obtener_20: {
         parameters: {
             query?: never;
             header?: never;
@@ -5026,7 +5359,7 @@ export interface operations {
             };
         };
     };
-    obtener_17: {
+    obtener_19: {
         parameters: {
             query?: never;
             header?: never;
@@ -5170,7 +5503,7 @@ export interface operations {
             };
         };
     };
-    obtener_16: {
+    obtener_18: {
         parameters: {
             query?: never;
             header?: never;
@@ -5314,7 +5647,7 @@ export interface operations {
             };
         };
     };
-    obtener_15: {
+    obtener_17: {
         parameters: {
             query?: never;
             header?: never;
@@ -5458,7 +5791,7 @@ export interface operations {
             };
         };
     };
-    obtener_14: {
+    obtener_16: {
         parameters: {
             query?: never;
             header?: never;
@@ -5610,7 +5943,7 @@ export interface operations {
             };
         };
     };
-    listar_28: {
+    listar_30: {
         parameters: {
             query?: {
                 estado?: "BORRADOR" | "CERRADA";
@@ -5721,7 +6054,7 @@ export interface operations {
             };
         };
     };
-    obtener_13: {
+    obtener_15: {
         parameters: {
             query?: never;
             header?: never;
@@ -5769,7 +6102,7 @@ export interface operations {
             };
         };
     };
-    eliminar_1: {
+    eliminar_2: {
         parameters: {
             query?: never;
             header?: never;
@@ -5789,7 +6122,7 @@ export interface operations {
             };
         };
     };
-    cerrar: {
+    cerrar_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -5837,7 +6170,7 @@ export interface operations {
             };
         };
     };
-    eliminar_2: {
+    eliminar_3: {
         parameters: {
             query?: never;
             header?: never;
@@ -5935,7 +6268,7 @@ export interface operations {
             };
         };
     };
-    obtener_12: {
+    obtener_14: {
         parameters: {
             query?: never;
             header?: never;
@@ -5983,7 +6316,7 @@ export interface operations {
             };
         };
     };
-    anular: {
+    anular_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -6053,7 +6386,7 @@ export interface operations {
             };
         };
     };
-    obtener_28: {
+    obtener_30: {
         parameters: {
             query?: never;
             header?: never;
@@ -6319,7 +6652,7 @@ export interface operations {
             };
         };
     };
-    guardar: {
+    guardar_3: {
         parameters: {
             query?: never;
             header?: never;
@@ -6440,7 +6773,7 @@ export interface operations {
             };
         };
     };
-    obtener_11: {
+    obtener_13: {
         parameters: {
             query?: never;
             header?: never;
@@ -6488,7 +6821,7 @@ export interface operations {
             };
         };
     };
-    eliminar: {
+    eliminar_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -6562,7 +6895,7 @@ export interface operations {
             };
         };
     };
-    obtener_10: {
+    obtener_12: {
         parameters: {
             query?: never;
             header?: never;
@@ -6706,7 +7039,7 @@ export interface operations {
             };
         };
     };
-    obtener_9: {
+    obtener_11: {
         parameters: {
             query?: never;
             header?: never;
@@ -6796,6 +7129,122 @@ export interface operations {
             };
         };
     };
+    listar_29: {
+        parameters: {
+            query?: {
+                abiertos?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CuradoResponse"][];
+                };
+            };
+        };
+    };
+    obtener_10: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CuradoResponse"];
+                };
+            };
+        };
+    };
+    guardar_2: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CuradoRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CuradoResponse"];
+                };
+            };
+        };
+    };
+    eliminar: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    cerrar: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CierreRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CuradoResponse"];
+                };
+            };
+        };
+    };
     listar_8: {
         parameters: {
             query?: {
@@ -6850,7 +7299,7 @@ export interface operations {
             };
         };
     };
-    obtener_8: {
+    obtener_9: {
         parameters: {
             query?: never;
             header?: never;
@@ -6994,7 +7443,7 @@ export interface operations {
             };
         };
     };
-    obtener_7: {
+    obtener_8: {
         parameters: {
             query?: never;
             header?: never;
@@ -7138,7 +7587,7 @@ export interface operations {
             };
         };
     };
-    obtener_6: {
+    obtener_7: {
         parameters: {
             query?: never;
             header?: never;
@@ -7228,6 +7677,97 @@ export interface operations {
             };
         };
     };
+    lotes: {
+        parameters: {
+            query?: {
+                estado?: "POR_RECIBIR" | "RECIBIDO_PARCIAL" | "RECIBIDO" | "EN_CURADO";
+                q?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["LotePlanta"][];
+                };
+            };
+        };
+    };
+    detalle: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                loteId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["LotePlantaDetalle"];
+                };
+            };
+        };
+    };
+    listar_28: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ParametroPlantaResponse"][];
+                };
+            };
+        };
+    };
+    guardar_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                cultivoId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ParametroPlantaRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ParametroPlantaResponse"];
+                };
+            };
+        };
+    };
     listar_5: {
         parameters: {
             query?: {
@@ -7282,7 +7822,7 @@ export interface operations {
             };
         };
     };
-    obtener_5: {
+    obtener_6: {
         parameters: {
             query?: never;
             header?: never;
@@ -7426,7 +7966,7 @@ export interface operations {
             };
         };
     };
-    obtener_4: {
+    obtener_5: {
         parameters: {
             query?: never;
             header?: never;
@@ -7512,6 +8052,125 @@ export interface operations {
                 };
                 content: {
                     "*/*": components["schemas"]["PresentacionResponse"];
+                };
+            };
+        };
+    };
+    obtener_4: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["RecepcionResponse"];
+                };
+            };
+        };
+    };
+    guardar: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["RecepcionRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["RecepcionResponse"];
+                };
+            };
+        };
+    };
+    anular: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    foto: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": string;
+                };
+            };
+        };
+    };
+    subirFoto: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: {
+            content: {
+                "multipart/form-data": {
+                    /** Format: binary */
+                    archivo: string;
+                };
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["RecepcionResponse"];
                 };
             };
         };
