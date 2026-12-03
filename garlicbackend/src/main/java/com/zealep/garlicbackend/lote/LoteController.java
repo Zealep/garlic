@@ -7,6 +7,7 @@ import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import java.net.URI;
 import java.util.UUID;
+import org.springdoc.core.annotations.ParameterObject;
 import org.springframework.data.domain.Pageable;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -38,7 +39,7 @@ public class LoteController {
             @RequestParam(required = false) EstadoLote estado,
             @RequestParam(required = false) UUID agricultorId,
             @RequestParam(required = false) UUID proveedorId,
-            Pageable pageable) {
+            @ParameterObject Pageable pageable) {
         return service.listar(new LoteFiltro(q, campaniaId, estado, agricultorId, proveedorId), pageable);
     }
 

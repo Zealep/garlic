@@ -6,6 +6,7 @@ import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import java.net.URI;
 import java.util.UUID;
+import org.springdoc.core.annotations.ParameterObject;
 import org.springframework.data.domain.Pageable;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.DeleteMapping;
@@ -32,7 +33,8 @@ public class PersonaController {
 
     @GetMapping
     @Operation(summary = "Listar (busca por nombres o numero de documento)")
-    public PageResponse<PersonaResponse> listar(@RequestParam(required = false) String q, Pageable pageable) {
+    public PageResponse<PersonaResponse> listar(
+            @RequestParam(required = false) String q, @ParameterObject Pageable pageable) {
         return service.listar(q, pageable);
     }
 

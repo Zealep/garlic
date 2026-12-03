@@ -35,6 +35,8 @@ management:
         include: health,info
 
 springdoc:
+  # Orden estable: garlicbackend/openapi.json (contrato de erp-web) se compara en CI
+  writer-with-order-by-keys: true
   swagger-ui:
     path: /swagger-ui.html
 

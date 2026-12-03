@@ -114,6 +114,13 @@ BEGIN
     VALUES (v_emp, 'Evaluador Demo', '40000001', 'evaluador@demo.pe', 'EVALUADOR')
     ON CONFLICT DO NOTHING;
 
+    -- Administrador de los e2e de erp-web (solo dev): DNI 40000099, clave E2eAdmin2026 (bcrypt). Crea los usuarios
+    -- de cada prueba; asi los e2e no dependen de la clave del administrador demo.
+    INSERT INTO usuario (empresa_id, nombres, dni, email, rol, clave_hash, debe_cambiar_clave)
+    VALUES (v_emp, 'Administrador E2E', '40000099', NULL, 'ADMIN',
+            '$2a$10$u5TTb6hRyEGepFt/AVxVwOB.8Dng0rRQZxm9RVqcJFZs3IGKW65jW', false)
+    ON CONFLICT DO NOTHING;
+
     INSERT INTO persona (empresa_id, tipo_documento, numero_documento, nombres, telefono) VALUES
         (v_emp, 'DNI', '72790829', 'KEVIN ARELY',     '987654321'),
         (v_emp, 'DNI', '41234567', 'NEIVER LAZARTE',  '912345678'),

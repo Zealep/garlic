@@ -8,6 +8,7 @@ import com.zealep.garlicbackend.evaluacion.dto.ResultadoRequest;
 import com.zealep.garlicbackend.shared.web.Creacion;
 import com.zealep.garlicbackend.shared.web.PageResponse;
 import java.time.LocalDate;
+import org.springdoc.core.annotations.ParameterObject;
 import org.springframework.data.domain.Pageable;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
@@ -50,7 +51,7 @@ public class EvaluacionController {
             @RequestParam(required = false) UUID loteId,
             @RequestParam(required = false) LocalDate desde,
             @RequestParam(required = false) LocalDate hasta,
-            Pageable pageable) {
+            @ParameterObject Pageable pageable) {
         return service.listar(new EvaluacionFiltro(estado, loteId, desde, hasta), pageable);
     }
 

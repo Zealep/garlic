@@ -22,6 +22,8 @@ Thumbs.db
 # ---- Despliegue ----
 deploy/web/
 deploy/web.*/
+deploy/erp-web/
+deploy/erp-web.*/
 
 # .env real de produccion preparado localmente (copiar al droplet como .env)
 deploy/.env.*

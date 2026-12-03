@@ -211,3 +211,22 @@ El servidor actual conserva sus datos. Al actualizarlo (paso 9):
    `docker compose exec db psql -U garlic -c "UPDATE usuario SET dni = 'DNI' WHERE rol = 'ADMIN' AND dni IS NULL"`
    (antes de `docker compose up -d --build backend`, o reiniciar el backend después).
 3. `docker compose up -d --build` (recrea Caddy sin usuario/clave compartidos) y publicar la app.
+
+## ERP web (erp-web) — subdominio `erp.`
+
+La web del ERP (React, `erp-web/`) son archivos estáticos que usan **el mismo backend**: no agrega contenedores ni
+memoria. Su subdominio también pasa `/api` al backend (mismo origen, sin CORS).
+
+**Pruebas (Caddy)**: el `Caddyfile` ya tiene el sitio `erp.{$DOMINIO}` (con sslip.io el subdominio resuelve solo,
+ej. `erp.147.182.182.133.sslip.io`) y `docker-compose.yml` monta `./erp-web` en `/srv-erp`.
+1. Subir el `Caddyfile` y el `docker-compose.yml` nuevos y recrear Caddy: `docker compose up -d caddy`.
+2. Desde la PC, en la raíz del repo: `.\deploy\publicar-erp.ps1 -Servidor root@147.182.182.133`.
+
+**Producción (nginx del droplet de agroguadalupe.com)**:
+1. Crear el registro DNS `erp.agroguadalupe.com` → 143.198.121.232 (en Google/Squarespace, no en DigitalOcean).
+2. En el droplet: instalar `deploy/nginx-erp.conf` como indica su encabezado (sitio propio `erp.conf` + certbot).
+   No tocar los otros sitios.
+3. Desde la PC: `.\deploy\publicar-erp.ps1 -Servidor root@143.198.121.232`.
+
+Comprobar: entrar en `https://erp.<dominio>` con el mismo DNI y clave de la app y abrir un lote con compra: saldo y
+C.U. puesto en packing deben coincidir con la app (outcome O-E0.6).

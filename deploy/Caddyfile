@@ -1,4 +1,27 @@
 # HTTPS automatico (Let's Encrypt) para el dominio. La app web y el API van en el mismo dominio.
+
+# API del backend: lo comparten la app de compras y el ERP (mismo origen en cada sitio, sin CORS)
+(api_garlic) {
+	handle /api/* {
+		reverse_proxy backend:8080
+	}
+	handle /instalacion/* {
+		reverse_proxy backend:8080
+	}
+	handle /actuator/health {
+		reverse_proxy backend:8080
+	}
+}
+
+(cabeceras) {
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+}
+
 {$DOMINIO} {
 	encode zstd gzip
 
@@ -10,15 +33,7 @@
 		max_size 15MB
 	}
 
-	handle /api/* {
-		reverse_proxy backend:8080
-	}
-	handle /instalacion/* {
-		reverse_proxy backend:8080
-	}
-	handle /actuator/health {
-		reverse_proxy backend:8080
-	}
+	import api_garlic
 
 	handle {
 		root * /srv
@@ -28,10 +43,24 @@
 		file_server
 	}
 
-	header {
-		Strict-Transport-Security "max-age=31536000"
-		X-Content-Type-Options nosniff
-		Referrer-Policy strict-origin-when-cross-origin
-		-Server
+	import cabeceras
+}
+
+# ERP (erp-web, React): subdominio propio, mismo backend. Se publica con deploy/publicar-erp.ps1
+erp.{$DOMINIO} {
+	encode zstd gzip
+	import api_garlic
+
+	handle {
+		root * /srv-erp
+		# SPA: toda ruta sin archivo cae en index.html (React Router)
+		try_files {path} /index.html
+		@sinCache path / /index.html
+		header @sinCache Cache-Control "no-cache"
+		# los archivos de /assets llevan hash en el nombre: se cachean un año
+		header /assets/* Cache-Control "public, max-age=31536000, immutable"
+		file_server
 	}
+
+	import cabeceras
 }

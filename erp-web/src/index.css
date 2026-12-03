@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/bricolage-grotesque";
+
+/* Tokens de design-system/garlic/MASTER.md (marca Guadalupe: verde + naranja sobre marfil) */
+@theme {
+  --color-primario: #10662f;
+  --color-primario-oscuro: #0b4521;
+  --color-primario-suave: #e8f2ea;
+  --color-secundario: #2e8b4e;
+  --color-secundario-suave: #ddefe2;
+  --color-acento: #ec9a2d;
+  --color-acento-suave: #fcebd3;
+  --color-fondo: #f7f4ec;
+  --color-superficie: #ffffff;
+  --color-superficie-alt: #efebdf;
+  --color-tinta: #1d2620;
+  --color-tinta-suave: #55605a;
+  --color-borde: #e2e0d6;
+  --color-error: #b42318;
+  --color-aviso: #b8740f;
+  --color-info: #2f6fa3;
+
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-titulo: "Bricolage Grotesque Variable", "Inter Variable", system-ui, sans-serif;
+
+  --radius-control: 12px;
+  --radius-tarjeta: 18px;
+  --radius-panel: 28px;
+}
+
+@layer base {
+  html {
+    @apply bg-fondo text-tinta antialiased;
+    font-family: var(--font-sans);
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-titulo);
+  }
+  :focus-visible {
+    @apply outline-primario outline-2 outline-offset-2;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0ms !important;
+      animation-duration: 0ms !important;
+    }
+  }
+}
+
+/* Cifras alineadas en tablas y KPIs */
+.cifra {
+  font-variant-numeric: tabular-nums;
+}

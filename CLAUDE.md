@@ -57,6 +57,8 @@ Excel del cliente "N°1 EVALUACION CAMPO AJO 2025", hoja **"LOTE #XXX MODELO - V
 - `garlicbackend/` — Spring Boot 4.1 / Java 21, monolito modular por feature (ver su README). Skill: `java-springboot`.
 - `garlic_app/` — Flutter 3.29 / Dart 3.7, MVVM + repositorios (guía oficial), offline-first con Drift + outbox.
   Skills: `flutter-apply-architecture-best-practices`, `flutter-build-responsive-layout`, además de `ui-ux-pro-max`/`frontend-design` (usuario).
+- `erp-web/` — ERP web (React 19 + Vite + TS), mismo backend; convenciones en `erp-web/CLAUDE.md`.
+- `.github/workflows/ci.yml` — CI: backend `verify`, app `analyze`/`test`, erp-web lint/typecheck/test/build y e2e.
 - `design-system/garlic/MASTER.md` — marca Guadalupe "verde + naranja sobre marfil" (fuente de verdad visual).
 - `docs/modelo-datos/` — modelo y diccionario de datos.
 
@@ -68,7 +70,11 @@ Excel del cliente "N°1 EVALUACION CAMPO AJO 2025", hoja **"LOTE #XXX MODELO - V
 - Errores: 400 validación · 404 · 409 duplicado/estado · 422 regla de negocio (ProblemDetail RFC 9457).
 - IDs UUID generados por el cliente para sincronización idempotente (lote, evaluación, evidencia, carga, gasto, pago,
   comprobante). Lo nuevo del punto 3 usa **PUT upsert** (201/200), así no hay 404 al sincronizar.
-- Tests obligatorios al agregar funcionalidad: `./mvnw verify` (backend) y `flutter analyze && flutter test` (app).
+- Tests obligatorios al agregar funcionalidad: `./mvnw verify` (backend), `flutter analyze && flutter test` (app) y
+  `pnpm lint && pnpm typecheck && pnpm test` + `pnpm e2e` (erp-web).
+- **Contrato del API**: `garlicbackend/openapi.json` (versionado) lo escribe `ContratoOpenApiIT` en cada `verify`;
+  erp-web genera sus tipos con `pnpm gen:api`. Si cambia un controlador o DTO, subir ambos archivos (el CI lo exige).
+  Los `Pageable` de los controladores llevan `@ParameterObject` (page/size/sort como parámetros sueltos).
 - No subir secretos (`.env`) ni datos locales (`data/`).
 
 ## Cómo levantar
@@ -76,26 +82,49 @@ Excel del cliente "N°1 EVALUACION CAMPO AJO 2025", hoja **"LOTE #XXX MODELO - V
 docker compose up -d
 cd garlicbackend && ./mvnw spring-boot:run -Dspring-boot.run.profiles=dev     # :8080, datos demo
 cd garlic_app && flutter run -d chrome                                        # o emulador Android (10.0.2.2)
+cd erp-web && pnpm install && pnpm dev                                         # :5174, proxia /api a :8080
 ```
 Empresa demo: RUC `00000000000` (`GET /instalacion/empresa` la devuelve; la app la usa sin elegirla).
 Login dev: DNI `40000001` (Evaluador Demo, administrador), clave temporal `garlic2026` (`application-dev.yml`;
 se pide cambiarla al entrar; si se olvida: `UPDATE usuario SET clave_hash = NULL WHERE dni = '40000001'` y reiniciar).
+Administrador de los e2e (solo seed dev): DNI `40000099`, clave `E2eAdmin2026`.
 
 ## Despliegue
 Ver `deploy/DESPLIEGUE.md`: Droplet de DigitalOcean + Docker Compose (Postgres, backend perfil `prod`, Caddy con
 HTTPS). La app se instala como PWA en el celular.
 - **Pruebas** (actual): `147.182.182.133.sslip.io`, con datos de prueba (se conservan).
-- **Producción** (2026-11-06): droplet **nuevo** que comprará el cliente, base limpia (empresa + catálogos base +
-  administrador), dominio = subdominio de agroguadalupe.com (ej. `compras.`). Kit listo, aún no desplegado.
+- **Producción** (desplegada 2026-11-17, en uso): `https://compras.agroguadalupe.com`, en el droplet **del cliente**
+  (143.198.121.232, 1 vCPU / 2 GB) que comparte con su web y otra app: **no tocar sus sitios nginx**. Base limpia
+  (empresa + catálogos base + administrador). Va **sin Caddy**: `docker-compose.nginx.yml` (backend en
+  `127.0.0.1:8090`) + sitio nginx del host con certbot. El droplet no accede a GitHub: el código se copia por
+  tar + ssh (ver DESPLIEGUE.md). DNS de agroguadalupe.com en Google/Squarespace.
 - La empresa del cliente se define con `EMPRESA_RUC` en el `.env` del servidor.
 - Perfil `prod`: catálogos base y empresa desde `db/inicial/R__instalacion.sql` (placeholders por variables de entorno).
+
+## ERP (iniciado 2026-12-03)
+El ERP de Guadalupe crece **en este mismo repo** sobre el mismo backend y base (no es proyecto aparte).
+- Leer en orden: `docs/erp/fase2-planta-inventario.md` (funcional, manda), `docs/erp/PLAN.md` (cómo y en qué
+  orden; entregas E0–E10) y `docs/erp/outcomes/` (criterios Dado/Cuando/Entonces escritos antes del código).
+- Web nueva `erp-web/` (React + Vite + TS) en el subdominio `erp.agroguadalupe.com` (pruebas:
+  `erp.147.182.182.133.sslip.io`), con `/api` proxiado al mismo backend. La app Flutter se queda en mantenimiento.
+- Orden: Fase 2 (planta e inventario) primero; finanzas en la Fase 4 (decidido 2026-12-03).
+- Lo marcado **[BLOQUEADO Pn]** en el plan depende de una pregunta al cliente: preguntar antes de decidirlo.
+- **E0 implementada en local** (2026-12-03): login, menú, lotes y compra de solo lectura, CI y kit de despliegue
+  (`deploy/Caddyfile` sitio `erp.`, `deploy/nginx-erp.conf`, `deploy/publicar-erp.ps1`). Siguiente: E1 (permisos) y
+  E2 (catálogos de planta).
+- **El ERP no se despliega** (decisión 2026-12-03): todo se trabaja y prueba **en local** hasta tener un MVP más
+  completo. No publicar erp-web ni tocar los droplets (pruebas ni producción) por el ERP sin que el usuario lo pida.
+- Preguntas al cliente de la Fase 2: `docs/erp/preguntas-cliente-fase2.md`.
 
 ## Pendientes
 - [ ] App: enviar lo nuevo directo con `POST` (hoy intenta `PUT` y ante 404 hace `POST`, lo que deja un 404 visible en la consola del navegador).
 - [ ] Verificar la app en emulador Android (en Windows requiere Modo desarrollador para compilar con plugins).
 - [ ] Roles de negocio: quién registra / quién aprueba (el cliente no lo definió; el login ya existe).
-- [ ] Datos de Guadalupe para producción: RUC 20614219824, AGROEXPORTADORA GUADALUPE S.A.C. y administrador (DNI 72790829) ya están en `deploy/.env.produccion` (local, no se sube). Faltan: confirmar subdominio y logo en alta resolución.
+- [ ] Logo de Guadalupe en alta resolución (los datos de producción ya están en `deploy/.env.produccion`, local).
+- [ ] Respaldo diario por cron en el droplet de producción.
+- [ ] ERP (cuando haya MVP): DNS `erp.agroguadalupe.com` y publicar erp-web (kit listo en `deploy/`).
 - [x] APK release: `com.agroguadalupe.compras`, firmada (llave local, ver DESPLIEGUE.md "APK Android").
 
-Las reglas de negocio implementadas se dan por **definidas** (2026-10-30). No hay preguntas abiertas con el cliente:
-si pide cambios, el usuario los informará.
+Las reglas de negocio de la compra en campo (Fase 1) se dan por **definidas** (2026-10-30): no hay preguntas abiertas
+sobre ellas; si el cliente pide cambios, el usuario los informará. Las preguntas abiertas del ERP están en
+`docs/erp/preguntas-cliente-fase2.md`.

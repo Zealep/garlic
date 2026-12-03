@@ -5,6 +5,7 @@ import io.swagger.v3.oas.annotations.Operation;
 import jakarta.validation.Valid;
 import java.net.URI;
 import java.util.UUID;
+import org.springdoc.core.annotations.ParameterObject;
 import org.springframework.data.domain.Pageable;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.DeleteMapping;
@@ -34,7 +35,7 @@ public abstract class AbstractCatalogoController<REQ, RES extends CatalogoRespon
             @RequestParam(required = false) String q,
             @RequestParam(required = false) Boolean activo,
             @RequestParam(required = false) UUID cultivoId,
-            Pageable pageable) {
+            @ParameterObject Pageable pageable) {
         return service.listar(new CatalogoFiltro(q, activo, cultivoId), pageable);
     }
 

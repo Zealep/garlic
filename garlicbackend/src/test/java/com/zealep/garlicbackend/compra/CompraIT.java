@@ -18,6 +18,7 @@ import com.zealep.garlicbackend.support.AbstractIntegrationTest;
 import java.util.UUID;
 import java.util.concurrent.ThreadLocalRandom;
 import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.mock.web.MockMultipartFile;
 import org.springframework.test.web.servlet.ResultActions;
@@ -64,6 +65,7 @@ class CompraIT extends AbstractIntegrationTest {
     }
 
     @Test
+    @DisplayName("O-E0.2 el resumen de compra (saldo, C.U. MP y puesto en packing) que muestran app y web")
     void flujoCompleto_ejemploDelExcel() throws Exception {
         // 1. Fijacion de precio: promedio de muestras 3.00 - llenado 0.30 = tecnico 2.70; pactado 2.80
         mvc.perform(json(put(url("/fijacion-precio")), empresa, fijacion(evaluacionCerrada, "2.80")))

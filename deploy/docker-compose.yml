@@ -57,6 +57,7 @@ services:
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - ./web:/srv:ro
+      - ./erp-web:/srv-erp:ro
       - caddy-data:/data
       - caddy-config:/config
 
